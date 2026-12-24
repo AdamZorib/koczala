@@ -1,0 +1,778 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Prośba o młyn
+
+Koczała to duża wieś na północy powiatu człuchowskiego, wśród lasów i jezior. Dziś jest siedzibą gminy. Do 1945 roku nazywała się Flötenstein, ale polska nazwa też jest stara. W 1460 roku zapisano ją jako „Coczala”. [12](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
+### Dzień świętego Andrzeja
+
+30 listopada 1356 roku Alexander Stange oddał wieś sołtysowi. Sołtys nazywał się Hermann. Miał osadzić ludzi na sześćdziesięciu [łanach](https://adamzorib.github.io/czarne/slownik.html#lan). Przez dziewięć lat nic nie płacili. Potem z każdego łanu co rok czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury na Trzech Króli i jeden dzień pracy. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Stange nie był pewien, czy powstanie tu młyn. Kazał więc zapisać: gdyby Bóg mi pomógł i stanął tu młyn, sołtys będzie mełł za darmo. Kościołowi dał cztery łany, żeby nie zapomnieć o duszach wiernych. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Gdyby Bóg mi pomógł i stanął tu młyn”](assets/przywilej1356.webp)
+
+Dokument wsi, fragmenty dwóch stron. Druk z 1921 roku. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Młyn stoi
+
+Dwadzieścia jeden lat później młyn już stał. 25 stycznia 1378 roku Petzche Stange z matką i braćmi wystawił na niego dokument młynarzowi imieniem Geroslaw, który już tu mełł. Młynarz płacił dziesięć marek rocznie, a do tego oddawał piętnaście kur. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Czterdzieści osiem pustych łanów
+
+W 1433 roku przeszli tędy husyci. Cztery lata później z sześćdziesięciu łanów czterdzieści osiem leżało odłogiem. Tak podaje opracowanie, które nie wskazuje dokumentu. [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
+
+## 1454–1772 · Drzewa bez pszczół
+
+### Podatek z 32 łanów
+
+W 1570 roku wieś miała kościół, dwie karczmy, rzemieślnika i młyn o jednym kole. Dwadzieścia cztery łany były puste. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up) Kościół był wtedy przez pewien czas protestancki. Pastorami byli tu kolejno Dawid i Jan Pillaske. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+### Papier, którego nie dało się przeczytać
+
+Młyn w Koczale trzymała rodzina Hinców. W 1629 roku król potwierdził go Dawidowi Hincy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1664 roku Michał Hinc pokazał urzędnikom jeszcze starszy dokument. Był tak zniszczony, że nie dało się odczytać daty. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Młynarze o podobnym nazwisku siedzieli też na Hamrze, kilka kilometrów na południe. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1662 roku młyn Jakuba Henca na Hamrze był zniszczony „przez teraznieysze niesczęsliwe czasy”, a do tego spalony. Starościna chciała młynarza zatrzymać. Dała mu kawałek pustej ziemi między Hamrem a Koczałą. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Czterech z dwudziestu sześciu
+
+W 1664 roku, po wojnie ze Szwedami, spisano wieś. [Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) „bywało 26, teraz jest gburow 4”. Było jeszcze czterech półgburów i siedmiu ogrodników. Z trzech karczmarzy dwaj porzucili karczmy i przenieśli się na opuszczone gospodarstwa. [18](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![Z 26 gospodarzy zostało czterech](assets/lustracja1664.webp)
+
+„Koczała alias Fletenstein” w królewskim spisie. Druk z XX wieku. [18](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Drzewa bez pszczół
+
+Wieś trzymała pół boru i co rok oddawała za to miód do zamku w Człuchowie. Pszczoły żyły w barciach, czyli w dziuplach drzew. W styczniu 1673 roku gospodarze przyszli z prośbą. Drzewa uschły i nie ma skąd brać całego miodu. Czy mogą zrobić z tego pole? Zastępca starosty pojechał, obejrzał bór i się zgodził. Miód mieli jednak oddawać dalej, a od 1675 roku jeszcze po trzy złote na świętego Marcina. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Ten kawałek należał dawniej do boru sąpolskiego. O tym borze już w 1629 roku zapisano, że kiedyś były tam pszczoły, a teraz jest rola. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Umowa całej wsi
+
+W 1696 roku Koczała na trzy lata zamieniła pracę dla zamku na pieniądze. Gospodarz płacił piętnaście złotych rocznie, karczmarz trzydzieści. Zostało jednak sporo: trzy dni przy sianie, młócka, drewno do browaru i dwa wozy żyta do Gdańska. Mieli też ciągnąć sieci na jeziorach koło wsi i po kolei zabierać ryby. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Święta Magdalena i Samson
+
+Rok wcześniej, w 1695 roku, postawiono nowy drewniany kościół świętej Marii Magdaleny. [41](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240) Miał ołtarz z 1701 roku i ambonę, którą dźwiga drewniany Samson. [4](https://koczala.pl/zabytki/) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Kościół spłonął. Ołtarz i ambona są do dziś. [81](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) Dzisiejszy kościół nosi inne wezwanie, Narodzenia Najświętszej Maryi Panny. [4](https://koczala.pl/zabytki/)
+
+![Ambona uratowana z ognia](assets/ambona2026.webp)
+
+Dźwiga ją figura Samsona. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [81](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg)
+
+## 1772–1871 · Kozacy, złoto i kazania
+
+### 52 domy
+
+W 1789 roku Koczała miała 52 domy. [21](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) Co trzy tygodnie proboszcz jechał do Białego Boru, gdzie katolików była garstka. [22](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=87)
+
+![Jedna ulica i jezioro](assets/mapa17961802.webp)
+
+Flötenstein na mapie Schroettera. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg)
+
+### Kozacy za wsią
+
+W styczniu 1813 roku rozbita armia Napoleona cofała się z Rosji. Francuski oficer Auguste de Sayve miał wywieźć z Czarnego bagaże swojego pułku, ale nie miał czym. Objechał okoliczne wsie, zebrał siedem wozów i wracał z nimi przez Koczałę. Tu zajął z ludźmi kwatery. Mieszkańcy rozmawiali o polityce i co chwilę pytali go, gdzie są Rosjanie. Uspokajał ich, że daleko. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
+
+Wtedy wezwał go sołtys. „Nie ma pan chwili do stracenia. Kozacy są na równinie za wsią. Ruszajcie natychmiast albo jesteście zgubieni”. Sayve miał ludzi z samymi szablami i bez koni. Kazał im wsiadać na wozy i jechać kłusem. Dlaczego, nie powiedział. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
+
+Sam pojechał z sołtysem pod kościół na wzgórzu. Zobaczył dwudziestu, może trzydziestu jeźdźców w spiczastych czapkach. Szli ostrożnie wzdłuż lasu. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3) Sayve zdążył uciec. Co było dalej, opisujemy w [kronice Czarnego](https://adamzorib.github.io/czarne/miasto/#franczeska).
+
+![„Nie ma pan chwili do stracenia”](assets/kozacy1813.webp)
+
+Wspomnienia oficera Auguste’a de Sayve, dwa fragmenty. Druk z 1834 roku. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
+
+### Fałszywe złoto
+
+W grudniu 1828 roku dwaj podróżni pożyczyli od gospodarza Lorenza Roggenbucka sześćdziesiąt talarów. W zastaw zostawili łańcuch, podobno złoty, pierścionek z kiepskiego złota z napisem „pure”, srebrne kolczyki i szpilkę. Kolczyki i szpilka miały kamienie ze szkła. Całość była warta trzy talary. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
+
+![Sześćdziesiąt talarów za trzy](assets/oszusci1828.webp)
+
+Ostrzeżenie przed dwoma podróżnymi w dzienniku urzędowym. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
+
+### „Galilejscy rybacy”
+
+W 1817 roku urząd w Kwidzynie miał za złe księdzu Berentowi z Koczały, że parom mieszanym, katolikom z ewangelikami, dawał ślub drugi raz, po katolicku. Ksiądz napisał do Berlina. Ministerstwo go obroniło: tak robią nawet pary z panujących rodów. [24](https://www.digitale-sammlungen.de/de/view/bsb12028666?page=222)
+
+Od 1829 roku proboszczem był ksiądz Hoppe. [25](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=548) W 1846 roku wrogie mu pismo wydrukowało kawałek jego kazania, żeby pokazać, jak mało wykształceni są księża. Dziś brzmi to inaczej. „Galilejscy rybacy łowią całą noc i nie złapią ani jednej ości. […] Raz małym trudem zyskuje się wiele, raz w pocie czoła nic”. [29](https://www.digitale-sammlungen.de/de/view/bsb11041515?page=91)
+
+### Pogrzeb, którego nie było
+
+Od stu lat katolików i ewangelików chowano na jednym cmentarzu, tylko w osobnych częściach. Potem były we wsi misje jezuitów. 31 stycznia 1859 roku miała być pochowana córka ewangelickiego gospodarza. Ksiądz Hoppe się nie zgodził, choć upomniała go policja. Ciało powieziono do Dźwierzna. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
+
+Właściciel dóbr von Arnim poszedł w imieniu ewangelików do sądu w Białym Borze. „Wszyscy tu czekają w napięciu”, pisała gazeta z Frankfurtu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655) Wyroku nie znaleźliśmy.
+
+![„Wszyscy tu czekają w napięciu”](assets/pogrzeb1859.webp)
+
+Wiadomość o Koczale w gazecie z Frankfurtu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
+
+### Zima 1860
+
+W powiecie był głód. Po kilku słabych latach przyszły susza, grad, nocne przymrozki i szarańcza. Gazeta pisała o ludziach, którzy półnadzy żebrzą w sąsiednich powiatach. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) Lekarz powiatowy ogłosił sprawozdanie o nędzy w parafii Koczała i o chorobach, które z niej wynikły. Znamy tylko jego tytuł. [32](https://www.digitale-sammlungen.de/de/view/bsb11506443?page=750)
+
+Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa odłożyła prośbę. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+
+### Wóz pocztowy o dziewiątej
+
+Od 1 maja 1862 roku codziennie o dziewiątej wyjeżdżał z Białego Boru lekki wóz z pocztą. O jedenastej piętnaście był w Koczale, o czwartej ruszał z powrotem. [34](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=176) W 1879 roku wieś dostała telegraf, od razu z telefonem. [39](https://www.digitale-sammlungen.de/de/view/bsb11383425?page=480)
+
+## 1871–1918 · Człowiek na wieży
+
+### Wieś i wybudowania
+
+W 1871 roku mieszkało tu 1561 osób. W samej wsi 909, reszta w zagrodach rozrzuconych po polach: we Flemmingsort (Załęże), Grenzort (Działek), Pothaken (Potoki) i dalej. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Latem część ludzi szukała pracy poza domem, bo ziemia rodziła słabo. [38](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=89)
+
+### Cena sześciu głosów
+
+Wieś zbudowała nową szkołę i co rok musiała znaleźć 150 talarów na trzeciego nauczyciela. Jesienią 1873 roku były wybory. Tak opisano je w skargach do sejmu. Zarządca dóbr państwowych z Białego Boru zapytał sołtysa, jak zagłosuje sześciu elektorów z Koczały. Na katolicką partię Centrum, usłyszał. Poradził więc, żeby wybrali landrata albo chociaż zostali w domu. Wtedy zadba o to, żeby nauczycielowi płaciło państwo. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+
+Młynarzowi spod Łękini obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+
+### „Epidemia zdrowia”
+
+W 1878 roku zamknięto przepełniony cmentarz. Gmina założyła nowy. Urząd nie pozwolił jednak chować na nim zmarłych z innych wsi parafii. Bał się tyfusu. Koczała poskarżyła się sejmowi w Berlinie. W komisji przypomniano opinię lekarza powiatowego: we wsi nie było dotąd żadnej epidemii, raczej „epidemia zdrowia”. Komisja poparła wieś, dwunastoma głosami przeciw sześciu. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
+
+![„Epidemia zdrowia”](assets/cmentarz1880.webp)
+
+Sejm w Berlinie o cmentarzu w Koczale. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
+
+### Lekcja o szóstej
+
+W szkole na wybudowaniach większość dzieci była katolicka, a nauczyciel ewangelicki. [43](https://www.digitale-sammlungen.de/de/view/bsb11458168?page=394) Urząd ogłosił w gazecie, że katolickie dzieci przychodzą na ewangelicką religię same, bez wzywania. W styczniu 1884 roku berlińska gazeta wydrukowała odpowiedź z Koczały. Według niej nauczyciel kazał dzieciom przychodzić codziennie punkt szósta rano. W jedne dni była historia biblijna, w inne luterański katechizm. Kto nie chciał go mówić, dostawał lanie albo zostawał po lekcjach. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
+
+![Lekcja o szóstej rano](assets/katechizm1884.webp)
+
+Skarga na szkołę na wybudowaniach w berlińskiej gazecie. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
+
+### Trzy posagi
+
+Stary nauczyciel Prill poskarżył się w gazecie, że ma tylko 300 marek emerytury na rok. Urząd odpisał mu w tej samej gazecie. Ma majątek, a każdej z trzech córek dał 4500 marek posagu. Niech córki pomogą. Prill tłumaczył, że to nieprawda. Urzędu nie przekonał. Napisał więc do ministra i dołączył numer gazety. Minister dołożył mu 200 marek. [44](https://www.digitale-sammlungen.de/de/view/bsb11463859?page=337)
+
+### Człowiek na linie
+
+W lipcu 1885 roku cieśla N. wszedł na dach wieży kościoła. Chciał załatać dziury i nikomu o tym nie powiedział. Stał na samym brzegu i poprawiał linę na ramieniu. Lina popuściła o kilka stóp. Stracił równowagę i zsunął się z dachu. Sięgnął ręką do góry, a wtedy pętla zsunęła mu się z ramienia na szyję. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+Zawisł „między niebem a ziemią”. Zbiegli się ludzie. Krzyczeli i załamywali ręce. Wtedy wielkimi susami nadbiegł listonosz Roggenbuck. Wspiął się po schodach wieży, chwycił kawałek drewna, który tam leżał, i wybił deskę w ścianie. Razem z Herrmannem z rady kościelnej wciągnął wiszącego do środka. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+Ksiądz Gronau dał mu ostatnie namaszczenie. Ludzie próbowali go ocucić. Po jakichś dwudziestu minutach cieśla otworzył oczy. Ten sam listonosz niedługo wcześniej uratował dziecko, które obsiadły pszczoły. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+![Człowiek między niebem a ziemią](assets/wieza1885.webp)
+
+Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+### Dwadzieścia marek w fenigach
+
+W maju 1891 roku w tę samą wieżę uderzył piorun. Dopiero po kwadransie pokazał się ogień. Kościół był w większości z drewna i spłonął cały. Proboszcza i kościelnego nie było akurat na miejscu. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
+
+![„Wczoraj wieczorem piorun uderzył w wieżę”](assets/pozar1891.webp)
+
+Wiadomość z 22 maja 1891 roku. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
+
+Gazeta w Grudziądzu napisała o kosztownościach, wysokim ubezpieczeniu i wielkim majątku kościoła. Ksiądz Gronau odpisał. Kosztowności kościół prawie nie ma, a w kasie brakuje 225 marek. Uratowano szaty, kilka drewnianych figur z ołtarzy, chorągwie i to, co było w skarbonie: dwadzieścia marek, w samych fenigach. „Parafia jest biedna”. [56](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up)
+
+![Ksiądz Gronau prostuje](assets/skarbona1891.webp)
+
+List proboszcza do gazety w Grudziądzu. [56](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up)
+
+Nowy, ceglany kościół poświęcono 27 listopada 1902 roku. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Ksiądz Gronau był wciąż proboszczem. [4](https://koczala.pl/zabytki/)
+
+![Wieża z 1902 roku](assets/wieza2026.webp)
+
+Kościół w Koczale. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [80](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(33).jpg)
+
+### „Tylko raz zobaczyć kościół”
+
+Ewangelików było we wsi niewielu, w 1895 roku 274. [57](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Swojego kościoła nie mieli. Pastor Hermann Schmökel mieszkał na poddaszu szkoły. [49](https://www.digitale-sammlungen.de/de/view/bsb11810818?page=110) W 1899 roku opowiadał o ludziach, których spotkał w tej okolicy. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+Po nabożeństwie poza Koczałą podeszła do niego kobieta. Płakała. Miała czterdzieści lat i nie była u konfirmacji. Jako dziecko musiałaby chodzić na naukę ponad piętnaście kilometrów, a miała słabe nogi. Prosiła, żeby pastor zrobił to teraz. Zrobił. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+Zimą wezwano go do umierającego. Mężczyzna miał osiemdziesiąt jeden lat. Chciał „tylko raz zobaczyć w Koczale ewangelicki kościół”. Pastor pocieszał go, że w niebie zobaczy piękniejszy. Tak, mam nadzieję, odpowiadał stary, ale jednak. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265) Kościół stanął w 1909 roku, na wzgórzu, które nazywano Babylon. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+![„Tylko raz zobaczyć kościół”](assets/konfirmantka1899.webp)
+
+Pastor Schmökel opowiada o ludziach z Koczały. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+### Szosa pod słowem
+
+Wieś prosiła o szosę do Przechlewa i Miastka. Landrat dał słowo i podał rękę: będzie. W czerwcu 1885 roku ktoś z Koczały napisał do gdańskiej gazety, że wielkiej nadziei już nie ma. Powiat nie ma pieniędzy. Prędzej powstanie inna droga, potrzebna lasom państwowym do wywozu drewna. „Nasza okolica jest biedna, leży na uboczu”. [45](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr144_121129)
+
+### Jarmark i trzy żetony
+
+W sierpniu 1889 roku na jednym jarmarku w Koczale kupiono pięćset sztuk młodego bydła. Szło nad Odrę, a potem do Berlina, już jako „dobry towar”. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386868)
+
+W 1894 roku pewien robotnik sprzedał krowę w Czarnem i dostał złote monety. Kiedy je przeliczył, zobaczył, że trzy z nich to żetony do gry. Pojechał na jarmark do Koczały, odszukał handlarza i zapytał go przy żandarmie. To był tylko żart, odpowiedział handlarz, i oddał prawdziwe pieniądze. [59](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818)
+
+### Z tęsknoty
+
+W sierpniu 1897 roku z aresztu w Białym Borze uciekł wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Uciekł z tęsknoty za rodzicami, którzy mieszkali w Koczale. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
+
+### Sześć wagonów
+
+W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień przed urzędowym odbiorem, pociąg roboczy wjechał w Koczale przez źle ustawioną zwrotnicę na drugi pociąg. Nikomu nic się nie stało. Rozbiło się podobno sześć wagonów. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
+
+### Anna
+
+Zimą 1898 roku służąca z Koczały, Anna Mix, uciekła ze służby i opowiadała, że porwali ją Cyganie. O mało nie doszło do nieszczęścia. Opisujemy to w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#anna). [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+## 1918–1945 · Cztery szkoły i wrony
+
+### Cztery szkoły
+
+W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dzieci, w ewangelickiej 33. Dwie następne stały na wybudowaniach. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+![Cztery szkoły w jednej gminie](assets/szkoly1927.webp)
+
+Pozycje od 103 do 106 w urzędowym spisie. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+### Wroni zakątek
+
+Wieś przezywano Krähenwinkel, wroni zakątek. Podobno od wron, które gnieździły się tu całymi stadami. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+
+### Największa w powiecie
+
+W 1939 roku Koczała miała 1843 mieszkańców i 202 gospodarstwa. Pod względem ziemi była największą wsią powiatu. [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Przy stacji pracował tartak. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Czego nie wiemy
+
+O latach wojny wiemy mało. Nie znaleźliśmy relacji o tym, jak do wsi weszła Armia Czerwona. W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+## Od 1945 · Siedemnasty dyrektor
+
+### Trzydzieści taboretów
+
+Alfons Zabłoński zaczął zbierać meble, zanim dostał pozwolenie na szkołę. Miał trzydzieści taboretów, czterdzieści krzeseł i trzydzieści stołów. Świecił lampą karbidową. 19 lutego 1946 roku przyszło dwadzieścia sześć dzieci w wieku od siedmiu do czternastu lat. Podręczników było kilka, jeszcze przedwojennych. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
+
+### Trzy wiadra
+
+Dwa miesiące później strażacy pojechali do pierwszego pożaru. Mieli ręczną pompę, beczkowóz, dwie drabiny, dziesięć łopat i trzy wiadra. Konie pożyczali od rolników. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+
+### Sąsiedzi
+
+We wrześniu 1947 roku w Koczale mieszkało 108 rodzin polskich i 61 ukraińskich, przywiezionych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+### Szesnastu dyrektorów
+
+Miejscowy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) przez lata tracił pieniądze. Zmieniło się szesnastu dyrektorów. Każdy miał plan. W 1967 roku przyszedł siedemnasty, Zdzisław Szkutnik. Zwołał zebranie i przedstawił swój. Wielu drzemało po kątach. Nic z tego nie wyjdzie, mówili ludzie. „Najlepiej, by naszą Koczałę zalesić”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
+
+Szkutnik oddał bydło, którego nie było czym karmić, i postawił na świnie. Mężczyźni, którzy od jesieni do wiosny chodzili z kąta w kąt, naprawiali teraz w warsztacie traktory dla całej okolicy. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464) W roku gospodarczym 1969/70 gospodarstwo pierwszy raz miało zysk, prawie 700 tysięcy złotych. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70632)
+
+### Najlepsza kwatera
+
+Na początku lat siedemdziesiątych rodziny z Koczały przyjmowały letników. W jednym turnusie miały być 93 osoby. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70486) W 1972 roku wieś wygrała konkurs na najlepszą kwaterę. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73062)
+
+### Kukurydza zza oceanu
+
+W 1980 roku otwarto w pobliskim Płociczu wielką fermę na osiemnaście tysięcy świń. Miały jeść kukurydzę i soję zza oceanu, kupowaną za dolary. Dolarów zabrakło. Jesienią 1981 roku paszy zostało na kilkanaście dni, a załoga fermy ogłosiła pogotowie strajkowe, bo samorząd zmniejszył jej premie o czterdzieści procent. „Nikt w Koczale fermy nie chciał”, napisał reporter. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645) Nazywał przy tym Koczałę ewenementem: na piasku i kamieniach dyrektor Andrzej Kot miał najlepsze wyniki w województwie. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
+
+### MiG
+
+13 listopada 1985 roku, kwadrans po czternastej, pod Koczałą rozbił się wojskowy samolot MiG-23. Zginął pilot, podporucznik Zbigniew Krupa. [72](https://pl.wikipedia.org/wiki/Katastrofa_samolotu_MiG-23_w_Koczale)
+
+### „Gmina na peryferiach”
+
+Rok później przyjechała reporterka. O siedemnastej wieś była pusta i ciemna. Tętniły życiem tylko restauracja „Polonez” i kawiarnia „Samanta”. W domu kultury było zimno, bo zabrakło pieniędzy na palacza. Dentysty nie było od roku. Kto zapisał się w Miastku na początku września, dostawał termin na 24 listopada. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
+
+W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. Na początku lat dziewięćdziesiątych pociągi przestały jeździć. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+
+### Co zostało na Babylonie
+
+Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
+
+### Dwa groby
+
+W 2004 roku na grobach księży Gronaua i Sporsa położono pamiątkowe kamienne płyty. Pomysł wyszedł od doktora Joachima Sporsa spod Stuttgartu, a zajął się tym Jacek Bublewicz z Koczały. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+### Duńczycy i prąd
+
+W 2009 roku duńska firma otworzyła tu wytwórnię prądu z biogazu. Wójt żartował, że jednej rzeczy firma przez piętnaście lat nie załatwiła. „Żaden Duńczyk nie poślubił jeszcze Polki z Koczały”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+
+### Klon i kapsuła
+
+Stary klon, który nazywano Koczałkiem, uszkodził piorun i trzeba było go ściąć. W 2016 roku schowano w pniu kapsułę czasu. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) W 2021 roku mieszkało tu 1912 osób. [5](https://www.polskawliczbach.pl/wies_Koczala)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**30 XI 1356** — Dokument wsi. Sołtysem jest Hermann. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**25 I 1378** — Młynarz Geroslaw dostaje dokument na młyn. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1460** — Pierwszy zapis polskiej nazwy: Coczala. [12](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
+**1570** — Z 60 łanów 24 są puste. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up)
+
+**17 IX 1629** — Król potwierdza młyn Dawidowi Hincy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1664** — Zostało czterech gburów z 26. [18](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**21 I 1673** — Bór bez pszczół ma być polem. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1695** — Nowy drewniany kościół. [41](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240)
+
+**15 VII 1696** — Wieś zamienia pracę na pieniądze. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1789** — 52 domy. [21](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201)
+
+**I 1813** — Kozacy podchodzą pod wieś. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
+
+**12 XII 1828** — Lorenz Roggenbuck pożycza 60 talarów pod fałszywe złoto. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
+
+**1846** — Pismo drukuje kawałek kazania księdza Hoppego. [29](https://www.digitale-sammlungen.de/de/view/bsb11041515?page=91)
+
+**31 I 1859** — Proboszcz odmawia pogrzebu na wspólnym cmentarzu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
+
+**1860** — Głód w powiecie. Nauczyciel Freyer pisze do sejmu. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202)
+
+**1 XII 1871** — Spis: 1561 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**XI 1873** — Obietnice dla szkoły w zamian za głosy. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+
+**3 XI 1880** — Skarga w sprawie cmentarza. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
+
+**6 I 1884** — Gazeta o lekcjach od szóstej rano. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
+
+**1884** — Minister dokłada Prillowi 200 marek. [44](https://www.digitale-sammlungen.de/de/view/bsb11463859?page=337)
+
+**VII 1885** — Listonosz ratuje cieślę na wieży. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+**V 1891** — Piorun pali kościół. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
+
+**I 1898** — Ucieczka Anny Mix. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+**19 IX 1899** — Pastor Schmökel opowiada o Koczale. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+**28 X 1902** — Zderzenie pociągów na stacji. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
+
+**27 XI 1902** — Poświęcenie nowego kościoła. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+
+**1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+**1 V 1927** — Cztery szkoły w jednej gminie. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+**1939** — 1843 mieszkańców. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+**19 II 1946** — Otwarcie polskiej szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
+
+**20 IV 1946** — Pierwsza akcja straży. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+
+**14 IX 1947** — 108 rodzin polskich i 61 ukraińskich. [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**V 1970** — Gazeta o siedemnastym dyrektorze. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
+
+**XI 1981** — Pogotowie strajkowe na fermie. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
+
+**13 XI 1985** — Katastrofa MiG-23. [72](https://pl.wikipedia.org/wiki/Katastrofa_samolotu_MiG-23_w_Koczale)
+
+**4 XI 1986** — „Gmina na peryferiach”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
+
+**V 2004** — Nowe płyty na grobach dwóch księży. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+**IV 2009** — Biogazownia i żart wójta. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+
+**2021** — Spis: 1912 mieszkańców. [5](https://www.polskawliczbach.pl/wies_Koczala)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Koczale?
+
+*Gmina Flötenstein z wybudowaniami, od 2002 roku sama wieś*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1845 | 759 | 88 domów. Zapewne sama wieś, bez wybudowań. [28](https://www.digitale-sammlungen.de/de/view/bsb11121973?page=311) |
+| 1864 | 1531 | 169 domów. [35](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
+| 1867 | 1560 | Liczba podana przy spisie z 1871 roku. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 1561 | 188 domów, w samej wsi 909 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 1769 | 219 domów. [47](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 1947 | 219 domów. [57](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 2003 | 233 domy. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 2006 | 246 domów. [61](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 1818 | W innym wykazie 1822. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) |
+| 1933 | 1907 | Spis powszechny. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 1843 | 476 gospodarstw domowych. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) |
+| 2002 | 2118 | Wieś. [5](https://www.polskawliczbach.pl/wies_Koczala) |
+| 2021 | 1912 | Wieś. [5](https://www.polskawliczbach.pl/wies_Koczala) |
+
+### Imiona i nazwiska
+
+**Alexander Stange** — pan wsi, 1356 rok
+
+**Hermann** — pierwszy sołtys
+
+**Petzche Stange i Geroslaw** — pan i młynarz, 1378 rok
+
+**Dawid i Jan Pillaske** — pastorzy, XVI wiek
+
+**Dawid i Michał Hinc** — młynarze, XVII wiek
+
+**Auguste de Sayve** — francuski oficer, 1813 rok
+
+**Lorenz Roggenbuck** — gospodarz, oszukany w 1828 roku
+
+**Ksiądz Hoppe** — proboszcz od 1829 roku
+
+**Martin Freyer** — nauczyciel, prosił o wyższe pensje
+
+**Prill (zapewne Joseph)** — nauczyciel, wywalczył 200 marek
+
+**Roggenbuck** — listonosz, uratował cieślę i dziecko
+
+**Herrmann** — z rady kościelnej, pomógł listonoszowi
+
+**Otto Gronau** — proboszcz, 1830–1911, zbudował dzisiejszy kościół
+
+**Hermann Schmökel** — pastor, mieszkał na poddaszu szkoły
+
+**Anna Mix** — służąca, uciekła w 1898 roku
+
+**Franz Spors** — proboszcz, 1875–1937
+
+**Alfons Zabłoński** — pierwszy kierownik polskiej szkoły
+
+**Zdzisław Szkutnik** — siedemnasty dyrektor PGR
+
+**Andrzej Kot** — dyrektor PGR od 1977 roku
+
+**Zbigniew Krupa** — pilot, zginął w 1985 roku
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj nazwy *Flötenstein, Kreis Schlochau*. W starych dokumentach jest też *Vlisensteyn*, *Fließenstein* i *Coczala*. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [12](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) Do gminy należały wybudowania: Flemmingsort, Grenzort, Pothaken, Espberg i Am Diemensee. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+Wieś miała własny urząd stanu cywilnego, parafię katolicką i od końca XIX wieku ewangelicką. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Do parafii katolickiej należały też inne wsie, między innymi [Brzezie](https://adamzorib.github.io/brzezie/) i [Pieniężnica](https://adamzorib.github.io/pienieznica/). [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie drewnianego kościoła sprzed 1891 roku. Zdjęcie kościoła na Babylonie. Relacje z zimy 1945 roku. Zdjęcia ze szkoły Alfonsa Zabłońskiego.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Koczałą. Możesz przełączać polskie i niemieckie podpisy.
+
+### Koczała (Flötenstein)
+
+Długa wieś przy jednej ulicy. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Dymno (Großer Diemensee)
+
+Długie jezioro na północ od wsi. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Łękinia (Lanken)
+
+Sąsiednia wieś. Młynarz spod Łękini nie wiedział w 1873 roku, na kogo głosować. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+
+### Hamer (Hammer)
+
+Młyn i tartak. W 1590 roku trzymał je Martin Hintzen. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Bielsko (Bölzig)
+
+Na tutejszej stacji ładowano dawniej dziennie pięć, sześć wagonów drewna. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+### Działek (Grenzort)
+
+Wybudowania Koczały. W 1871 roku mieszkały tu 172 osoby. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+### Potoki (Pothaken)
+
+Wybudowania Koczały. W 1871 roku mieszkało tu 96 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer od jeziora do stacji
+
+Mapa z lat 1934 i 1935. Idziemy z północy na południe, przez całą wieś, aż do torów.
+
+### Jezioro Dymno (Großer Diemensee)
+
+Południowy koniec jeziora i kilka domów. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Wiatrak (Windmühle)
+
+Na mapie z 1935 roku stoi jeszcze przy drodze na północ. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Cmentarze (Friedhöfe)
+
+Dwa, po dwóch stronach drogi. O cmentarz spierano się w 1859 i w 1880 roku. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655) [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
+
+### Babylon (Evangelische Kirche)
+
+Kościół ewangelicki z 1909 roku, dziś dom kultury. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
+
+### Kościół katolicki (Katholische Kirche)
+
+Tu w 1885 roku wisiał na linie cieśla, a w 1891 roku uderzył piorun. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up) [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up) Dzisiejszy kościół jest z 1902 roku. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+
+### Łąki nad strugą (Hammerfließ)
+
+Struga płynie stąd na południe, do Hamra. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Stacja i tartak (Bahnhof)
+
+Tu w 1902 roku zderzyły się pociągi. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up) W 1986 roku gazeta pisała, że gmina obroniła stację przed likwidacją. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
+
+## Flötenstein im Kreis Schlochau
+
+Koczała, bis 1945 Flötenstein, liegt im Norden des Kreises Schlochau. Am 30. November 1356 übergab Alexander Stange dem Schulzen Hermann 60 Hufen in „Vlisensteyne“. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1664 waren von 26 Bauern nur vier geblieben. [18](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) 1673 baten die Bauern, den Wald, dessen Bienenbäume vertrocknet waren, zu Acker machen zu dürfen. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Im Januar 1813 warnte der Schulze den französischen Offizier Auguste de Sayve vor den Kosaken. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3) Im Juli 1885 rettete der Briefträger Roggenbuck einen Zimmermann, der am Kirchturm hing. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up) Im Mai 1891 schlug der Blitz in denselben Turm, die Holzkirche brannte ab. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up) Die heutige Kirche wurde 1902 geweiht, die evangelische 1909 gebaut. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+Einwohner der Gemeinde: 1561 im Jahr 1871, 2006 im Jahr 1910, 1843 im Jahr 1939. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [61](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zur Familienforschung: Standesamt, katholische und evangelische Pfarrei Flötenstein. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Die evangelische Pfarrei hatte ihren Sitz bis 1900 in Darsen. [51](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=193)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Koczała, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Kocza%C5%82a) · DE  
+   Wydarzenia z XV w. (bez podanych źródeł), pożar kościoła 19 V 1891, liczby mieszkańców 1925–2011, części wsi, linia kolejowa, przydomek „Krähenwinkel”. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Ł. Sikorra, atlas dziedzictwa poewangelickiego, hasło „Koczała”, stan na 24 XII 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) · PL  
+   Kataster z 1773 r., reformacja, parafia ewangelicka od 1895 r., pastorzy, kościół z 1909 r. na wzgórzu „Babylon”, dzwony, spisy ludności, wykaz kościołów z X 1945. — Opracowanie wtórne · odczyt XII 2026
+
+3. [Gminny Ośrodek Kultury w Koczale, „Strefa wiedzy o regionie”](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) · PL  
+   Dzieje wsi w opracowaniu lokalnym, wyposażenie kościoła, klon „Koczałek”, dawny kościół ewangelicki jako dom kultury, objaśnienia nazwy. Część dat bez pokrycia w dokumentach. — Opracowanie wtórne · odczyt XII 2026
+
+4. [Gmina Koczała, „Zabytki”](https://koczala.pl/zabytki/) · PL  
+   Kościół Narodzenia NMP, pożar drewnianego kościoła w 1891 r., budowa 1901–1902 za ks. Gronaua, wiek ołtarzy i ambony. — Opracowanie wtórne · odczyt XII 2026
+
+5. [Koczała w liczbach](https://www.polskawliczbach.pl/wies_Koczala) · PL  
+   Spis z 2021 r.: 1912 mieszkańców, 979 kobiet i 933 mężczyzn. — Opracowanie wtórne · odczyt XII 2026
+
+6. [Flötenstein, strona o gminach powiatu Schlochau, za książką M. Vollacka i H. Lemkego (1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) · DE  
+   Obszar i gospodarstwa w 1939 r., wojna husycka 1433, 48 pustych łanów w 1437 r., zastaw z 1455 r.; osobno Bölzig, Darsen, Lanken, Starsen, Steinforth. — Opracowanie wtórne · odczyt XII 2026
+
+7. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz VIII, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg) · MAPA  
+   Flötenstein, Lanken, Darsen, jezioro „Dimmen” i „Hammer Fl.” przy dolnym brzegu arkusza. Egzemplarz z kolekcji Davida Rumseya. — Odczyt ze skanu · XII 2026
+
+8. [Meßtischblatt 2068 (dawniej 699) Flötenstein, 1∶25 000, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) · MAPA  
+   Pomiar 1929/30, wydanie 1935. Większa część wsi przy dolnym brzegu arkusza, jezioro Gr. Diemensee, Grenzort, Flemmingsort, linia kolejowa. Egzemplarz Leibniz-Institut für Länderkunde. — Odczyt ze skanu · XII 2026
+
+9. [Meßtischblatt 2168 (dawniej 785) Bölzig, 1∶25 000, 1934](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) · MAPA  
+   Pomiar 1929, wydanie 1934. Południowy koniec wsi z dworcem („Bf”) i tartakiem („S.W.”), Hammerfließ, Pothaken, Hammer. — Odczyt ze skanu · XII 2026
+
+10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 59](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 73–74 (obrazy 95–96): Allexander Stange lokuje wieś Vlisensteyn na 60 łanach, Schlochau, 30 XI 1356. Odpis z potwierdzenia Zygmunta Augusta, Gdańsk 31 VIII 1552. — Odczyt ze skanu · XII 2026
+
+11. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 119](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 132–133 (obrazy 154–155): Petzche Stange z matką i braćmi oddaje młyn Geroslawowi, wystawione we wsi („in Vlisensteyn”) 25 I 1378. Obejrzano początek (s. 132). — Odczyt ze skanu · XII 2026
+
+12. [Codex epistolaris saeculi decimi quinti, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · DE  
+   „Coczala” wśród wsi zastawionych Włodkowi z Danaborza, 1460 r. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [Rejestr poborowy województwa pomorskiego z 1570 r., wyd. I. T. Baranowski, 1911](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up) · ŁAC  
+   S. 221: „Koczalla villa in qua templum”, 60 łanów, 24 puste; niżej Grabowo w parafii Koczała. — Odczyt ze skanu · XII 2026
+
+14. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 30](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 40 (obraz 62): starosta Stanisław Latalski sprzedaje Martinowi Hintzenowi młyn „auff dem Fließensteinschen Hamer”, Schlochau, 8 VII 1590. — Tekst rozpoznany maszynowo · XII 2026
+
+15. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 74](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 95 (obraz 117): Zygmunt III potwierdza młynarzowi Urbanowi Graße i Martinowi Kanthakowi z Lanken połowę boru sąpolskiego, Warszawa 17 IX 1629. — Odczyt ze skanu · XII 2026
+
+16. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 75](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 95–96 (obrazy 117–118): Zygmunt III potwierdza młyn Dawidowi Hincy, Warszawa 17 IX 1629. Pod tekstem zapis z lustracji 1664 o młynarzu Michale Hincu. — Odczyt ze skanu · XII 2026
+
+17. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 108](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 127–128 (obraz 150): Joanna Katarzyna z Radziwiłłów Leszczyńska daje Jakubowi Hencowi z Hamru „sztukę pustyni” między Hamrem a Koczałą, 26 VI 1662. — Tekst rozpoznany maszynowo · XII 2026
+
+18. [Lustracja województw Prus Królewskich 1664, starostwo człuchowskie, wyd. J. Paczkowski, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 166 (obraz 184): „Wieś Koczała alias Fletenstein”, gburzy dawniej i teraz, ogrodnicy, karczmarze, sołtysi, folwark Hamer. — Odczyt ze skanu · XII 2026
+
+19. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 127](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 144 (obraz 166): podstarości Stanisław Słupecki pozwala wsi rozkopać na rolę bór, za który dotąd dawała miód, 21 I 1673. — Odczyt ze skanu · XII 2026
+
+20. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 138](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 157 (obraz 179): kontrakt wsi Koczali na trzy lata, Człuchów, 15 VII 1696. — Odczyt ze skanu · XII 2026
+
+21. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) · DE  
+   S. 53 wykazu (obraz 201): „Floetenstein”, wieś królewska, kościół macierzysty Eickführ, 52 dymy, amt Baldenburg. — Odczyt ze skanu · XII 2026
+
+22. [J. F. Goldbeck, Vollständige Topographie…, cz. 2, 1789, opis Baldenburga](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=87) · DE  
+   S. 73 (obraz 87): w katolickim kościele w Białym Borze proboszcz z Flötenstein odprawia co trzy tygodnie. — Odczyt ze skanu · XII 2026
+
+23. [A. de Sayve, Souvenirs de Pologne et scènes militaires de la campagne de 1812, wyd. 2, Paryż 1834](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3) · FR  
+   S. 434–437 (obrazy 450–453): Francuz ucieka z Flotenstein przed Kozakami, styczeń 1813. Obejrzane s. 435–436. — Odczyt ze skanu · XII 2026
+
+24. [Aus den Papieren des Ministers und Burggrafen von Marienburg Theodor von Schön, cz. 3, t. 5, 1882](https://www.digitale-sammlungen.de/de/view/bsb12028666?page=222) · DE  
+   S. 206–208 (obrazy 222–224): pisma ministerstwa z 17 VII i 10 XII 1817 w sprawie komendariusza Berenta z Flötenstein i ślubów mieszanych. — Tekst rozpoznany maszynowo · XII 2026
+
+25. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=548) · DE  
+   S. 298 (obraz 548): ks. Hoppe przechodzi z Hammersteinu do Flötenstein (za kroniką miasta Czarne, tam odczyt ze skanu). — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Amtsblatt der Königlichen Regierung zu Danzig, 1829](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35) · DE  
+   Obrazy 35–36: ostrzeżenie z 5 I 1829 przed dwoma podróżnymi, którzy oszukali Lorenza Roggenbucka z Flötenstein. — Odczyt ze skanu · XII 2026
+
+27. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1840](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) · DE  
+   Seminarzyści Martin Freyer i Joseph Prill nauczycielami w okolicy; zapis z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
+
+28. [Topographisch-statistisch-historisches Lexikon von Deutschland, t. II, 1845](https://www.digitale-sammlungen.de/de/view/bsb11121973?page=311) · DE  
+   Obraz 311, hasło Flötenstein: 88 domów, 759 mieszkańców, trzy jarmarki. — Tekst rozpoznany maszynowo · XII 2026
+
+29. [Die Katholische Kirchenreform, 3, 1846](https://www.digitale-sammlungen.de/de/view/bsb11041515?page=91) · DE  
+   S. 83 (obraz 91), dział „Aus Westpreußen”: szydercza notatka o ks. Hoppem z fragmentem jego kazania o rybakach. — Odczyt ze skanu · XII 2026
+
+30. [Frankfurter Journal, 25 II 1859](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655) · DE  
+   Obraz 655: po misji jezuickiej ks. Hoppe odmawia pochówku ewangeliczki na wspólnym cmentarzu, 31 I 1859. — Odczyt ze skanu · XII 2026
+
+31. [Stenographische Berichte über die Verhandlungen des Preußischen Hauses der Abgeordneten, sesja 1859/60, 1860](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) · DE  
+   Journal II nr 44 (obraz 202): nauczyciel Freyer i 26 nauczycieli o płacach; pierwsza posada w Flötenstein 106 talarów 2 srebrne grosze. — Odczyt ze skanu · XII 2026
+
+32. [Adler, „Bericht über den Nothstand in den Kirchspielen Borzyckowo und Flötenstein des Kreises Schlochau und die dadurch erzeugten Krankheiten”, Medicinische Zeitung (Berlin), 1860](https://www.digitale-sammlungen.de/de/view/bsb11506443?page=750) · DE  
+   Sam tytuł sprawozdania w katalogu biblioteki lekarskiej w Waszyngtonie z 1890 r. (obraz 750); treści nie odnaleziono. Adler był lekarzem powiatowym w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Agronomische Zeitung, t. XV, 1860](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) · DE  
+   S. 206 (obraz 214): nieurodzaj i nędza w powiecie Schlochau; bez nazw wsi. — Odczyt ze skanu · XII 2026
+
+34. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1862](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=176) · DE  
+   Od 1 V 1862 codzienna kariolka pocztowa Baldenburg – Flötenstein zamiast posłańca pieszego. — Odczyt ze skanu · XII 2026
+
+35. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) · DE  
+   S. 130–131, nr 77 (obrazy n211–n212): 19 679 mórg, 359 budynków, 169 domów, 1531 mieszkańców, 299 ewangelików i 1227 katolików (dane z 1864 r.). — Odczyt ze skanu · XII 2026
+
+36. [Die Gemeinden und Gutsbezirke des Preussischen Staates, t. 1, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 31 (obrazy 498–499): 188 domów i 1561 osób 1 XII 1871, wyznania, umiejętność czytania, przysiółki. — Odczyt ze skanu · XII 2026
+
+37. [Haus der Abgeordneten, Aktenstück o wyborach w okręgu Konitz–Schlochau, 1874](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98) · DE  
+   Obrazy 98–100: protesty ks. Gronaua z 10 i 11 XI 1873, rentmistrz Larz i pensja trzeciego nauczyciela. — Odczyt ze skanu · XII 2026
+
+38. [Das Reichs-Postgebiet. Topographisch-statistisches Handbuch, cz. 1, 1878](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=89) · DE  
+   Obraz 89: wieś „auf einer Anhöhe”, 1814 mieszkańców, trzecia część na wybudowaniach, latem wyjazdy do pracy. — Odczyt ze skanu · XII 2026
+
+39. [Amtsblatt der Deutschen Reichs-Post- und Telegraphenverwaltung, 1879](https://www.digitale-sammlungen.de/de/view/bsb11383425?page=480) · DE  
+   Obraz 480: urząd telegraficzny w Flötenstein otwarty 14 VII 1879, z telefonem („mit Fernsprecher”). — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Haus der Abgeordneten, Aktenstück nr 228, 1881](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963) · DE  
+   Obrazy 963–964, petycja II 195: zamknięty cmentarz, zakaz chowania zmarłych z innych wsi, spór w komisji. Wniosek przyjęto 12 głosami przeciw 6. — Odczyt ze skanu · XII 2026
+
+41. [Słownik geograficzny Królestwa Polskiego, t. IV, 1883](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240) · PL  
+   S. 236 (obraz 240), „Koczała”: obszar, domy, parafia 2260 dusz, bractwo trzeźwości z 1858 r., szkoła z 237 dziećmi, akt lokacji z datą 1366 zamiast 1356. — Odczyt ze skanu · XII 2026
+
+42. [Germania (Berlin), nr 5, 6 I 1884](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43) · DE  
+   Obraz 43: katolickie dzieci na lekcji katechizmu luterańskiego, w szkole na wybudowaniach. — Odczyt ze skanu · XII 2026
+
+43. [Amberger Volks-Zeitung, X 1883, za „Westpreußisches Volksblatt”](https://www.digitale-sammlungen.de/de/view/bsb11458168?page=394) · DE  
+   Obraz 394, „Schlochau, 8. Oktbr.”: szkoła na wybudowaniach Flötenstein, około 90 dzieci, w tym 70 katolickich, nauczyciel ewangelicki. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Freie deutsche Schulzeitung, r. 18, 1884, za „Westpreußisches Volksblatt”](https://www.digitale-sammlungen.de/de/view/bsb11463859?page=337) · DE  
+   Obraz 337: spór emerytowanego nauczyciela Prilla z rejencją o emeryturę; minister dołożył 200 marek. — Odczyt ze skanu · XII 2026
+
+45. [Westpreußisches Volksblatt (Gdańsk), nr 144, VI 1885](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr144_121129) · DE  
+   Druga korespondencja z Flötenstein, 26 VI 1885: „unsere Gegend ist arm, ist abgelegen”. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Westpreußisches Volksblatt (Gdańsk), nr 158, VII 1885](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up) · DE  
+   Trzecia strona numeru (obraz n2), korespondencja z Flötenstein: cieśla N. zawisł na linie na wieży kościoła, uratował go listonosz Roggenbuck. — Odczyt ze skanu · XII 2026
+
+47. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+   S. 158–159, nr 28 (obrazy 172–173): 4915 ha, 219 domów, 1769 osób, parafie i urzędy. — Odczyt ze skanu · XII 2026
+
+48. [Thorner Ostdeutsche Zeitung, nr 204, 1 IX 1897](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026) · DE  
+   Notatka „Baldenburg, 28. August”: siedemnastolatek uciekł z aresztu z tęsknoty za rodzicami w Flötenstein i rano wrócił. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Bericht über die Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1897](https://www.digitale-sammlungen.de/de/view/bsb11810818?page=110) · DE  
+   S. 108: „der allerärmsten Gemeinde”, pastor mieszka na poddaszu szkoły. — Odczyt ze skanu · XII 2026
+
+50. [Bericht über die 52. Hauptversammlung des Evangelischen Vereins der Gustav-Adolf-Stiftung, 1899](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265) · DE  
+   S. 259–266 (obrazy 261–268): kazanie pastora Schmökla dla młodzieży w Brunszwiku 19 IX 1899; s. 263–264 o ludziach z Flötenstein (obejrzane). — Odczyt ze skanu · XII 2026
+
+51. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=193) · DE  
+   S. 178 (obraz 193): siedziba parafii ewangelickiej przeniesiona z Darsen do Flötenstein od 15 V 1900. — Odczyt ze skanu · XII 2026
+
+52. [Thorner Ostdeutsche Zeitung, nr 257, 1 XI 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up) · DE  
+   Druga strona numeru (obraz n1), notatka „Schlochau, 30. Oktober”: pociąg roboczy najechał na inny na stacji Flötenstein. — Odczyt ze skanu · XII 2026
+
+53. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) · DE  
+   Obraz n124, obwód szkolny Prechlau, nr 9 i 10: szkoły we Flötenstein i na wybudowaniach, nauczyciele z datami urodzenia i latami seminarium. — Odczyt ze skanu · XII 2026
+
+54. [Thorner Zeitung, nr 204, 1 IX 1889](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386868) · DE  
+   „Viehpreise”: na jarmarku we Flötenstein kupiono 500 sztuk młodego bydła. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Thorner Ostdeutsche Zeitung, 24 V 1891](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up) · DE  
+   Druga strona numeru (obraz n1), notatka „Schlochau, 22. Mai”: piorun w wieżę kościoła w Flötenstein, pożar po kwadransie, nieobecny proboszcz i kościelny. — Odczyt ze skanu · XII 2026
+
+56. [Der Gesellige (Grudziądz), nr 121, V 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up) · DE  
+   Obraz n4, lewa szpalta u dołu: sprostowanie ks. Gronaua o tym, co uratowano, na ile ubezpieczono kościół i ile jest w kasie parafii. — Odczyt ze skanu · XII 2026
+
+57. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   S. 156–157, nr 28 (obrazy 172–173): 219 domów, 1947 osób; parafia ewangelicka już w miejscu. — Odczyt ze skanu · XII 2026
+
+58. [Gazeta z Elbląga, 1898](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677) · DE  
+   Anna Mix, służąca z Flötenstein, podaje się w Przechlewie za porwaną przez Cyganów (opis w materiale Przechlewa). — Odczyt ze skanu · XII 2026
+
+59. [Thorner Ostdeutsche Zeitung, 31 VIII 1894](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818) · DE  
+   Notatka z powiatu Schlochau, 27 VIII 1894: trzy żetony zamiast złotych dwudziestomarkówek, handlarz przyłapany na jarmarku w Flötenstein. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+   S. 112–113, nr 28: 4741,8 ha, 233 domy, 2003 osoby, w tym 270 ewangelików i 1726 katolików. — Odczyt ze skanu · XII 2026
+
+61. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   S. 52–53, nr 28: 246 domów, 2006 osób, języki. — Odczyt ze skanu · XII 2026
+
+62. [Wykaz szkół powszechnych, Grenzmark Posen-Westpreußen, stan na 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) · DE  
+   S. 72, nr 103–106: szkoły Flötenstein, Flötenstein (Abbau) i Flemmingsort. — Odczyt ze skanu · XII 2026
+
+63. [R. Drozd, Ludność ukraińska na Ziemiach Odzyskanych, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 237: Koczała, stan 14 IX 1947: 108 rodzin polskich i 61 ukraińskich; gmina 494 i 253. — Odczyt ze skanu · XII 2026
+
+64. [Dziennik Człuchowski, 17 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570) · PL  
+   60 lat szkoły: Alfons Zabłoński, 26 uczniów, lampa karbidowa, otwarcie 19 II 1946. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Bałtycki / Dziennik Człuchowski, 18 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629) · PL  
+   60 lat OSP: pierwsza akcja 20 IV 1946, motopompa, trzy wiadra, konie od rolników; stary cmentarz. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Głos Koszaliński / Głos Słupski, 7 V 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464) · PL  
+   Reportaż „Brat brata rodził” o PGR Koczała II, dyrektor Zdzisław Szkutnik. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Głos Koszaliński / Głos Słupski, X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70632) · PL  
+   PGR Koczała II po raz pierwszy z dochodem; brygady i plony. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Głos Koszaliński / Głos Słupski, VI 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70486) · PL  
+   Wczasy na kwaterach w Koczale, turnus 93 osoby. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Głos Koszaliński / Głos Słupski, VIII 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73062) · PL  
+   Koczała wygrywa konkurs „najlepsza kwatera”. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Głos Pomorza / „Zbliżenia”, przełom 1981 i 1982 (autor: Jerzy Lesiak)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645) · PL  
+   Pogotowie strajkowe na fermie w Płociczu przy PGR Koczała, spór o premie, dane o fermie. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Głos Pomorza / „Zbliżenia”, 4 XI 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) · PL  
+   Reportaż „Gmina na peryferiach”: pusta wieś, „Polonez” i „Samanta”, obroniona stacja PKP. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Katastrofa samolotu MiG-23 w Koczale, Wikipedia](https://pl.wikipedia.org/wiki/Katastrofa_samolotu_MiG-23_w_Koczale) · PL  
+   13 XI 1985, MiG-23 MF nr 105 z 28. pułku w Słupsku-Redzikowie, śmierć ppor. Zbigniewa Krupy. — Opracowanie wtórne · odczyt XII 2026
+
+73. [Głos Pomorza, 7–8 X 1995](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) · PL  
+   Decyzja o rozbiórce toru Słosinko – Przechlewo; z Bielska 5–6 wagonów drewna dziennie. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Dziennik Człuchowski, 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
+   Pociągi nie jeżdżą od 1991 r. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Dziennik Człuchowski, 28 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
+   Nowe płyty na grobach ks. Gronaua i ks. Sporsa. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Dziennik Człuchowski, 17 IV 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350) · PL  
+   15 lat Poldanoru, czwarta biogazownia, żart wójta. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Dziennik Bałtycki / Dziennik Człuchowski, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
+   Dom kultury w dawnym kościele, przedtem sala gimnastyczna; remont. Roku 1977 artykuł nie podaje. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Flötenstein: 1925: 1818, 1933: 1907, 1939: 1843. — Sprawdzono ze źródłem · XII 2026
+
+79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+80. [Wieża kościoła w Koczale, fotografia, 16 IX 2026](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(33).jpg) · PL  
+   Autor: Tournasol7, Wikimedia Commons, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+81. [Ambona w kościele w Koczale, fotografia, 16 IX 2026](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) · PL  
+   Autor: Tournasol7, Wikimedia Commons, CC BY-SA 4.0. Pod amboną figura Samsona. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i francuskie omówiono po polsku. Dokumenty z lat 1356 i 1378 oraz spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Lokalne opracowania podają też daty wcześniejsze niż 1356 rok, ale nie znaleźliśmy dla nich dokumentów. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).

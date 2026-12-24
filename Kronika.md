@@ -486,7 +486,7 @@ Wybudowania Koczały. W 1871 roku mieszkały tu 172 osoby. [36](https://www.di
 
 Wybudowania Koczały. W 1871 roku mieszkało tu 96 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od jeziora do stacji
 

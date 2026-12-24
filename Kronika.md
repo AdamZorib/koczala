@@ -236,7 +236,7 @@ W 1939 roku Koczała miała 1843 mieszkańców i 202 gospodarstwa. Pod wzglę
 
 ### Czego nie wiemy
 
-O latach wojny wiemy mało. Nie znaleźliśmy relacji o tym, jak do wsi weszła Armia Czerwona. W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [82](http://stalag2b.free.fr/KO5caen%20063.jpg) Nie znaleźliśmy relacji o tym, jak do wsi weszła Armia Czerwona. W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ## Od 1945 · Siedemnasty dyrektor
 
@@ -353,6 +353,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1927** — Cztery szkoły w jednej gminie. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
 **1939** — 1843 mieszkańców. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+**IX 1944** — 36 francuskich jeńców w okręgu Koczała. [82](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 **19 II 1946** — Otwarcie polskiej szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
 
@@ -772,6 +774,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Ambona w kościele w Koczale, fotografia, 16 IX 2026](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) · PL  
    Autor: Tournasol7, Wikimedia Commons, CC BY-SA 4.0. Pod amboną figura Samsona. — Sprawdzono ze źródłem · XII 2026
+
+82. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
+   S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Flötenstein 36. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

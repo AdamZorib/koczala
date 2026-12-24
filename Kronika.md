@@ -18,7 +18,7 @@ Dokument wsi, fragmenty dwóch stron. Druk z 1921 roku. [10](https://polona.pl
 
 ### Młyn stoi
 
-Dwadzieścia jeden lat później młyn już stał. 25 stycznia 1378 roku Petzche Stange z matką i braćmi wystawił na niego dokument młynarzowi imieniem Geroslaw, który już tu mełł. Młynarz płacił dziesięć marek rocznie, a do tego oddawał piętnaście kur. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+25 stycznia 1378 roku młyn już stał. Tego dnia Petzche Stange z matką i braćmi wystawił na niego dokument młynarzowi imieniem Geroslaw, który już tu mełł. Młynarz płacił dziesięć marek rocznie, a do tego oddawał piętnaście kur. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Czterdzieści osiem pustych łanów
 
@@ -246,7 +246,7 @@ Alfons Zabłoński zaczął zbierać meble, zanim dostał pozwolenie na szkołę
 
 ### Trzy wiadra
 
-Dwa miesiące później strażacy pojechali do pierwszego pożaru. Mieli ręczną pompę, beczkowóz, dwie drabiny, dziesięć łopat i trzy wiadra. Konie pożyczali od rolników. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+W kwietniu 1946 roku strażacy pojechali do pierwszego pożaru. Mieli ręczną pompę, beczkowóz, dwie drabiny, dziesięć łopat i trzy wiadra. Konie pożyczali od rolników. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
 
 ### Sąsiedzi
 
@@ -272,7 +272,7 @@ W 1980 roku otwarto w pobliskim Płociczu wielką fermę na osiemnaście tysi
 
 ### „Gmina na peryferiach”
 
-Rok później przyjechała reporterka. O siedemnastej wieś była pusta i ciemna. Tętniły życiem tylko restauracja „Polonez” i kawiarnia „Samanta”. W domu kultury było zimno, bo zabrakło pieniędzy na palacza. Dentysty nie było od roku. Kto zapisał się w Miastku na początku września, dostawał termin na 24 listopada. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
+W 1986 roku przyjechała reporterka. O siedemnastej wieś była pusta i ciemna. Tętniły życiem tylko restauracja „Polonez” i kawiarnia „Samanta”. W domu kultury było zimno, bo zabrakło pieniędzy na palacza. Dentysty nie było od roku. Kto zapisał się w Miastku na początku września, dostawał termin na 24 listopada. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
 
 W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. Na początku lat dziewięćdziesiątych pociągi przestały jeździć. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
 
@@ -484,7 +484,7 @@ Wybudowania Koczały. W 1871 roku mieszkały tu 172 osoby. [36](https://www.di
 
 Wybudowania Koczały. W 1871 roku mieszkało tu 96 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od jeziora do stacji
 

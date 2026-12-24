@@ -236,7 +236,7 @@ W 1939 roku Koczała miała 1843 mieszkańców i 202 gospodarstwa. Pod wzglę
 
 ### Czego nie wiemy
 
-O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [82](http://stalag2b.free.fr/KO5caen%20063.jpg) Nie znaleźliśmy relacji o tym, jak do wsi weszła Armia Czerwona. W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [82](http://stalag2b.free.fr/KO5caen%20063.jpg) Na początku marca 1945 roku Koczałę zajęła radziecka 19. armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ## Od 1945 · Siedemnasty dyrektor
 
@@ -355,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1939** — 1843 mieszkańców. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 **IX 1944** — 36 francuskich jeńców w okręgu Koczała. [82](http://stalag2b.free.fr/KO5caen%20063.jpg)
+
+**III 1945** — Wieś zajmuje 19. armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **19 II 1946** — Otwarcie polskiej szkoły. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
 
@@ -777,6 +779,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
    S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Flötenstein 36. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
+
+83. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku. Koczała na początku marca, razem z Bielskiem i Łękinią, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

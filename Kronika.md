@@ -112,7 +112,7 @@ Wiadomość o Koczale w gazecie z Frankfurtu. [30](https://www.digitale-samml
 
 W powiecie był głód. Po kilku słabych latach przyszły susza, grad, nocne przymrozki i szarańcza. Gazeta pisała o ludziach, którzy półnadzy żebrzą w sąsiednich powiatach. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) Lekarz powiatowy ogłosił sprawozdanie o nędzy w parafii Koczała i o chorobach, które z niej wynikły. Znamy tylko jego tytuł. [32](https://www.digitale-sammlungen.de/de/view/bsb11506443?page=750)
 
-Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa odłożyła prośbę. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa odłożyła prośbę. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 ### Wóz pocztowy o dziewiątej
 
@@ -128,7 +128,7 @@ W 1871 roku mieszkało tu 1561 osób. W samej wsi 909, reszta w zagrodach r
 
 Wieś zbudowała nową szkołę i co rok musiała znaleźć 150 talarów na trzeciego nauczyciela. Jesienią 1873 roku były wybory. Tak opisano je w skargach do sejmu. Zarządca dóbr państwowych z Białego Boru zapytał sołtysa, jak zagłosuje sześciu elektorów z Koczały. Na katolicką partię Centrum, usłyszał. Poradził więc, żeby wybrali landrata albo chociaż zostali w domu. Wtedy zadba o to, żeby nauczycielowi płaciło państwo. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
 
-Młynarzowi spod Łękini obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+Młynarzowi spod [Łękini](https://adamzorib.github.io/lekinia/) obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
 
 ### „Epidemia zdrowia”
 
@@ -482,7 +482,7 @@ Wybudowania Koczały. W 1871 roku mieszkały tu 172 osoby. [36](https://www.di
 
 Wybudowania Koczały. W 1871 roku mieszkało tu 96 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**Kroniki okolicy** [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od jeziora do stacji
 

@@ -162,6 +162,12 @@ Ksiądz Gronau dał mu ostatnie namaszczenie. Ludzie próbowali go ocucić. Po j
 
 Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
 
+### Zaraza raków
+
+W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. Wpuszczono tam wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
+
+W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła w 1885 roku i wolno, ale bez przerwy szła w górę rzeki. Gdzie się pojawiła, ginęły wszystkie duże raki. Zostawały tylko najmłodsze. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
+
 ### Dwadzieścia marek w fenigach
 
 W maju 1891 roku w tę samą wieżę uderzył piorun. Dopiero po kwadransie pokazał się ogień. Kościół był w większości z drewna i spłonął cały. Proboszcza i kościelnego nie było akurat na miejscu. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
@@ -242,7 +248,7 @@ W 1939 roku Koczała miała 1843 mieszkańców i 202 gospodarstwa. Pod wzglę
 
 ### Czego nie wiemy
 
-O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [84](http://stalag2b.free.fr/KO5caen%20063.jpg) Na początku marca 1945 roku Koczałę zajęła radziecka 19. armia. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [84](http://stalag2b.free.fr/KO5caen%20063.jpg) Na początku marca 1945 roku Koczałę zajęła radziecka 19. armia. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Koczały, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Georg Kappisch, Johannes Lietz, Johann Roggenbuck i Peter Thom, robotnik fabryczny Wilhelm Ketelhut i palacz Franz Michalke. Na początku 1945 roku najmłodszy miał 41 lat, najstarszy 55. Ślad po trzech urywa się w samej wsi, w styczniu i lutym 1945 roku. [90](https://archive.org/details/vc-vermiss/page/n4) W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ## Od 1945 · Siedemnasty dyrektor
 
@@ -347,6 +353,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1884** — Minister dokłada Prillowi 200 marek. [44](https://www.digitale-sammlungen.de/de/view/bsb11463859?page=337)
 
 **VII 1885** — Listonosz ratuje cieślę na wieży. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+**1889** — Zaraza raków w jeziorze Lepzinsee. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
 **V 1891** — Piorun pali kościół. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
 
@@ -804,6 +812,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Formy ochrony przyrody w Nadleśnictwie Niedźwiady](https://www.gov.pl/attachment/6ce79e5a-f241-4a07-9617-2e654a2c73a0) · PL  
    Wykaz rezerwatów i osiemnastu dębów, pomników przyrody. — Sprawdzono ze źródłem · XII 2026
+
+88. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 2, sprawozdanie za rok 1888/89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117) · DE  
+   S. 10: sieje wpuszczone do jezior Lepzinsee i Dümensee koło Flötenstein. — Odczyt ze skanu · XII 2026
+
+89. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 2, sprawozdanie za rok 1888/89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) · DE  
+   S. 13–14: zaraza raków w dorzeczu Brdy i w jeziorze Lepzinsee. Zostają tylko najmłodsze. — Odczyt ze skanu · XII 2026
+
+90. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Kappisch, Ketelhut, Lietz, Michalke, Roggenbuck (n4) i Thom (n5), wszyscy z Flötenstein. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

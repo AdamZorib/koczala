@@ -84,6 +84,12 @@ Sam pojechał z sołtysem pod kościół na wzgórzu. Zobaczył dwudziestu, mo�
 
 Wspomnienia oficera Auguste’a de Sayve, dwa fragmenty. Druk z 1834 roku. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Flötenstein”, czyli szkoła wiejska w Koczale. [111](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Osobno, na własne nazwisko, zamówił ją też proboszcz z Koczały, Splettstöser. [112](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [111](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Fałszywe złoto
 
 W grudniu 1828 roku dwaj podróżni pożyczyli od gospodarza Lorenza Roggenbucka sześćdziesiąt talarów. W zastaw zostawili łańcuch, podobno złoty, pierścionek z kiepskiego złota z napisem „pure”, srebrne kolczyki i szpilkę. Kolczyki i szpilka miały kamienie ze szkła. Całość była warta trzy talary. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
@@ -144,7 +150,7 @@ W 1871 roku mieszkało tu 1561 osób. W samej wsi 909, reszta w zagrodach r
 
 Wieś zbudowała nową szkołę i co rok musiała znaleźć 150 talarów na trzeciego nauczyciela. Jesienią 1873 roku były wybory. Tak opisano je w skargach do sejmu. Zarządca dóbr państwowych z Białego Boru zapytał sołtysa, jak zagłosuje sześciu elektorów z Koczały. Na katolicką partię Centrum, usłyszał. Poradził więc, żeby wybrali landrata albo chociaż zostali w domu. Wtedy zadba o to, żeby nauczycielowi płaciło państwo. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
 
-Młynarzowi spod Łękini obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+Młynarzowi spod Łękini obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98) W lutym 1874 roku sejm kazał jednak zbadać te wybory. W maju komisja jednomyślnie uznała je za nieważne, ale skończyła się sesja i posłowie nie zdążyli zagłosować. W 1875 roku landrat dostał urząd w prowincji Hanower i stracił mandat. [108](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739)
 
 ### „Epidemia zdrowia”
 
@@ -182,7 +188,13 @@ Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.
 
 W 1881 roku katolickie szkoły w Koczale i [Łękini](https://adamzorib.github.io/lekinia/) dostały nowego opiekuna z urzędu. Dotychczasowy inspektor, Hartmann z Koczały, sam poprosił o zwolnienie. Zastąpił go Treichel, inspektor z Człuchowa. [101](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=863) Treichel był protestantem. Berliński dziennik katolików „Germania” zapytał: „Czy naprawdę nie znalazł się żaden katolicki inspektor?” [102](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9)
 
-Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze [Starzna](https://adamzorib.github.io/starzno/). W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
+Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze Starzna. W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
+
+### Czterej na liście skazanych
+
+18 maja 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy z okolicy. Czterej byli z Koczały: syn gospodarza Peter Paul Lietz, krawiec Franz August Lietz, gospodarz Joseph Roggenbuck i robotnik Mathias Fritz. Każdy miał zapłacić 50 marek albo iść na dziesięć dni do aresztu. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
+
+Najpewniej wyjechali z kraju bez pozwolenia. Rezerwistów za to karano. [110](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) Dokąd pojechali i czy wrócili, nie wiemy. Na tej samej liście są sąsiedzi ze [Starzna](https://adamzorib.github.io/starzno/#bezpozwolenia1885) i [Brzezia](https://adamzorib.github.io/brzezie/#wollschlager).
 
 ### Kocimiętka
 
@@ -374,6 +386,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1813** — Kozacy podchodzą pod wieś. [23](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
 
+**1823** — Szkoła w Koczale zamawia kronikę wydaną w Królewcu. [111](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+
 **12 XII 1828** — Lorenz Roggenbuck pożycza 60 talarów pod fałszywe złoto. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
 
 **1846** — Pismo drukuje kawałek kazania księdza Hoppego. [29](https://www.digitale-sammlungen.de/de/view/bsb11041515?page=91)
@@ -391,6 +405,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 I 1884** — Gazeta o lekcjach od szóstej rano. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
 
 **1884** — Minister dokłada Prillowi 200 marek. [44](https://www.digitale-sammlungen.de/de/view/bsb11463859?page=337)
+
+**18 V 1885** — Wyrok na czterech dawnych żołnierzy z Koczały. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
 
 **VII 1885** — Listonosz ratuje cieślę na wieży. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
 
@@ -916,6 +932,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
    S. 27: 21 V 1946 roku oddział jedzie w stronę Koczały, następnego dnia obława. — Opracowanie historyka · odczyt XII 2026
+
+108. [Stenographische Berichte des Hauses der Abgeordneten, 1875, sprawozdanie o wyborach w okręgu Chojnice–Człuchów](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739) · DE  
+   Uchwała z 11 II 1874, wniosek komisji z 20 V 1874 i utrata mandatu przez landrata von Ovena 20 III 1875. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Oeffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder nr 25, 24 VI 1885, s. 575](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817) · DE  
+   Wyrok sądu w Białym Borze z 18 V 1885 na trzynastu dawnych żołnierzy, wśród nich czterech z Flötenstein. — Odczyt ze skanu · XII 2026
+
+110. [Strafgesetzbuch für das Deutsche Reich, nowe brzmienie, 1876](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) · DE  
+   § 360 nr 3: kara dla rezerwistów, którzy bez pozwolenia wyjeżdżają z kraju. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Flötenstein”. — Odczyt ze skanu · XII 2026
+
+112. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Propst Splettstöser zu Flötenstein”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

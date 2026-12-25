@@ -6,6 +6,10 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Koczała to duża wieś na północy powiatu człuchowskiego, wśród lasów i jezior. Dziś jest siedzibą gminy. Do 1945 roku nazywała się Flötenstein, ale polska nazwa też jest stara. W 1460 roku zapisano ją jako „Coczala”. [12](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
+### Dwie urny
+
+Ludzie byli w tych stronach najpewniej dużo wcześniej, niż powstała wieś. Jesienią 1906 roku przy orce na polu Antona Schülkego w Koczale odkryto grób skrzynkowy, czyli zbudowany z kamieni jak skrzynia. Były w nim dwie urny z kośćmi i popiołem. Większa miała kamienną pokrywę i była tylko trochę uszkodzona. Mniejsza rozpadła się przy wyjmowaniu. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1) Ile lat miał grób i gdzie trafiły urny, gazeta nie napisała.
+
 ### Dzień świętego Andrzeja
 
 30 listopada 1356 roku Alexander Stange oddał wieś sołtysowi. Sołtys nazywał się Hermann. Miał osadzić ludzi na sześćdziesięciu [łanach](https://adamzorib.github.io/czarne/slownik.html#lan). Przez dziewięć lat nic nie płacili. Potem z każdego łanu co rok czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury na Trzech Króli i jeden dzień pracy. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -270,6 +274,10 @@ W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień pr
 
 Zimą 1898 roku służąca z Koczały, Anna Mix, uciekła ze służby i opowiadała, że porwali ją Cyganie. O mało nie doszło do nieszczęścia. Opisujemy to w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#anna). [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
+### Szewc od odkażania
+
+Jesienią 1906 roku szewc August Volz z Koczały zdał w Gdańsku państwowy egzamin na dezynfektora. Taki człowiek odkażał mieszkania po chorobach zakaźnych. Zdało dziesięć osób, wśród nich grabarz, nocny stróż, właściciel gospody i rybak. [118](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
+
 ### Trzecie miejsce
 
 W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównano duże wsie w Prusach Zachodnich. W Koczale 81 na stu mieszkańców to byli katolicy mówiący po niemiecku. Wyżej na liście stoją tylko dwie wsie, a na pierwszym miejscu [Brzezie](https://adamzorib.github.io/brzezie/). [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
@@ -433,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1905** — Gazeta pisze o nowym kole nauczycieli. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
 
 **8 V 1906** — Zapowiedziana konsekracja kościoła i jubileusz księdza Gronaua. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1)
+
+**XI 1906** — Na polu Antona Schülkego odkryto grób z dwiema urnami. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1)
 
 **1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
@@ -971,6 +981,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2275, 2277 i 2283](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) · DE  
    Komisja sejmu: siedmiu elektorów z Koczały wybrano ważnie. Na s. 2277 ich nazwiska, na s. 2283 skarga na landrata. — Odczyt ze skanu · XII 2026
+
+117. [Thorner Zeitung, 15 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1) · DE  
+   Wiadomość z 13 listopada: na polu Antona Schülkego w Koczale odkryto grób z dwiema urnami. — Odczyt ze skanu · XII 2026
+
+118. [Thorner Zeitung, 20 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1) · DE  
+   Lista dziesięciu osób, które zdały w Gdańsku egzamin na dezynfektora. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -50,7 +50,7 @@ W 1664 roku, po wojnie ze Szwedami, spisano wieś. [Gburów](https://adamzorib
 
 ### Drzewa bez pszczół
 
-Wieś trzymała pół boru i co rok oddawała za to miód do zamku w [Człuchowie](https://adamzorib.github.io/czluchow/). Pszczoły żyły w barciach, czyli w dziuplach drzew. W styczniu 1673 roku gospodarze przyszli z prośbą. Drzewa uschły i nie ma skąd brać całego miodu. Czy mogą zrobić z tego pole? Zastępca starosty pojechał, obejrzał bór i się zgodził. Miód mieli jednak oddawać dalej, a od 1675 roku jeszcze po trzy złote na świętego Marcina. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Wieś trzymała pół boru i co rok oddawała za to miód do zamku w Człuchowie. Pszczoły żyły w barciach, czyli w dziuplach drzew. W styczniu 1673 roku gospodarze przyszli z prośbą. Drzewa uschły i nie ma skąd brać całego miodu. Czy mogą zrobić z tego pole? Zastępca starosty pojechał, obejrzał bór i się zgodził. Miód mieli jednak oddawać dalej, a od 1675 roku jeszcze po trzy złote na świętego Marcina. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Ten kawałek należał dawniej do boru sąpolskiego. O tym borze już w 1629 roku zapisano, że kiedyś były tam pszczoły, a teraz jest rola. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -130,7 +130,7 @@ Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlun
 
 ### Wóz pocztowy o dziewiątej
 
-Od 1 maja 1862 roku codziennie o dziewiątej wyjeżdżał z Białego Boru lekki wóz z pocztą. O jedenastej piętnaście był w Koczale, o czwartej ruszał z powrotem. [34](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=176) W 1879 roku wieś dostała telegraf, od razu z telefonem. [39](https://www.digitale-sammlungen.de/de/view/bsb11383425?page=480)
+Od 1 maja 1862 roku codziennie o dziewiątej wyjeżdżał z Białego Boru lekki wóz z pocztą. O jedenastej piętnaście był w Koczale, o czwartej ruszał z powrotem. [34](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=176) W 1879 roku wieś dostała telegraf, od razu z telefonem. [39](https://www.digitale-sammlungen.de/de/view/bsb11383425?page=480) Służył najpewniej do przekazywania telegramów. W 1898 roku każdy mógł już przyjść na pocztę i zadzwonić, na przykład do Przechlewa albo Człuchowa. Trzy minuty kosztowały 25 fenigów. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Rabin z Koczały
 
@@ -210,9 +210,15 @@ W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały,
 
 W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła w 1885 roku i wolno, ale bez przerwy szła w górę rzeki. Gdzie się pojawiła, ginęły wszystkie duże raki. Zostawały tylko najmłodsze. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
+### Kosa i osełka
+
+Jesienią 1890 roku do dworu w Starej Brdzie, niedaleko Koczały, przyszedł mocno pijany przodownik Trabandt, a z nim inni robotnicy z kosami. Właściciel, pan von Puttkammer, spokojnie kazał mu odłożyć kosę i odejść. Trabandt rzucił się na niego. Puttkammer potknął się o kamień, obaj upadli i kosa wypadła przodownikowi z ręki. Ktoś szybko ją zabrał. Wtedy Trabandt wyjął z kieszeni kamień do ostrzenia i bił nim dalej. Puttkammer wyszedł z tego z lekkimi ranami. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
+
+W marcu 1891 roku Trabandt stanął przed sądem w [Człuchowie](https://adamzorib.github.io/czluchow/). Mówił, że był pijany i nie wiedział, co robi. Oskarżyciel chciał dla niego sześciu miesięcy więzienia. Sąd dał dziewięć, bo przodownik ma dawać innym dobry przykład. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
+
 ### Dwadzieścia marek w fenigach
 
-W maju 1891 roku w tę samą wieżę uderzył piorun. Dopiero po kwadransie pokazał się ogień. Kościół był w większości z drewna i spłonął cały. Proboszcza i kościelnego nie było akurat na miejscu. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
+W maju 1891 roku w wieżę, na której sześć lat wcześniej zawisł cieśla, uderzył piorun. Dopiero po kwadransie pokazał się ogień. Kościół był w większości z drewna i spłonął cały. Proboszcza i kościelnego nie było akurat na miejscu. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
 
 ![„Wczoraj wieczorem piorun uderzył w wieżę”](assets/pozar1891.webp)
 
@@ -263,6 +269,10 @@ Do sejmu w Berlinie głosowano w trzech klasach, według podatku. Kto płacił
 Z tego powodu unieważniono wybór elektorów w obu klasach. Komisja sejmowa uznała, że niesłusznie. Spis był wyłożony i nikt go nie poprawił. [57](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=778)
 
 W 1898 roku skreślono całą siódemkę elektorów z Koczały. Wieś miała dwa obwody, a zrobiono jedną listę wyborców. W marcu 1899 roku komisja sejmu jednogłośnie uznała, że to błahy powód i że wybrano ich ważnie. Byli to Roman Schalapski, Julius Schalapski, Joseph Roggenbuck, Johann Roggenbuck, Johann Bork, Carl Langkafel i Otto Gronau, najpewniej proboszcz. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Tak samo skreślono ośmiu elektorów z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wybory1873). Skarga zarzucała, że winny był sam landrat Kersten, bo przysłał do każdej z tych wsi tylko jeden formularz na listę. Pisała też, że w tamtym dziesięcioleciu wybory elektorów w Koczale unieważniano regularnie. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
+
+### Ogier na kredyt
+
+Naczelnik okręgu Trabandt namówił gospodarzy z okręgów Koczały i [Brzezia](https://adamzorib.github.io/brzezie/), żeby razem hodowali konie. Zgłosili dość klaczy i latem 1894 roku założyli związek. Minister pożyczył im bez odsetek 1820 marek na ogiera. Miał stać w miejscowości Hammer. To najpewniej Hamer, kilka kilometrów na południe od Koczały. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
 
 ### Z tęsknoty
 
@@ -427,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1885** — Listonosz ratuje cieślę na wieży. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
 
 **1889** — Zaraza raków w jeziorze Lepzinsee. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
+
+**jesień 1890** — Pijany przodownik rzuca się z kosą na właściciela Starej Brdy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
 
 **V 1891** — Piorun pali kościół. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
 
@@ -992,6 +1004,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+120. [„Der Gesellige”, Grudziądz, nr 204, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2) · DE  
+   Wiadomość znad granicy pomorskiej z 29 sierpnia: związek hodowli koni — Odczyt ze skanu · XII 2026
+
+121. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+122. [„Der Gesellige”, Grudziądz, nr 58, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 7 marca: przodownik z Altbraa przed sądem — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

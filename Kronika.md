@@ -254,6 +254,8 @@ W sierpniu 1889 roku na jednym jarmarku w Koczale kupiono pięćset sztuk mł
 
 W 1894 roku pewien robotnik sprzedał krowę w Czarnem i dostał złote monety. Kiedy je przeliczył, zobaczył, że trzy z nich to żetony do gry. Pojechał na jarmark do Koczały, odszukał handlarza i zapytał go przy żandarmie. To był tylko żart, odpowiedział handlarz, i oddał prawdziwe pieniądze. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818)
 
+Latem 1895 roku w powiecie wybierano najlepsze małe gospodarstwa. Do końca zostało ich czternaście, a dwa były w Koczale, Sprafkego i Schülkego. Nagród nie dostali. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
 ### Siedemdziesiąt trzy fenigi
 
 Do sejmu w Berlinie głosowano w trzech klasach, według podatku. Kto płacił więcej, należał do wyższej. W 1893 roku w Koczale pomylono dwóch ludzi. Johann Gollnich płacił 5 marek i 3 fenigi i trafił do drugiej klasy. Franz Michalka płacił o 73 fenigi więcej, a wpisano go do trzeciej. [57](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=778)
@@ -987,6 +989,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Thorner Zeitung, 20 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1) · DE  
    Lista dziesięciu osób, które zdały w Gdańsku egzamin na dezynfektora. — Odczyt ze skanu · XII 2026
+
+119. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -46,7 +46,7 @@ W 1664 roku, po wojnie ze Szwedami, spisano wieś. [Gburów](https://adamzorib
 
 ### Drzewa bez pszczół
 
-Wieś trzymała pół boru i co rok oddawała za to miód do zamku w Człuchowie. Pszczoły żyły w barciach, czyli w dziuplach drzew. W styczniu 1673 roku gospodarze przyszli z prośbą. Drzewa uschły i nie ma skąd brać całego miodu. Czy mogą zrobić z tego pole? Zastępca starosty pojechał, obejrzał bór i się zgodził. Miód mieli jednak oddawać dalej, a od 1675 roku jeszcze po trzy złote na świętego Marcina. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Wieś trzymała pół boru i co rok oddawała za to miód do zamku w [Człuchowie](https://adamzorib.github.io/czluchow/). Pszczoły żyły w barciach, czyli w dziuplach drzew. W styczniu 1673 roku gospodarze przyszli z prośbą. Drzewa uschły i nie ma skąd brać całego miodu. Czy mogą zrobić z tego pole? Zastępca starosty pojechał, obejrzał bór i się zgodził. Miód mieli jednak oddawać dalej, a od 1675 roku jeszcze po trzy złote na świętego Marcina. [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Ten kawałek należał dawniej do boru sąpolskiego. O tym borze już w 1629 roku zapisano, że kiedyś były tam pszczoły, a teraz jest rola. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -274,19 +274,19 @@ W 1980 roku otwarto w pobliskim Płociczu wielką fermę na osiemnaście tysi
 
 W 1986 roku przyjechała reporterka. O siedemnastej wieś była pusta i ciemna. Tętniły życiem tylko restauracja „Polonez” i kawiarnia „Samanta”. W domu kultury było zimno, bo zabrakło pieniędzy na palacza. Dentysty nie było od roku. Kto zapisał się w Miastku na początku września, dostawał termin na 24 listopada. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
 
-W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. Na początku lat dziewięćdziesiątych pociągi przestały jeździć. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. Ostatni pociąg osobowy przejechał przez wieś w połowie 1991 roku, a rok później ostatni towarowy. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Po torach został szlak. W 2007 roku wójt chciał zrobić na nim trasę rowerową. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 ### Co zostało na Babylonie
 
-Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
+Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
 
 ### Dwa groby
 
-W 2004 roku na grobach księży Gronaua i Sporsa położono pamiątkowe kamienne płyty. Pomysł wyszedł od doktora Joachima Sporsa spod Stuttgartu, a zajął się tym Jacek Bublewicz z Koczały. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+W 2004 roku na grobach księży Gronaua i Sporsa położono pamiątkowe kamienne płyty. Pomysł wyszedł od doktora Joachima Sporsa spod Stuttgartu, a zajął się tym Jacek Bublewicz z Koczały. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
 ### Duńczycy i prąd
 
-W 2009 roku duńska firma otworzyła tu wytwórnię prądu z biogazu. Wójt żartował, że jednej rzeczy firma przez piętnaście lat nie załatwiła. „Żaden Duńczyk nie poślubił jeszcze Polki z Koczały”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+W 2009 roku duńska firma otworzyła tu wytwórnię prądu z biogazu. Wójt żartował, że jednej rzeczy firma przez piętnaście lat nie załatwiła. „Żaden Duńczyk nie poślubił jeszcze Polki z Koczały”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
 
 ### Klon i kapsuła
 
@@ -372,9 +372,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 XI 1986** — „Gmina na peryferiach”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
 
-**V 2004** — Nowe płyty na grobach dwóch księży. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+**V 2004** — Nowe płyty na grobach dwóch księży. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**IV 2009** — Biogazownia i żart wójta. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+**IV 2009** — Biogazownia i żart wójta. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
 
 **2021** — Spis: 1912 mieszkańców. [5](https://www.polskawliczbach.pl/wies_Koczala)
 
@@ -753,17 +753,17 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Głos Pomorza, 7–8 X 1995](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) · PL  
    Decyzja o rozbiórce toru Słosinko – Przechlewo; z Bielska 5–6 wagonów drewna dziennie. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Dziennik Człuchowski, 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
-   Pociągi nie jeżdżą od 1991 r. — Tekst rozpoznany maszynowo · XII 2026
-
-75. [Dziennik Człuchowski, 28 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
+74. [Dziennik Człuchowski, 28 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
    Nowe płyty na grobach ks. Gronaua i ks. Sporsa. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [Dziennik Człuchowski, 17 IV 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350) · PL  
+75. [Dziennik Człuchowski, 17 IV 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350) · PL  
    15 lat Poldanoru, czwarta biogazownia, żart wójta. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [Dziennik Bałtycki / Dziennik Człuchowski, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
+76. [Dziennik Bałtycki / Dziennik Człuchowski, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
    Dom kultury w dawnym kościele, przedtem sala gimnastyczna; remont. Roku 1977 artykuł nie podaje. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, 23 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) · PL  
+   Koniec linii Człuchów–Przechlewo–Słosinko: ostatni pociąg osobowy i towarowy, rozbiórka torów. — Tekst rozpoznany maszynowo · XII 2026
 
 78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Flötenstein: 1925: 1818, 1933: 1907, 1939: 1843. — Sprawdzono ze źródłem · XII 2026

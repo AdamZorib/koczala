@@ -244,7 +244,9 @@ Ewangelików było we wsi niewielu, w 1895 roku 274. [58](https://www.digitale
 
 Po nabożeństwie poza Koczałą podeszła do niego kobieta. Płakała. Miała czterdzieści lat i nie była u konfirmacji. Jako dziecko musiałaby chodzić na naukę ponad piętnaście kilometrów, a miała słabe nogi. Prosiła, żeby pastor zrobił to teraz. Zrobił. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
 
-Zimą wezwano go do umierającego. Mężczyzna miał osiemdziesiąt jeden lat. Chciał „tylko raz zobaczyć w Koczale ewangelicki kościół”. Pastor pocieszał go, że w niebie zobaczy piękniejszy. Tak, mam nadzieję, odpowiadał stary, ale jednak. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265) Kościół stanął w 1909 roku, na wzgórzu, które nazywano Babylon. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+Ewangelicy dostali dzwon wcześniej niż kościół. Na początku 1896 roku podarował go Trabandt, właściciel majątku z Hammer. Dzwon był z brązu, wart dwieście marek. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_094_257638/page/n4)
+
+Zimą wezwano pastora do umierającego. Mężczyzna miał osiemdziesiąt jeden lat. Chciał „tylko raz zobaczyć w Koczale ewangelicki kościół”. Pastor pocieszał go, że w niebie zobaczy piękniejszy. Tak, mam nadzieję, odpowiadał stary, ale jednak. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265) Kościół stanął w 1909 roku, na wzgórzu, które nazywano Babylon. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ![„Tylko raz zobaczyć kościół”](assets/konfirmantka1899.webp)
 
@@ -1013,6 +1015,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [„Der Gesellige”, Grudziądz, nr 58, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 7 marca: przodownik z Altbraa przed sądem — Odczyt ze skanu · XII 2026
+
+123. [„Der Gesellige”, Grudziądz, nr 94, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_094_257638/page/n4) · DE  
+   Dary dla kościołów z pierwszego kwartału 1896 roku: dzwon dla Koczały — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

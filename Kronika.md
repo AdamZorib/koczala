@@ -184,6 +184,10 @@ W 1881 roku katolickie szkoły w Koczale i [Łękini](https://adamzorib.githu
 
 Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze [Starzna](https://adamzorib.github.io/starzno/). W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
+### Kocimiętka
+
+W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Na wycieczkach pomagał mu Kamp, nauczyciel z wybudowań pod Koczalą. We wsi Schultz zapisał kocimiętkę, a na polach pięciornik norweski. [106](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
 ### Zaraza raków
 
 W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. Wpuszczono tam wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
@@ -289,6 +293,12 @@ Alfons Zabłoński zaczął zbierać meble, zanim dostał pozwolenie na szkołę
 ### Trzy wiadra
 
 W kwietniu 1946 roku strażacy pojechali do pierwszego pożaru. Mieli ręczną pompę, beczkowóz, dwie drabiny, dziesięć łopat i trzy wiadra. Konie pożyczali od rolników. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+
+### Obława
+
+21 maja 1946 roku z [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946) w stronę Koczały jechali partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Po drodze spotkali milicjanta z Koczały. Odebrali mu broń i zabrali go ze sobą. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) Co się z nim potem stało, opracowanie nie mówi.
+
+Następnego dnia w okolicach Koczały, Żelazkowa i Lipnicy trwała obława. Szukali ich milicjanci i radzieccy żołnierze, także z Miastka. Koło Lipnicy znaleziono ślad, ale oddział odjechał już w stronę Bytowa. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 ### Sąsiedzi
 
@@ -409,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 II 1946** — Otwarcie polskiej szkoły. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
 
 **20 IV 1946** — Pierwsza akcja straży. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+
+**22 V 1946** — Obława na partyzantów „Łupaszki”. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **14 IX 1947** — 108 rodzin polskich i 61 ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -898,6 +910,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
    S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
+
+106. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177) · DE  
+   S. 9 (obraz 177): nauczyciel Kamp z „Abbau Flötenstein”. S. 8 (obraz 176): kocimiętka we wsi. — Odczyt ze skanu · XII 2026
+
+107. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
+   S. 27: 21 V 1946 roku oddział jedzie w stronę Koczały, następnego dnia obława. — Opracowanie historyka · odczyt XII 2026
 
 ## O opracowaniu
 

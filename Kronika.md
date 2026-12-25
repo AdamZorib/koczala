@@ -98,6 +98,10 @@ W 1817 roku urząd w Kwidzynie miał za złe księdzu Berentowi z Koczały, 
 
 Od 1829 roku proboszczem był ksiądz Hoppe. [25](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=548) W 1846 roku wrogie mu pismo wydrukowało kawałek jego kazania, żeby pokazać, jak mało wykształceni są księża. Dziś brzmi to inaczej. „Galilejscy rybacy łowią całą noc i nie złapią ani jednej ości. […] Raz małym trudem zyskuje się wiele, raz w pocie czoła nic”. [29](https://www.digitale-sammlungen.de/de/view/bsb11041515?page=91)
 
+### Trzej uczniowie
+
+W 1834 roku do gimnazjum w Chojnicach chodziło trzech chłopców urodzonych w Koczale: szesnastoletni Martin Rusch, piętnastoletni Franz Spors i dwunastoletni Heinrich von Arnim. [91](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n26) [92](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n23) Marcell von Arnim zdał tam maturę w 1843 roku i pojechał na studia do Berlina. W 1866 roku był oficerem. [93](https://archive.org/details/kpbc.umk.pl.539_konitz_jahresberichtuber_1843_001_212414/page/n42) [94](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n31)
+
 ### Pogrzeb, którego nie było
 
 Od stu lat katolików i ewangelików chowano na jednym cmentarzu, tylko w osobnych częściach. Potem były we wsi misje jezuitów. 31 stycznia 1859 roku miała być pochowana córka ewangelickiego gospodarza. Ksiądz Hoppe się nie zgodził, choć upomniała go policja. Ciało powieziono do Dźwierzna. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
@@ -118,6 +122,18 @@ Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlun
 
 Od 1 maja 1862 roku codziennie o dziewiątej wyjeżdżał z Białego Boru lekki wóz z pocztą. O jedenastej piętnaście był w Koczale, o czwartej ruszał z powrotem. [34](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=176) W 1879 roku wieś dostała telegraf, od razu z telefonem. [39](https://www.digitale-sammlungen.de/de/view/bsb11383425?page=480)
 
+### Rabin z Koczały
+
+Selig Gronemann, syn kupca Samuela, urodził się w Koczale 7 grudnia 1843 roku, w żydowskiej rodzinie. [97](https://de.wikipedia.org/wiki/Selig_Gronemann) [96](https://jewishencyclopedia.com/articles/6883-gronemann-selig) W lipcu 1863 roku zdał maturę w Chojnicach. Zwolniono go z egzaminu ustnego. Zapisał, że będzie studiował we Wrocławiu teologię i filozofię. [95](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) Sześć lat później był doktorem. W drukowanym wykazie prac przy jego nazwisku stoi: „z Flötenstein, powiat Schlochau”. [99](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10118_300.400221642/page/n189)
+
+![Selig Gronemann](assets/gronemann1904.webp)
+
+Rabin z Koczały, fotografia drukowana w 1904 roku. [100](https://commons.wikimedia.org/wiki/File:Selig_Gronemann_(1904).jpg)
+
+Był rabinem w Brodnicy, od 1878 roku w Gdańsku, a potem w Hanowerze. Opiekował się tam gminami żydowskimi w okręgach Hanoweru i Lüneburga. [96](https://jewishencyclopedia.com/articles/6883-gronemann-selig) [97](https://de.wikipedia.org/wiki/Selig_Gronemann) Z napisów na starych nagrobkach odtworzył dzieje żydowskich rodzin Hanoweru. Umarł 6 marca 1918 roku. Jego syn Sammy, urodzony w Brodnicy, został adwokatem i pisarzem. [97](https://de.wikipedia.org/wiki/Selig_Gronemann) [98](https://de.wikipedia.org/wiki/Sammy_Gronemann)
+
+O innych żydowskich mieszkańcach Koczały nie wiemy prawie nic.
+
 ## 1871–1918 · Człowiek na wieży
 
 ### Wieś i wybudowania
@@ -128,7 +144,7 @@ W 1871 roku mieszkało tu 1561 osób. W samej wsi 909, reszta w zagrodach r
 
 Wieś zbudowała nową szkołę i co rok musiała znaleźć 150 talarów na trzeciego nauczyciela. Jesienią 1873 roku były wybory. Tak opisano je w skargach do sejmu. Zarządca dóbr państwowych z Białego Boru zapytał sołtysa, jak zagłosuje sześciu elektorów z Koczały. Na katolicką partię Centrum, usłyszał. Poradził więc, żeby wybrali landrata albo chociaż zostali w domu. Wtedy zadba o to, żeby nauczycielowi płaciło państwo. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
 
-Młynarzowi spod [Łękini](https://adamzorib.github.io/lekinia/) obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
+Młynarzowi spod Łękini obiecał dwieście talarów za szkody po gradzie. Młynarz, też elektor, się wahał. Kiedy głosowano na landrata, nie oddał głosu, a w drugim głosowaniu wybrał kandydata Centrum. Komisja sejmowa sprawdziła potem listy. Szóstka z Koczały zagłosowała po swojemu. Landrat i tak wygrał, 233 głosami do 229. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
 
 ### „Epidemia zdrowia”
 
@@ -161,6 +177,12 @@ Ksiądz Gronau dał mu ostatnie namaszczenie. Ludzie próbowali go ocucić. Po j
 ![Człowiek między niebem a ziemią](assets/wieza1885.webp)
 
 Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
+
+### Kto pilnuje szkoły
+
+W 1881 roku katolickie szkoły w Koczale i [Łękini](https://adamzorib.github.io/lekinia/) dostały nowego opiekuna z urzędu. Dotychczasowy inspektor, Hartmann z Koczały, sam poprosił o zwolnienie. Zastąpił go Treichel, inspektor z Człuchowa. [101](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=863) Treichel był protestantem. Berliński dziennik katolików „Germania” zapytał: „Czy naprawdę nie znalazł się żaden katolicki inspektor?” [102](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9)
+
+Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze [Starzna](https://adamzorib.github.io/starzno/). W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
 ### Zaraza raków
 
@@ -228,6 +250,10 @@ W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień pr
 
 Zimą 1898 roku służąca z Koczały, Anna Mix, uciekła ze służby i opowiadała, że porwali ją Cyganie. O mało nie doszło do nieszczęścia. Opisujemy to w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#anna). [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
+### Trzecie miejsce
+
+W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównano duże wsie w Prusach Zachodnich. W Koczale 81 na stu mieszkańców to byli katolicy mówiący po niemiecku. Wyżej na liście stoją tylko dwie wsie, a na pierwszym miejscu [Brzezie](https://adamzorib.github.io/brzezie/). [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
 ## 1918–1945 · Cztery szkoły i wrony
 
 ### Cztery szkoły
@@ -237,6 +263,10 @@ W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dziec
 ![Cztery szkoły w jednej gminie](assets/szkoly1927.webp)
 
 Pozycje od 103 do 106 w urzędowym spisie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+### Woda, czyli „wautä”
+
+W 1935 roku Fritz Tita opisał niemiecką gwarę okolic Bobolic. Koczała leżała na jej skraju. Zamiast „a” mówiono tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. „Machen”, czyli robić, brzmiało „mauke”. [103](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34)
 
 ### Wroni zakątek
 
@@ -437,6 +467,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Ksiądz Hoppe** — proboszcz od 1829 roku
 
 **Martin Freyer** — nauczyciel, prosił o wyższe pensje
+
+**Selig Gronemann** — rabin w Hanowerze, urodzony w Koczale w 1843 roku
 
 **Prill (zapewne Joseph)** — nauczyciel, wywalczył 200 marek
 
@@ -821,6 +853,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Kappisch, Ketelhut, Lietz, Michalke, Roggenbuck (n4) i Thom (n5), wszyscy z Flötenstein. — Odczyt ze skanu · XII 2026
+
+91. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n26) · DE  
+   S. 27: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
+
+92. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n23) · DE  
+   S. 24: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
+
+93. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1843](https://archive.org/details/kpbc.umk.pl.539_konitz_jahresberichtuber_1843_001_212414/page/n42) · DE  
+   S. 41: tabela maturzystów, egzamin 7 i 8 sierpnia 1843. — Odczyt ze skanu · XII 2026
+
+94. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n31) · DE  
+   S. 32: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+95. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) · DE  
+   S. 42: maturzyści, 20 i 21 lipca 1863. — Odczyt ze skanu · XII 2026
+
+96. [R. Gottheil, M. Kayserling, „Gronemann, Selig”, The Jewish Encyclopedia, t. 6, Nowy Jork 1904, s. 94](https://jewishencyclopedia.com/articles/6883-gronemann-selig) · EN  
+   Urodzony w Flötenstein 7 XII 1843; szkoła w Chojnicach, studia we Wrocławiu; rabin w Strasburgu (Brodnicy, 1872), Gdańsku (1878) i Hanowerze (1884). — Encyklopedia z epoki · odczyt XII 2026
+
+97. [Selig Gronemann, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Selig_Gronemann) · DE  
+   Syn kupca Samuela; zakres urzędu w Hanowerze, książka o dawnych rodzinach żydowskich Hanoweru (1913), data śmierci 6 III 1918, syn Sammy. — Opracowanie wtórne · odczyt XII 2026
+
+98. [Sammy Gronemann, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Sammy_Gronemann) · DE  
+   Urodzony w 1875 roku w Strasburgu w Prusach Zachodnich, dziś Brodnicy; adwokat, pisarz, autor „Tohuwabohu”. — Opracowanie wtórne · odczyt XII 2026
+
+99. [Altpreußische Monatsschrift, t. 7, Królewiec 1870](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10118_300.400221642/page/n189) · DE  
+   Wykaz prac: „Gronemann, Selig (aus Flötenstein, Kr. Schlochau), De Profiatii Durani … vita ac studiis”. — Odczyt ze skanu · XII 2026
+
+100. [Selig Gronemann, fotografia drukowana w 1904 roku, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Selig_Gronemann_(1904).jpg) · DE  
+   Autor nieznany, domena publiczna. Druk w zbiorach HathiTrust. — Ilustracja z epoki · XII 2026
+
+101. [Amtsblatt der Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=863) · DE  
+   Nadzór nad katolickimi szkołami w Flötenstein i Lanken przejmuje powiatowy inspektor szkolny. Hartmann odszedł na własną prośbę. — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Germania, dodatek do nr 224, 1 X 1881](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9) · DE  
+   Nadzór nad katolickimi szkołami w Flötenstein i Lanken dostaje protestancki inspektor Treichel. — Odczyt ze skanu · XII 2026
+
+103. [F. Tita, Die Bublitzer Mundart, Unser Pommerland 20, 1935, z. 3/4](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34) · DE  
+   S. 125: gwara w Bölzig, Flötenstein, Lanken, Penkuhl i Eickfier; faudä, mauke, wautä. — Odczyt ze skanu · XII 2026
+
+104. [Der Gesellige, 5 I 1896, nr 4](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4) · DE  
+   Stowarzyszenie katolickich nauczycieli we Flötenstein; w zarządzie Wienke z Lanken. — Odczyt ze skanu · XII 2026
+
+105. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
+   S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

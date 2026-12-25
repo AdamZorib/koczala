@@ -66,7 +66,7 @@ Dźwiga ją figura Samsona. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [8
 
 ### 52 domy
 
-W 1789 roku Koczała miała 52 domy. [21](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) Co trzy tygodnie proboszcz jechał do Białego Boru, gdzie katolików była garstka. [22](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=87)
+W 1789 roku Koczała miała 52 domy. [21](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) Co trzy tygodnie proboszcz jechał do [Białego Boru](https://adamzorib.github.io/bialy-bor/), gdzie katolików była garstka. [22](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=87)
 
 ![Jedna ulica i jezioro](assets/mapa17961802.webp)
 
@@ -486,7 +486,7 @@ Wybudowania Koczały. W 1871 roku mieszkały tu 172 osoby. [36](https://www.di
 
 Wybudowania Koczały. W 1871 roku mieszkało tu 96 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Łękinia](https://adamzorib.github.io/lekinia/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od jeziora do stacji
 

@@ -222,6 +222,8 @@ List proboszcza do gazety w Grudziądzu. [56](https://archive.org/details/kpbc.
 
 Nowy, ceglany kościół poświęcono 27 listopada 1902 roku. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Ksiądz Gronau był wciąż proboszczem. [4](https://koczala.pl/zabytki/)
 
+Na 8 maja 1906 roku zapowiedziano dwie uroczystości naraz. Ksiądz Gronau miał obchodzić pięćdziesięciolecie kapłaństwa, a biskup Rosentreter miał konsekrować nowy kościół. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1) Od biskupa proboszcz dostał jeszcze tytuł radcy duchownego. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
+
 ![Wieża z 1902 roku](assets/wieza2026.webp)
 
 Kościół w Koczale. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [82](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(33).jpg)
@@ -254,6 +256,8 @@ Do sejmu w Berlinie głosowano w trzech klasach, według podatku. Kto płacił
 
 Z tego powodu unieważniono wybór elektorów w obu klasach. Komisja sejmowa uznała, że niesłusznie. Spis był wyłożony i nikt go nie poprawił. [57](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=778)
 
+W 1898 roku skreślono całą siódemkę elektorów z Koczały. Wieś miała dwa obwody, a zrobiono jedną listę wyborców. W marcu 1899 roku komisja sejmu jednogłośnie uznała, że to błahy powód i że wybrano ich ważnie. Byli to Roman Schalapski, Julius Schalapski, Joseph Roggenbuck, Johann Roggenbuck, Johann Bork, Carl Langkafel i Otto Gronau, najpewniej proboszcz. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Tak samo skreślono ośmiu elektorów z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wybory1873). Skarga zarzucała, że winny był sam landrat Kersten, bo przysłał do każdej z tych wsi tylko jeden formularz na listę. Pisała też, że w tamtym dziesięcioleciu wybory elektorów w Koczale unieważniano regularnie. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
+
 ### Z tęsknoty
 
 W sierpniu 1897 roku z aresztu w Białym Borze uciekł wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Uciekł z tęsknoty za rodzicami, którzy mieszkali w Koczale. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
@@ -279,6 +283,8 @@ W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dziec
 ![Cztery szkoły w jednej gminie](assets/szkoly1927.webp)
 
 Pozycje od 103 do 106 w urzędowym spisie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+Nauczyciele mieli w Koczale także własne koło. Założyli je w 1905 roku, najpóźniej we wrześniu. Przewodniczył mu miejscowy nauczyciel Thieme, a należało do niego jedenaście osób. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
 
 ### Woda, czyli „wautä”
 
@@ -416,11 +422,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1898** — Ucieczka Anny Mix. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
+**3 XI 1898** — Skreślono siedmiu elektorów z Koczały. Komisja w Berlinie uznała potem, że niesłusznie. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
+
 **19 IX 1899** — Pastor Schmökel opowiada o Koczale. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
 
 **28 X 1902** — Zderzenie pociągów na stacji. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
 **27 XI 1902** — Poświęcenie nowego kościoła. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+
+**IX 1905** — Gazeta pisze o nowym kole nauczycieli. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
+
+**8 V 1906** — Zapowiedziana konsekracja kościoła i jubileusz księdza Gronaua. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1)
 
 **1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
@@ -947,6 +959,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Propst Splettstöser zu Flötenstein”. — Odczyt ze skanu · XII 2026
+
+113. [Thorner Zeitung, 17 IX 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1) · DE  
+   Wiadomość o nowym kole nauczycieli w Koczale. — Odczyt ze skanu · XII 2026
+
+114. [Thorner Zeitung, 2 V 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1) · DE  
+   Zapowiedź: 8 maja jubileusz księdza Gronaua i konsekracja kościoła w Koczale. — Odczyt ze skanu · XII 2026
+
+115. [Thorner Zeitung, 3 V 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) · DE  
+   Ksiądz Gronau dostaje tytuł radcy duchownego. — Odczyt ze skanu · XII 2026
+
+116. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2275, 2277 i 2283](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) · DE  
+   Komisja sejmu: siedmiu elektorów z Koczały wybrano ważnie. Na s. 2277 ich nazwiska, na s. 2283 skarga na landrata. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

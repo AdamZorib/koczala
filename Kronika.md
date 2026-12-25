@@ -318,7 +318,7 @@ Alfons Zabłoński zaczął zbierać meble, zanim dostał pozwolenie na szkołę
 
 ### Trzy wiadra
 
-W kwietniu 1946 roku strażacy pojechali do pierwszego pożaru. Mieli ręczną pompę, beczkowóz, dwie drabiny, dziesięć łopat i trzy wiadra. Konie pożyczali od rolników. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
+W kwietniu 1946 roku strażacy pojechali do pierwszego pożaru. Mieli motopompę, beczkowóz, dwie drabiny, dziesięć łopat i trzy wiadra. Konie pożyczali od rolników. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
 
 ### Obława
 

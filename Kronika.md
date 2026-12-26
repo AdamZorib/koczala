@@ -56,17 +56,17 @@ Wieś trzymała pół boru i co rok oddawała za to miód do zamku w Człuchow
 
 Ten kawałek należał dawniej do boru sąpolskiego. O tym borze już w 1629 roku zapisano, że kiedyś były tam pszczoły, a teraz jest rola. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-### Umowa całej wsi
-
-W 1696 roku Koczała na trzy lata zamieniła pracę dla zamku na pieniądze. Gospodarz płacił piętnaście złotych rocznie, karczmarz trzydzieści. Zostało jednak sporo: trzy dni przy sianie, młócka, drewno do browaru i dwa wozy żyta do Gdańska. Mieli też ciągnąć sieci na jeziorach koło wsi i po kolei zabierać ryby. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
-
 ### Święta Magdalena i Samson
 
-Rok wcześniej, w 1695 roku, postawiono nowy drewniany kościół świętej Marii Magdaleny. [41](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240) W 1716 roku szlachta z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/#kontrakt1716) zamówiła u cieśli kościół taki, „jaki widział i napatrzyć się mógł w Koczali”. Miał być tylko trochę wyższy i krótszy. [86](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Kościół w Koczale miał boczny ołtarz z 1701 roku i ambonę, którą dźwiga drewniany Samson. [4](https://koczala.pl/zabytki/) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Spłonął w 1891 roku. Ołtarz i ambona stoją w dzisiejszym kościele. Według miejscowego ośrodka kultury uratowali je wierni. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) [83](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) Proboszcz pisał po pożarze tylko o szatach, kilku figurach z ołtarzy i chorągwiach, choć dodał „i tak dalej”. [56](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up) Dzisiejszy kościół nosi inne wezwanie, Narodzenia Najświętszej Maryi Panny. [4](https://koczala.pl/zabytki/)
+W 1695 roku postawiono nowy drewniany kościół świętej Marii Magdaleny. [41](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240) W 1716 roku szlachta z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/#kontrakt1716) zamówiła u cieśli kościół taki, „jaki widział i napatrzyć się mógł w Koczali”. Miał być tylko trochę wyższy i krótszy. [86](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Kościół w Koczale miał boczny ołtarz z 1701 roku i ambonę, którą dźwiga drewniany Samson. [4](https://koczala.pl/zabytki/) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Spłonął w 1891 roku. Ołtarz i ambona stoją w dzisiejszym kościele. Według miejscowego ośrodka kultury uratowali je wierni. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) [83](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) Proboszcz pisał po pożarze tylko o szatach, kilku figurach z ołtarzy i chorągwiach, choć dodał „i tak dalej”. [56](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up) Dzisiejszy kościół nosi inne wezwanie, Narodzenia Najświętszej Maryi Panny. [4](https://koczala.pl/zabytki/)
 
 ![Ambona starsza niż kościół](assets/ambona2026.webp)
 
 Dźwiga ją figura Samsona. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [83](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg)
+
+### Umowa całej wsi
+
+W 1696 roku Koczała na trzy lata zamieniła pracę dla zamku na pieniądze. Gospodarz płacił piętnaście złotych rocznie, karczmarz trzydzieści. Zostało jednak sporo: trzy dni przy sianie, młócka, drewno do browaru i dwa wozy żyta do Gdańska. Mieli też ciągnąć sieci na jeziorach koło wsi i po kolei zabierać ryby. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ## 1772–1871 · Kozacy, złoto i kazania
 
@@ -114,7 +114,7 @@ Po polsku: prośba do przyjaciół ludzi. Proboszcz Hoppe i urzędnik Grundies 
 
 W maju proboszcz Hoppe i urzędnik Grundies napisali prośbę o pomoc. Wydrukowała ją w lipcu gazeta w Berlinie. Wskazali werset z Ewangelii Mateusza, ten o kubku zimnej wody. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPXO75NFZAMUTURRVMHVOZKJI7SPAA3?issuepage=12) Do połowy września przyszło dwanaście wpłat, razem 11 talarów i 10 groszy. Gazeta wysłała je do urzędu w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVERWCGQ6CRUNC7WF6KVJT6PUO4WL5DU?issuepage=7)
 
-### „Galilejscy rybacy”
+### Drugi ślub i kazanie o rybakach
 
 W 1817 roku urząd w Kwidzynie miał za złe księdzu Berentowi z Koczały, że parom mieszanym, katolikom z ewangelikami, dawał ślub drugi raz, po katolicku. Ksiądz napisał do Berlina. Ministerstwo go obroniło: tak robią nawet pary z panujących rodów. [24](https://www.digitale-sammlungen.de/de/view/bsb12028666?page=222)
 
@@ -126,7 +126,7 @@ W 1834 roku do gimnazjum w Chojnicach chodziło trzech chłopców urodzonych 
 
 ### Pogrzeb, którego nie było
 
-Od stu lat katolików i ewangelików chowano na jednym cmentarzu, tylko w osobnych częściach. Potem były we wsi misje jezuitów. 31 stycznia 1859 roku miała być pochowana córka ewangelickiego gospodarza. Ksiądz Hoppe się nie zgodził, choć upomniała go policja. Ciało powieziono do Dźwierzna. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
+Od stu lat katolików i ewangelików chowano na jednym cmentarzu, tylko w osobnych częściach. Potem były we wsi misje jezuitów, czyli dni kazań i nabożeństw. Najpewniej chodzi o misję, którą gazeta z Akwizgranu zapowiadała na 11–20 lipca 1858 roku. Kazania miały być po niemiecku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HS433ESPOZAZEXBZZUCJLBNV2UOMHCQG?issuepage=2) 31 stycznia 1859 roku miała być pochowana córka ewangelickiego gospodarza. Ksiądz Hoppe się nie zgodził, choć upomniała go policja. Ciało powieziono do Dźwierzna. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
 
 Właściciel dóbr von Arnim poszedł w imieniu ewangelików do sądu w Białym Borze. „Wszyscy tu czekają w napięciu”, pisała gazeta z Frankfurtu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655) Wyroku nie znaleźliśmy.
 
@@ -134,13 +134,11 @@ Właściciel dóbr von Arnim poszedł w imieniu ewangelików do sądu w Biały
 
 Wiadomość o Koczale w gazecie z Frankfurtu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
 
-Gazeta z Akwizgranu zapowiadała misję jezuitów w Koczale na 11–20 lipca 1858 roku. To dni kazań i nabożeństw. Kazania miały być po niemiecku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HS433ESPOZAZEXBZZUCJLBNV2UOMHCQG?issuepage=2) Najpewniej o tę misję chodziło pół roku później, przy sporze o pogrzeb.
-
 ### Zima 1860
 
 W powiecie był głód. Po kilku słabych latach przyszły susza, grad, nocne przymrozki i szarańcza. Gazeta pisała o ludziach, którzy półnadzy żebrzą w sąsiednich powiatach. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) Lekarz powiatowy ogłosił sprawozdanie o nędzy w parafii Koczała i o chorobach, które z niej wynikły. Znamy tylko jego tytuł. [32](https://www.digitale-sammlungen.de/de/view/bsb11506443?page=750)
 
-Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa poradziła, żeby się tą prośbą nie zajmować. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W styczniu 1878 roku gazety wydrukowały listę ludzi odznaczonych przez króla. Obok innych nauczycieli był na niej Freyer z Koczały, najpewniej właśnie Martin. Dostał Orła Orderu Domowego Hohenzollernów. [216](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO44H3ILZXMBPZ5PKNT7QYHLXXTJVY54?issuepage=2) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W 1900 roku wieś i wybudowania miały razem już sześć posad nauczycieli. [129](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa poradziła, żeby się tą prośbą nie zajmować. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W styczniu 1878 roku gazety wydrukowały listę ludzi odznaczonych przez króla. Obok innych nauczycieli był na niej Freyer z Koczały, najpewniej właśnie Martin. Dostał Orła Orderu Domowego Hohenzollernów. [216](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO44H3ILZXMBPZ5PKNT7QYHLXXTJVY54?issuepage=2) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, czyli w zagrodach poza wsią, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W 1900 roku wieś i wybudowania miały razem już sześć posad nauczycieli. [129](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Wóz pocztowy o dziewiątej
 
@@ -186,6 +184,8 @@ W 1881 roku katolickie szkoły w Koczale i [Łękini](https://adamzorib.githu
 
 Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze Starzna. W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
 
+W 1905 roku, najpóźniej we wrześniu, nauczyciele założyli w Koczale jeszcze jedno koło. Przewodniczył mu miejscowy nauczyciel Thieme, a należało do niego jedenaście osób. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
+
 ### Lekcja o szóstej
 
 W szkole na wybudowaniach większość dzieci była katolicka, a nauczyciel ewangelicki. [43](https://www.digitale-sammlungen.de/de/view/bsb11458168?page=394) Urząd ogłosił w gazecie, że katolickie dzieci przychodzą na ewangelicką religię same, bez wzywania. W styczniu 1884 roku berlińska gazeta wydrukowała odpowiedź z Koczały. Według niej nauczyciel kazał dzieciom przychodzić codziennie punkt szósta rano. W jedne dni była historia biblijna, w inne luterański katechizm. Kto nie chciał go mówić, dostawał lanie albo zostawał po lekcjach. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
@@ -222,7 +222,7 @@ Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.
 
 ### Kocimiętka
 
-W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Na wycieczkach pomagał mu Kamp, nauczyciel z wybudowań pod Koczalą. We wsi Schultz zapisał kocimiętkę, a na polach pięciornik norweski. [106](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Na wycieczkach pomagał mu Kamp, nauczyciel z wybudowań pod Koczałą. We wsi Schultz zapisał kocimiętkę, a na polach pięciornik norweski. [106](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
 ### Nawóz na spółkę
 
@@ -230,7 +230,7 @@ W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciel
 
 ### Zaraza raków
 
-W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. Wpuszczono tam wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
+W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. To drugie to najpewniej dzisiejsze Dymno. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) Wpuszczono tam wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
 
 W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła w 1885 roku i wolno, ale bez przerwy szła w górę rzeki. Gdzie się pojawiła, ginęły wszystkie duże raki. Zostawały tylko najmłodsze. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
@@ -249,6 +249,14 @@ Podobne ogłoszenie znaleźliśmy jeszcze w grudniu 1893 roku. Podpisał je na
 ![„Für drei blinde Schwestern”](assets/u_siostry1893.webp)
 
 Po polsku: dla trzech niewidomych sióstr. Prośba o dar na Boże Narodzenie. Gazeta z Berlina, 23 grudnia 1893. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSFF6G7Q244LFZ3GHTOXV2WMFR3G7ZBH?issuepage=4)
+
+### Jarmark i trzy żetony
+
+W sierpniu 1889 roku na jednym jarmarku w Koczale kupiono pięćset sztuk młodego bydła. Szło nad Odrę, a potem do Berlina, już jako „dobry towar”. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386868)
+
+W 1894 roku pewien robotnik sprzedał krowę w Czarnem i dostał złote monety. Kiedy je przeliczył, zobaczył, że trzy z nich to żetony do gry. Pojechał na jarmark do Koczały, odszukał handlarza i zapytał go przy żandarmie. To był tylko żart, odpowiedział handlarz, i oddał prawdziwe pieniądze. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818)
+
+Latem 1895 roku w powiecie wybierano najlepsze małe gospodarstwa. Do końca zostało ich czternaście, a dwa były w Koczale, Sprafkego i Schülkego. Nagród nie dostali. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 ### Kosa i osełka
 
@@ -272,39 +280,17 @@ List proboszcza do gazety w Grudziądzu. [56](https://archive.org/details/kpbc.
 
 W październiku 1894 roku gazeta podała, że biskup chełmiński zarządził składkę na nowy katolicki kościół w Koczale. Sam dał na początek 500 marek. Kanonik Wollschläger z Pelplina dał tysiąc. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5)
 
-Nowy, ceglany kościół poświęcono 27 listopada 1902 roku. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Ksiądz Gronau był wciąż proboszczem. [4](https://koczala.pl/zabytki/)
-
-Na 8 maja 1906 roku zapowiedziano dwie uroczystości naraz. Ksiądz Gronau miał obchodzić pięćdziesięciolecie kapłaństwa, a biskup Rosentreter miał konsekrować nowy kościół. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1) Od biskupa proboszcz dostał jeszcze tytuł radcy duchownego. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
-
 ![„Der Bischof von Culm hat … eine Kollekte angeordnet”](assets/u_biskup1894.webp)
 
 Po polsku: biskup chełmiński zarządził składkę. Wiadomość z 12 października. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5)
 
+Nowy, ceglany kościół poświęcono 27 listopada 1902 roku. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Ksiądz Gronau był wciąż proboszczem. [4](https://koczala.pl/zabytki/)
+
+Na 8 maja 1906 roku zapowiedziano dwie uroczystości naraz. Ksiądz Gronau miał obchodzić pięćdziesięciolecie kapłaństwa, a biskup Rosentreter miał konsekrować nowy kościół. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1) Od biskupa proboszcz dostał jeszcze tytuł radcy duchownego. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
+
 ![Wieża z 1902 roku](assets/wieza2026.webp)
 
 Kościół w Koczale. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [82](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(33).jpg)
-
-### „Tylko raz zobaczyć kościół”
-
-Ewangelików było we wsi niewielu, w 1895 roku 274. [58](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Swojego kościoła nie mieli. Pastor Hermann Schmökel mieszkał na poddaszu szkoły. [49](https://www.digitale-sammlungen.de/de/view/bsb11810818?page=110) W 1899 roku opowiadał o ludziach, których spotkał w tej okolicy. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
-
-Po nabożeństwie poza Koczałą podeszła do niego kobieta. Płakała. Miała czterdzieści lat i nie była u konfirmacji. Jako dziecko musiałaby chodzić na naukę ponad piętnaście kilometrów, a miała słabe nogi. Prosiła, żeby pastor zrobił to teraz. Zrobił. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
-
-Ewangelicy dostali dzwon wcześniej niż kościół. Na początku 1896 roku podarował go Trabandt, właściciel majątku z Hammer. Dzwon był z brązu, wart dwieście marek. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_094_257638/page/n4)
-
-Zimą wezwano pastora do umierającego. Mężczyzna miał osiemdziesiąt jeden lat. Chciał „tylko raz zobaczyć w Koczale ewangelicki kościół”. Pastor pocieszał go, że w niebie zobaczy piękniejszy. Tak, mam nadzieję, odpowiadał stary, ale jednak. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265) Kościół stanął w 1909 roku, na wzgórzu, które nazywano Babylon. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
-
-![„Tylko raz zobaczyć kościół”](assets/konfirmantka1899.webp)
-
-Pastor Schmökel opowiada o ludziach z Koczały. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
-
-### Jarmark i trzy żetony
-
-W sierpniu 1889 roku na jednym jarmarku w Koczale kupiono pięćset sztuk młodego bydła. Szło nad Odrę, a potem do Berlina, już jako „dobry towar”. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386868)
-
-W 1894 roku pewien robotnik sprzedał krowę w Czarnem i dostał złote monety. Kiedy je przeliczył, zobaczył, że trzy z nich to żetony do gry. Pojechał na jarmark do Koczały, odszukał handlarza i zapytał go przy żandarmie. To był tylko żart, odpowiedział handlarz, i oddał prawdziwe pieniądze. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818)
-
-Latem 1895 roku w powiecie wybierano najlepsze małe gospodarstwa. Do końca zostało ich czternaście, a dwa były w Koczale, Sprafkego i Schülkego. Nagród nie dostali. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 ### Siedemdziesiąt trzy fenigi
 
@@ -314,7 +300,7 @@ Z tego powodu unieważniono wybór elektorów w obu klasach. Komisja sejmowa u
 
 W 1898 roku skreślono całą siódemkę elektorów z Koczały. Wieś miała dwa obwody, a zrobiono jedną listę wyborców. W marcu 1899 roku komisja sejmu jednogłośnie uznała, że to błahy powód i że wybrano ich ważnie. Byli to Roman Schalapski, Julius Schalapski, Joseph Roggenbuck, Johann Roggenbuck, Johann Bork, Carl Langkafel i Otto Gronau, najpewniej proboszcz. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Tak samo skreślono ośmiu elektorów z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wybory1873). Skarga zarzucała, że winny był sam landrat Kersten, bo przysłał do każdej z tych wsi tylko jeden formularz na listę. Pisała też, że w tamtym dziesięcioleciu wybory elektorów w Koczale unieważniano regularnie. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
 
-### Ogier na kredyt
+### Ogier, młyn i majątek w Hamrze
 
 Naczelnik okręgu Trabandt namówił gospodarzy z okręgów Koczały i [Brzezia](https://adamzorib.github.io/brzezie/), żeby razem hodowali konie. Zgłosili dość klaczy i latem 1894 roku założyli związek. Minister pożyczył im bez odsetek 1820 marek na ogiera. Miał stać w miejscowości Hammer. To najpewniej Hamer, kilka kilometrów na południe od Koczały. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
 
@@ -325,6 +311,18 @@ W Hamrze był też młyn wodny z tartakiem. W listopadzie 1905 roku sąd w [
 Sąd w Białym Borze wpisuje firmę z miejscowości Hammer koło Koczały, 13 listopada 1905 roku. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMOCSOWHPJOAIFHEAZLTO5UEE2C7FWJS?issuepage=26)
 
 W październiku 1910 roku gazeta napisała, że majątek Hammer w powiecie człuchowskim zmienił właściciela. Hotelarz Nitschke z Łeby sprzedał go panu Mecke, który był wtedy w Dreźnie, za 245 000 marek. Trzy lata wcześniej zapłacił 170 000. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_247_165384/page/n5) Sąsiednich wsi gazeta nie podała, ale to najpewniej ten sam Hamer. W 1914 roku majątek Hammer miał telefon przez centralę w Koczale. [141](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n110)
+
+### „Tylko raz zobaczyć kościół”
+
+Ewangelików było we wsi niewielu, w 1895 roku 274. [58](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Swojego kościoła nie mieli, ale mieli już dzwon. Na początku 1896 roku podarował go Trabandt, właściciel majątku z Hamra. Dzwon był z brązu, wart dwieście marek. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_094_257638/page/n4) Pastor Hermann Schmökel mieszkał na poddaszu szkoły. [49](https://www.digitale-sammlungen.de/de/view/bsb11810818?page=110) W 1899 roku opowiadał o ludziach, których spotkał w tej okolicy. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+Po nabożeństwie poza Koczałą podeszła do niego kobieta. Płakała. Miała czterdzieści lat i nie była u konfirmacji. Jako dziecko musiałaby chodzić na naukę ponad piętnaście kilometrów, a miała słabe nogi. Prosiła, żeby pastor zrobił to teraz. Zrobił. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+Zimą wezwano pastora do umierającego. Mężczyzna miał osiemdziesiąt jeden lat. Chciał „tylko raz zobaczyć w Koczale ewangelicki kościół”. Pastor pocieszał go, że w niebie zobaczy piękniejszy. Tak, mam nadzieję, odpowiadał stary, ale jednak. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265) Kościół stanął w 1909 roku, na wzgórzu, które nazywano Babylon. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+![„Tylko raz zobaczyć kościół”](assets/konfirmantka1899.webp)
+
+Pastor Schmökel opowiada o ludziach z Koczały. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
 
 ### Dary z daleka
 
@@ -338,11 +336,11 @@ W listopadzie napisał prośbę wierszem. Wydrukowała ją gazeta w Barmen, dz
 
 Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3 grudnia 1897. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3)
 
-W listopadzie 1899 roku spełniło się „gorące życzenie” tutejszych ewangelików. Władze uznały ich gminę za samodzielną parafię. Miały do niej należeć Koczała, [Bielsko](https://adamzorib.github.io/bielsko/), Dźwierzno, [Łękinia](https://adamzorib.github.io/lekinia/) i Hammer. Pastor mieszkał w Koczale. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Urzędowa siedziba parafii była jednak jeszcze w Dźwierznie. Do Koczały przeniesiono ją urzędowo 15 maja 1900 roku. [51](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=193) Własnego kościoła parafia jeszcze nie miała. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+W listopadzie 1899 roku spełniło się „gorące życzenie” tutejszych ewangelików. Władze uznały ich gminę za samodzielną parafię. Miały do niej należeć Koczała, [Bielsko](https://adamzorib.github.io/bielsko/), Dźwierzno, [Łękinia](https://adamzorib.github.io/lekinia/) i Hamer. Pastor mieszkał w Koczale. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Urzędowa siedziba parafii była jednak jeszcze w Dźwierznie. Do Koczały przeniesiono ją urzędowo 15 maja 1900 roku. [51](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=193) Własnego kościoła parafia jeszcze nie miała. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
 
-W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) 26 czerwca w Starogardzie Gdańskim był zjazd Towarzystwa Gustawa Adolfa z całej prowincji. O duży dar starały się dwie parafie. Schmökel opowiadał o biedzie w Koczale, a pastor Halpap o biedzie w Mikołajkach Pomorskich. Potem głosowano. Wygrała Koczała, 25 do 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1) [214](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_266_164221/page/n2) Zgłoszono dla niej 1367 marek, a dla przegranych 493. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n4) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) Wcześniej, pod koniec 1906 roku, parafia dostała sto marek od Towarzystwa Gustawa Adolfa. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
+W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) 26 czerwca w Starogardzie Gdańskim był zjazd Towarzystwa Gustawa Adolfa z całej prowincji. O duży dar starały się dwie parafie. Schmökel opowiadał o biedzie w Koczale, a pastor Halpap o biedzie w Mikołajkach Pomorskich. Potem głosowano. Wygrała Koczała, 25 do 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1) [214](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_266_164221/page/n2) Zgłoszono dla niej 1367 marek, a dla przegranych 493. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n4) Pod koniec 1906 roku parafia dostała od Towarzystwa Gustawa Adolfa jeszcze sto marek. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) Kościół stanął w 1909 roku. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ![Dwa głosy różnicy](assets/u_glosowanie1902.webp)
 
@@ -402,7 +400,7 @@ Po dwóch latach było do podziału 10 788 marek. Dług wynosił prawie 61 tys
 
 Jesienią 1906 roku szewc August Volz z Koczały zdał w Gdańsku państwowy egzamin na dezynfektora. Taki człowiek odkażał mieszkania po chorobach zakaźnych. Zdało dziesięć osób, wśród nich grabarz, nocny stróż, właściciel gospody i rybak. [118](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
 
-### Trzecie miejsce
+### Katolicy mówiący po niemiecku
 
 W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównano duże wsie w Prusach Zachodnich. W Koczale 81 na stu mieszkańców to byli katolicy mówiący po niemiecku. Wyżej na liście stoją tylko dwie wsie, a na pierwszym miejscu [Brzezie](https://adamzorib.github.io/brzezie/). [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
@@ -424,7 +422,7 @@ Wiadomość o pożarze. Flötenstein to Koczała, a „Schulgehöft” to zagr
 
 ### Dach w lesie
 
-Wiosną 1916 roku miłośnik polowań z Gdańska budował dom myśliwski w lesie przy wybudowaniach Steinfort. Wybudowania to zagrody z dala od wsi. Chodzi najpewniej o Steinforth, dzisiejszy Trzyniec, około dziewięciu kilometrów na północny wschód od Koczały. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) Wichura rozluźniła belki i szkielet dachu się zawalił. Gazeta przypuszczała, że był źle złożony albo za słaby. Ciężko ranni zostali murarz A. Gräder z Koczały i kilku cieśli. [226](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_121_169757/page/n6) Tak napisała gazeta w maju. Kim był właściciel i czy dom dokończono, nie wiemy.
+Wiosną 1916 roku miłośnik polowań z Gdańska budował dom myśliwski w lesie przy wybudowaniach Steinfort. Chodzi najpewniej o Steinforth, dzisiejszy Trzyniec, około dziewięciu kilometrów na północny wschód od Koczały. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) Wichura rozluźniła belki i szkielet dachu się zawalił. Gazeta przypuszczała, że był źle złożony albo za słaby. Ciężko ranni zostali murarz A. Gräder z Koczały i kilku cieśli. [226](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_121_169757/page/n6) Tak napisała gazeta w maju. Kim był właściciel i czy dom dokończono, nie wiemy.
 
 ## 1918–1945 · Cztery szkoły i wrony
 
@@ -460,8 +458,6 @@ W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dziec
 
 Pozycje od 103 do 106 w urzędowym spisie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
-Nauczyciele mieli w Koczale także własne koło. Założyli je w 1905 roku, najpóźniej we wrześniu. Przewodniczył mu miejscowy nauczyciel Thieme, a należało do niego jedenaście osób. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
-
 ### Skrajem wsi
 
 Wzdłuż granicy z Polską ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała, gdzie się kończy. Linia szła zachodnim i południowym skrajem wsi i dworu, a potem szosą do [Bielska](https://adamzorib.github.io/bielsko/#granica1930). [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Koczała leżała więc w pasie, ale tuż za ostatnimi domami już się kończył.
@@ -476,7 +472,7 @@ W kwietniu 1931 roku urząd zapowiedział licytację psów. Należały do pię
 
 We wrześniu 1931 roku gazeta partii nazistowskiej ze Stuttgartu napisała o bójce w Koczale. Według niej po pochodzie nazistów doszło przy pomniku poległych do starcia z komunistami. Trzech nazistów miało być ciężko rannych, a policja miała użyć pałek. Gazeta winiła komunistów. [166](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NP4JDPA2FZLUERTDWFSTXHAY44Y7XMAZ?issuepage=2) To relacja jednej strony. Innej nie znaleźliśmy.
 
-W kwietniu 1932 roku, w czasie kampanii wyborczej, jechał z Berlina do Koczały Bruno Schönlank, najpewniej poeta o tym nazwisku. Miał tu agitować dla Reichsbanneru, organizacji, która broniła republiki. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Czy przemówił i kto go słuchał, nie wiemy.
+W kwietniu 1932 roku, w czasie kampanii wyborczej, jechał z Berlina do Koczały Bruno Schönlank, najpewniej poeta o tym nazwisku. Miał tu agitować dla Reichsbanneru, organizacji, która broniła republiki. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) W tym samym pociągu jechał mówca, który wieczorem przemawiał w [Przechlewie](https://adamzorib.github.io/przechlewo/#wiec1932). To on opisał to spotkanie. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Czy Schönlank przemówił i kto go słuchał, nie wiemy.
 
 ### Przejazd przez Koczałę
 
@@ -496,7 +492,7 @@ Wieś przezywano Krähenwinkel, wroni zakątek. Podobno od wron, które gnieźdz
 
 ### Największa w powiecie
 
-W 1939 roku Koczała miała 1843 mieszkańców i 202 gospodarstwa. Pod względem ziemi była największą wsią powiatu. [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Przy stacji pracował tartak. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+W 1939 roku Koczała miała 1843 mieszkańców. Gospodarstw większych niż pół hektara było 202. Pod względem ziemi była największą wsią powiatu. [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Przy stacji pracował tartak. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
 
 ### Nazwisko Kroner
 
@@ -504,9 +500,11 @@ W starych gazetach kilka razy wraca w Koczale nazwisko Kroner. W 1884 roku D
 
 Leo Kroner urodził się w Koczale 12 maja 1907 roku. Mieszkał potem w Dreźnie z żoną Mirą i małą córką Pauli, urodzoną w 1940 roku. W sierpniu 1945 roku szukał ich Herbert Kroner z Rio de Janeiro. Dał ogłoszenie do nowojorskiego tygodnika „Aufbau”, w którym niemieccy Żydzi szukali zaginionych bliskich. [172](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XCQKMOQTDJO7WPO4BU2H5BSMJEGEDRPZ?issuepage=20) Leo już wtedy nie żył. Według bazy drezdeńskich Żydów zmarł 11 marca 1942 roku w Neusustrum. [173](https://www.stsg.de/cms/dresdner-juden?suchwort=Kroner) Był tam, przy granicy z Holandią, obóz karny. Więźniowie pracowali ponad siły na torfowiskach i wielu z nich zmarło. [174](https://www.bpb.de/themen/holocaust/erinnerungsorte/503033/dokumentations-und-informationszentrum-diz-emslandlager/) Baza podaje rok urodzenia Leona 1908, a córkę nazywa Tanją. Zgadzają się jednak dzień jego urodzin, Koczała, Drezno i data urodzenia córki, więc to ta sama rodzina. Przy żonie i córce daty śmierci nie ma. Nie wiemy, co się z nimi stało. Nie wiemy też, czy wszyscy ci ludzie o nazwisku Kroner byli krewnymi.
 
-### Czego nie wiemy
+### Ostatnie miesiące wojny
 
-O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [84](http://stalag2b.free.fr/KO5caen%20063.jpg) Na początku marca 1945 roku Koczałę zajęła radziecka 19. armia. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Koczały, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Georg Kappisch, Johannes Lietz, Johann Roggenbuck i Peter Thom, robotnik fabryczny Wilhelm Ketelhut i palacz Franz Michalke. Na początku 1945 roku najmłodszy miał 41 lat, najstarszy 55. Ślad po trzech urywa się w samej wsi, w styczniu i lutym 1945 roku. [90](https://archive.org/details/vc-vermiss/page/n4) W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+O latach wojny wiemy mało. Pod koniec września 1944 roku w okręgu Koczała było 36 francuskich [jeńców z obozu w Czarnem](https://adamzorib.github.io/czarne/jency.html). U kogo pracowali, wykaz nie podaje. [84](http://stalag2b.free.fr/KO5caen%20063.jpg)
+
+Na początku marca 1945 roku Koczałę zajęła radziecka 19. armia. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Koczały, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Georg Kappisch, Johannes Lietz, Johann Roggenbuck i Peter Thom, robotnik fabryczny Wilhelm Ketelhut i palacz Franz Michalke. Na początku 1945 roku najmłodszy miał 41 lat, najstarszy 55. Ślad po trzech urywa się w samej wsi, w styczniu i lutym 1945 roku. [90](https://archive.org/details/vc-vermiss/page/n4) W październiku 1945 roku kościołem ewangelickim zajmował się jeszcze niemiecki pastor. Jego plebania była spalona. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ## Od 1945 · Siedemnasty dyrektor
 
@@ -592,7 +590,11 @@ W lipcu 1971 roku w Koczale działał już nowy, duży lokal z hotelem. Poka
 
 W maju 1972 roku władze powiatu z Miastka zwołały w Koczale zebranie o kulturze. Wystąpiły zespoły z Załęża, [Bielska](https://adamzorib.github.io/bielsko/) i Koczały. [181](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W dyskusji mówiono, że kiedyś było lepiej. „Teraz młodzież nie zagląda do klubu, a siedzi w »Polonezie«”, zauważył jeden z uczestników. Kino było we wsi ostatni raz w listopadzie poprzedniego roku. Biblioteka miała stare książki i źle ogrzany lokal. Na kulturę w całej gromadzie było 50 tysięcy złotych i dziennikarz uznał, że to mało. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815)
 
-W styczniu 1973 roku miał powstać ośrodek kultury. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815) Najpewniej powstał trochę później, bo dwudziestopięciolecie obchodził w 2000 roku. [183](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858)
+W styczniu 1973 roku miał powstać ośrodek kultury. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815) Najpewniej powstał trochę później, bo dwudziestopięciolecie obchodził w 2000 roku. [183](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858) Od 1977 roku dom kultury jest w dawnym kościele ewangelickim. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
+
+### Co zostało na Babylonie
+
+Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
 
 ### Kukurydza zza oceanu
 
@@ -606,7 +608,7 @@ W 1980 roku otwarto w pobliskim Płociczu wielką fermę na osiemnaście tysi
 
 W 1986 roku przyjechała reporterka. O siedemnastej wieś była pusta i ciemna. Tętniły życiem tylko restauracja „Polonez” i kawiarnia „Samanta”. W domu kultury było zimno, bo zabrakło pieniędzy na palacza. Dentysty nie było od roku. Kto zapisał się w Miastku na początku września, dostawał termin na 24 listopada. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
 
-W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. Ostatni pociąg osobowy przejechał przez wieś w połowie 1991 roku, a rok później ostatni towarowy. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Po torach został szlak. W 2007 roku wójt chciał zrobić na nim trasę rowerową. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
+W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. W 1991 roku pociągi osobowe przestały jeździć. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 ### Sto dwadzieścia miejsc
 
@@ -618,9 +620,7 @@ Pod koniec lat osiemdziesiątych na stacji w Koczale pracowały cztery dróżni
 
 Pod koniec pociąg osobowy z Człuchowa jechał dwie i pół godziny. Jedna z dróżniczek przypuszczała, że zwalniano go celowo, żeby mieć powód do zniesienia pociągów osobowych. Towarowe jeździły szybciej. Żartowano, że można po drodze wysiąść, nazbierać grzybów i bez pośpiechu wsiąść z powrotem. Czasem dróżniczka zasnęła, a maszynista odjeżdżał bez odprawy. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59937)
 
-### Co zostało na Babylonie
-
-Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
+Ostatni pociąg osobowy przejechał przez wieś w połowie 1991 roku, a rok później ostatni towarowy. Po torach został szlak. W 2007 roku wójt chciał zrobić na nim trasę rowerową. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 ### Wszystko palcami
 
@@ -788,8 +788,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1934** — Szef SA Ernst Röhm przejeżdża przez Koczałę. [217](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SWNJ6LED4TEXYO6T6ENL4KVN6MHAD4OD?issuepage=1)
 
-**V 1936** — Gazety żartem polecają podróż do Koczały. [219](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUUGAWC25K3PZGYBKT2KHIGP2R6EJ6JG?issuepage=7)
-
 **1939** — 1843 mieszkańców. [80](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 **11 III 1942** — Leo Kroner, urodzony w Koczale, umiera w obozie karnym Neusustrum. [173](https://www.stsg.de/cms/dresdner-juden?suchwort=Kroner)
@@ -816,17 +814,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1966** — Około osiemdziesięciu kobiet umie już szyć skórzane rękawiczki. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238)
 
-**XII 1966** — W fabryce w Miastku mówią, że praca w domu przy rękawiczkach się nie udała. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66384)
-
 **22 VIII 1969** — Gazeta zastaje kierownika szkoły z pędzlem w ręku. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70001)
 
 **V 1970** — Gazeta o siedemnastym dyrektorze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
 
-**VII 1971** — Gazeta o wczasach bez ratownika. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71048)
-
 **23 IV 1972** — Wyścig kolarski z Miastka do Koczały i z powrotem. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
 
 **V 1972** — Zebranie o kulturze. [181](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804)
+
+**1977** — W dawnym kościele ewangelickim jest odtąd dom kultury. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
 
 **XI 1981** — Pogotowie strajkowe na fermie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
 
@@ -835,6 +831,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **4 XI 1986** — „Gmina na peryferiach”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
 
 **1988** — Nowe przedszkole dla 120 dzieci. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863)
+
+**połowa 1991** — Ostatni pociąg osobowy. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 **V 2000** — Gobeliny z Koczały na wystawie w Człuchowie. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
 

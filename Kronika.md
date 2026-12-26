@@ -1302,7 +1302,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 7. Dwanaście wpłat dla pogorzelców z Koczały, 11 talarów i 10 groszy, wysłane do urzędu w Białym Borze — Odczyt ze skanu · XII 2026
 
 144. [„Echo der Gegenwart”, 7 VII 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HS433ESPOZAZEXBZZUCJLBNV2UOMHCQG?issuepage=2) · DE  
-   S. 2. Gazeta z Akwizgranu zapowiada misję jezuitów w Koczale od 11 do 20 lipca, z kazaniami po niemiecku — Tekst rozpoznany maszynowo · XII 2026
+   S. 2. Gazeta z Akwizgranu zapowiada misję jezuitów w Koczale od 11 do 20 lipca, z kazaniami po niemiecku — Odczyt ze skanu · XII 2026
 
 145. [„Berliner Tageblatt”, 15 XII 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PCKZ3X74ADNDPTHWW66QXWSNNZC5YU5G?issuepage=4) · DE  
    S. 4. Ogłoszenie z prośbą o dar dla trzech niewidomych sióstr z Koczały — Odczyt ze skanu · XII 2026
@@ -1329,7 +1329,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 9. Wiadomość z 28 września: dzieci piekły ziemniaki w stodole, spłonęło 8 zagród — Odczyt ze skanu · XII 2026
 
 153. [„Bergedorfer Zeitung”, 30 IX 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RWN4ZFDEQKU4256ZOCEFONMG5IXNZS22?issuepage=3) · DE  
-   S. 3. Druga wiadomość o tym samym pożarze — Tekst rozpoznany maszynowo · XII 2026
+   S. 3. Druga wiadomość o tym samym pożarze — Odczyt ze skanu · XII 2026
 
 154. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 20 XII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CHJKHBX6OEXEQ7UAIFEYUYGEB3Y5HEMT?issuepage=26) · DE  
    S. 26. Rejestr w Białym Borze, wpis z 9 grudnia 1922: nowy punkt statutu spółdzielni elektrycznej w Koczale — Odczyt ze skanu · XII 2026
@@ -1353,10 +1353,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 17. Rejestr w Białym Borze, wpis z 9 grudnia 1933: tartak parowy, fabryka cegły i firma budowlana Ottona Bärwalda — Odczyt ze skanu · XII 2026
 
 161. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 17 V 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AFAVXAURS3IZY7EVYYEMEZSTFIELHPX?issuepage=27) · DE  
-   S. 27. Upadłość kupca z Koczały, maj 1930. Nazwiska nie podajemy — Tekst rozpoznany maszynowo · XII 2026
+   S. 27. Upadłość kupca z Koczały, maj 1930. Nazwiska nie podajemy — Odczyt ze skanu · XII 2026
 
 162. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 16 IX 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SXMRJBWPW5I4YE7FJQ7ZSJMNRT2AMSK6?issuepage=12) · DE  
-   S. 12. Upadłość szewca z Koczały umorzona z braku majątku na koszty, wrzesień 1930. Nazwiska nie podajemy — Tekst rozpoznany maszynowo · XII 2026
+   S. 12. Upadłość szewca z Koczały umorzona z braku majątku na koszty, wrzesień 1930. Nazwiska nie podajemy — Odczyt ze skanu · XII 2026
 
 163. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 16 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KP33SESY6IOKDAOKTETGYB5IJRLR3AIJ?issuepage=19) · DE  
    S. 19. Układ z wierzycielami, który miał uchronić drugiego kupca z Koczały przed upadłością, marzec 1931. Nazwiska nie podajemy — Odczyt ze skanu · XII 2026

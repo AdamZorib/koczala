@@ -338,6 +338,14 @@ W sierpniu 1897 roku z aresztu w Białym Borze uciekł wieczorem chłopak, m
 
 Zimą 1898 roku służąca z Koczały, Anna Mix, uciekła ze służby i opowiadała, że porwali ją Cyganie. O mało nie doszło do nieszczęścia. Opisujemy to w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#anna). [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
+### Sąsiad wyważył drzwi
+
+W lipcu 1901 roku piorun uderzył w zagrodę na wybudowaniach Koczały. Spłonęła cała, a dwie rodziny straciły wszystko, co miały. W izbie było zamkniętych dwoje dzieci. Sąsiad wybił drzwi i je uratował. [187](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) Jego nazwiska gazeta nie podała.
+
+![Sąsiad wybił drzwi](assets/u_piorun1901.webp)
+
+Wiadomość z 18 lipca 1901 roku. „Abbau Flötenstein” to wybudowania Koczały. Złożona z dwóch szpalt gazety. [187](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
+
 ### Sześć wagonów
 
 W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień przed urzędowym odbiorem, pociąg roboczy wjechał w Koczale przez źle ustawioną zwrotnicę na drugi pociąg. Nikomu nic się nie stało. Rozbiło się podobno sześć wagonów. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
@@ -621,6 +629,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 IX 1899** — Pastor Schmökel opowiada o Koczale. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
 
 **IX 1900** — Salzburgerzy z Prus Wschodnich zebrali około 800 marek, najchętniej dla ewangelików z Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1)
+
+**VII 1901** — Piorun pali zagrodę. Sąsiad ratuje dwoje dzieci. [187](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
 
 **28 X 1902** — Zderzenie pociągów na stacji. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
@@ -1419,6 +1429,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 186. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 IX 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929) · PL  
    S. 5: rozmowa o pracy nad gobelinami i zarobku ze sprzedaży. — Tekst rozpoznany maszynowo · XII 2026
+
+187. [„Die Presse”, Toruń, nr 169, 21 VII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) · DE  
+   Wiadomość z Człuchowa z 18 lipca: piorun na wybudowaniach Koczały — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

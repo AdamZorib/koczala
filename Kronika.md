@@ -298,6 +298,14 @@ W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównan
 
 ## 1918–1945 · Cztery szkoły i wrony
 
+### Łuska w miodzie
+
+W 1925 roku nauczyciel Spors z Koczały opisał w gazecie dla pszczelarzy miód ze swoich stron. [124](https://archive.org/details/mab-15/page/n73) Prowadził też tutejsze koło pszczelarzy. [125](https://archive.org/details/mab-15/page/n72)
+
+Do początku XX wieku, pisał, prawie wszyscy trzymali pszczoły w koszach. W połowie września, bardzo wcześnie rano, przyjeżdżał handlarz. Miał beczki po śledziach, wyszorowane byle jak miotłą albo szczotką. Najcięższe pszczele rodziny duszono dymem z siarki i ważono. Potem plastry z koszy szły do beczek. Spors kupił kiedyś w cukierni w Chojnicach słoik miodu. Znalazł w nim łuskę śledzia, a potem drugą. [124](https://archive.org/details/mab-15/page/n73)
+
+Letni miód z tych stron był brunatnoczerwony, bo pszczoły latały na grykę i seradelę, roślinę na paszę. Kiedy pszczelarze chcieli go sprzedawać dalej, ludzie pytali: „Czy to marmolada?”. Pani z Gdańska nazwała go „miodem smołowym” i „trzmielim łajnem”. Wytwórnia pierników z Torunia też go nie chciała. Brała tylko miód z koszy, w których pszczoły uduszono dymem. Aż do pierwszej wojny urzędy w Gdańsku i Bydgoszczy co roku sprawdzały, czy to na pewno czysty miód. [124](https://archive.org/details/mab-15/page/n73)
+
 ### Cztery szkoły
 
 W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dzieci, w ewangelickiej 33. Dwie następne stały na wybudowaniach. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
@@ -461,6 +469,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1906** — Na polu Antona Schülkego odkryto grób z dwiema urnami. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1)
 
 **1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+**1925** — Nauczyciel Spors opisuje miód z okolicy. [124](https://archive.org/details/mab-15/page/n73)
 
 **1 V 1927** — Cztery szkoły w jednej gminie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
@@ -1018,6 +1028,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [„Der Gesellige”, Grudziądz, nr 94, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_094_257638/page/n4) · DE  
    Dary dla kościołów z pierwszego kwartału 1896 roku: dzwon dla Koczały — Odczyt ze skanu · XII 2026
+
+124. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n73) · DE  
+   S. 46–47: Spors, „Grenzmarkhonig”, artykuł o miodzie z Marchii Granicznej, prowincji, w której leżała Koczała — Odczyt ze skanu · XII 2026
+
+125. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Spors z Koczały — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

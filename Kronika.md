@@ -214,6 +214,10 @@ Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowar
 
 Najpewniej wyjechali z kraju bez pozwolenia. Rezerwistów za to karano. [110](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) Dokąd pojechali i czy wrócili, nie wiemy. Na tej samej liście są sąsiedzi ze [Starzna](https://adamzorib.github.io/starzno/#bezpozwolenia1885) i [Brzezia](https://adamzorib.github.io/brzezie/#wollschlager).
 
+### Szosa pod słowem
+
+Wieś prosiła o szosę do Przechlewa i Miastka. Landrat dał słowo i podał rękę: będzie. W czerwcu 1885 roku ktoś z Koczały napisał do gdańskiej gazety, że wielkiej nadziei już nie ma. Powiat nie ma pieniędzy. Prędzej powstanie inna droga, potrzebna lasom państwowym do wywozu drewna. „Nasza okolica jest biedna, leży na uboczu”. [45](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr144_121129)
+
 ### Kocimiętka
 
 W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Na wycieczkach pomagał mu Kamp, nauczyciel z wybudowań pod Koczalą. We wsi Schultz zapisał kocimiętkę, a na polach pięciornik norweski. [106](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
@@ -288,26 +292,6 @@ Zimą wezwano pastora do umierającego. Mężczyzna miał osiemdziesiąt jeden l
 
 Pastor Schmökel opowiada o ludziach z Koczały. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
 
-### Dary z daleka
-
-Ewangelikom z Koczały pomagali ludzie z daleka. Latem 1896 roku w Świnoujściu był zjazd pomorskiego Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. Tamtejsze stowarzyszenie kobiet przekazało na nim krzyż dla Koczały. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_201_257764/page/n2) W grudniu gazeta podała, że inne ewangelickie towarzystwo przyznało na zebraniu w Gdańsku 50 marek na bibliotekę dla mieszkańców. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_293_257859/page/n1)
-
-Pastor Schmökel prosił też sam. W czerwcu 1897 roku pojechał na zjazd towarzystwa do Großenhain w Saksonii. Opowiedział tam, że mieszka z żoną w „dwóch nędznych izbach” na strychu starej szkoły. Dostał dla Koczały 300 marek, a słuchacze dołożyli 270. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGS5BITH2ZYUNTUPSIK5RE74KAJ4CKQZ?issuepage=4)
-
-W listopadzie napisał prośbę wierszem. Wydrukowała ją gazeta w Barmen, dziś części Wuppertalu. „Zima wkracza do Flötenstein, a z nią wchodzą bieda i nędza”. Dalej jest starzec, który trzęsie się w sieni. Nie może wejść na nabożeństwo, bo w ciasnej izbie nie zmieści się już prawie nawet igła. Na końcu pastor prosi o kościół i plebanię. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3) Miesiąc później podziękował za 20 marek na budowę kościoła. Przysłał je z Barmen ktoś podpisany A. S. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F4KADFSI3TQLU2MD5H5CPB6CBW5AMU6G?issuepage=4)
-
-![„Der Winter zieht ein”](assets/u_wiersz1897.webp)
-
-Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3 grudnia 1897. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3)
-
-We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
-
-W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
-
-### Szosa pod słowem
-
-Wieś prosiła o szosę do Przechlewa i Miastka. Landrat dał słowo i podał rękę: będzie. W czerwcu 1885 roku ktoś z Koczały napisał do gdańskiej gazety, że wielkiej nadziei już nie ma. Powiat nie ma pieniędzy. Prędzej powstanie inna droga, potrzebna lasom państwowym do wywozu drewna. „Nasza okolica jest biedna, leży na uboczu”. [45](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr144_121129)
-
 ### Jarmark i trzy żetony
 
 W sierpniu 1889 roku na jednym jarmarku w Koczale kupiono pięćset sztuk młodego bydła. Szło nad Odrę, a potem do Berlina, już jako „dobry towar”. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386868)
@@ -330,17 +314,33 @@ Naczelnik okręgu Trabandt namówił gospodarzy z okręgów Koczały i [Brzezia
 
 W październiku 1910 roku gazeta napisała, że majątek Hammer w powiecie człuchowskim zmienił właściciela. Hotelarz Nitschke z Łeby sprzedał go panu Mecke, który był wtedy w Dreźnie, za 245 000 marek. Trzy lata wcześniej zapłacił 170 000. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_247_165384/page/n5) Sąsiednich wsi gazeta nie podała, ale to najpewniej ten sam Hamer. W 1914 roku majątek Hammer miał telefon przez centralę w Koczale. [141](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n110)
 
+### Dary z daleka
+
+Ewangelikom z Koczały pomagali ludzie z daleka. Latem 1896 roku w Świnoujściu był zjazd pomorskiego Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. Tamtejsze stowarzyszenie kobiet przekazało na nim krzyż dla Koczały. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_201_257764/page/n2) W grudniu gazeta podała, że inne ewangelickie towarzystwo przyznało na zebraniu w Gdańsku 50 marek na bibliotekę dla mieszkańców. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_293_257859/page/n1)
+
+Pastor Schmökel prosił też sam. W czerwcu 1897 roku pojechał na zjazd towarzystwa do Großenhain w Saksonii. Opowiedział tam, że mieszka z żoną w „dwóch nędznych izbach” na strychu starej szkoły. Dostał dla Koczały 300 marek, a słuchacze dołożyli 270. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGS5BITH2ZYUNTUPSIK5RE74KAJ4CKQZ?issuepage=4)
+
+W listopadzie napisał prośbę wierszem. Wydrukowała ją gazeta w Barmen, dziś części Wuppertalu. „Zima wkracza do Flötenstein, a z nią wchodzą bieda i nędza”. Dalej jest starzec, który trzęsie się w sieni. Nie może wejść na nabożeństwo, bo w ciasnej izbie nie zmieści się już prawie nawet igła. Na końcu pastor prosi o kościół i plebanię. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3) Miesiąc później podziękował za 20 marek na budowę kościoła. Przysłał je z Barmen ktoś podpisany A. S. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F4KADFSI3TQLU2MD5H5CPB6CBW5AMU6G?issuepage=4)
+
+![„Der Winter zieht ein”](assets/u_wiersz1897.webp)
+
+Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3 grudnia 1897. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3)
+
+We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
+
+W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
 ### Z tęsknoty
 
 W sierpniu 1897 roku z aresztu w Białym Borze uciekł wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Uciekł z tęsknoty za rodzicami, którzy mieszkali w Koczale. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
 
-### Sześć wagonów
-
-W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień przed urzędowym odbiorem, pociąg roboczy wjechał w Koczale przez źle ustawioną zwrotnicę na drugi pociąg. Nikomu nic się nie stało. Rozbiło się podobno sześć wagonów. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
-
 ### Anna
 
 Zimą 1898 roku służąca z Koczały, Anna Mix, uciekła ze służby i opowiadała, że porwali ją Cyganie. O mało nie doszło do nieszczęścia. Opisujemy to w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#anna). [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
+
+### Sześć wagonów
+
+W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień przed urzędowym odbiorem, pociąg roboczy wjechał w Koczale przez źle ustawioną zwrotnicę na drugi pociąg. Nikomu nic się nie stało. Rozbiło się podobno sześć wagonów. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
 ### Pieczone ziemniaki
 

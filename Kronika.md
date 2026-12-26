@@ -474,7 +474,7 @@ Cztery lata wcześniej ojcowie z Rudy postanowili zarobić na telewizor. Zbiera
 
 ### Rękawiczki, wiersze i chór
 
-W lutym 1966 roku w Koczale trwał kurs dla chałupniczek, czyli kobiet, które miały zarabiać w domu. Zakłady garbarskie z Kępic chciały sprzedawać za granicę rękawiczki szyte ręcznie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66122) W czerwcu gazeta podała, że szycia rękawiczek nauczyło się około osiemdziesięciu kobiet. Ponad sto sześćdziesiąt skończyło kursy kroju, szycia i gotowania. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238)
+W lutym 1966 roku w Koczale trwał kurs dla chałupniczek, czyli kobiet, które miały zarabiać w domu. Zakłady garbarskie z Kępic chciały sprzedawać za granicę rękawiczki szyte ręcznie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66122) W czerwcu gazeta podała, że szycia rękawiczek nauczyło się około osiemdziesięciu kobiet. Ponad sto sześćdziesiąt skończyło kursy kroju, szycia i gotowania. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238) W grudniu dziennikarz usłyszał jednak w fabryce rękawiczek w Miastku, że Polanów, Człuchów i Koczała „nie zdały egzaminu” jako miejsca takiej pracy. W Polanowie po kilku miesiącach szyły już tylko cztery kobiety. Jedna z tych, które przestały, wyliczała, że nad parą rękawiczek siedziała trzy, cztery godziny i zarabiała 12 złotych. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66384) Ile kobiet szyło w Koczale, gazeta nie podała.
 
 Wieś miała też zespół amatorski. Na początku 1965 roku przygotował wieczór polskiej poezji. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65965) W grudniu 1966 roku chór z Koczały śpiewał w Domu Kultury w Koszalinie. Wcześniej w Warszawie zajął jedno z pierwszych miejsc w eliminacjach Festiwalu Muzyki Polskiej. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392)
 
@@ -488,7 +488,21 @@ Nie wszystko szło gładko. W 1971 roku Szkutnik napisał do gazety, że proje
 
 ### Najlepsza kwatera
 
-Na początku lat siedemdziesiątych rodziny z Koczały przyjmowały letników. W jednym turnusie miały być 93 osoby. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70486) W 1972 roku wieś wygrała konkurs na najlepszą kwaterę. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73062)
+Na początku lat siedemdziesiątych rodziny z Koczały przyjmowały letników. W jednym turnusie miały być 93 osoby. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70486) Latem 1971 roku wczasy urządził tu Fundusz Wczasów Pracowniczych. Gościom podobały się kwatery i posiłki w restauracji. Jedna z wczasowiczek skarżyła się na plażę. Pomost wymagał remontu i nie było ratownika. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71048) W 1972 roku wieś wygrała konkurs na najlepszą kwaterę. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73062)
+
+### Do Koczały i z powrotem
+
+W niedzielę 23 kwietnia 1972 roku ścigali się tędy kolarze. Seniorzy walczyli w Koczale o lotny finisz, czyli o to, kto pierwszy przejedzie przez wieś. Ich trasę opisuje [kronika Brzezia](https://adamzorib.github.io/brzezie/#kolarze1972). Młodzicy, czyli najmłodsi, mieli 40 kilometrów, z Miastka do Koczały i z powrotem. Wygrał „Cz. Lang” z klubu w Bytowie. Jechał godzinę i pięć minut. Drugi, zawodnik z Człuchowa, był dziesięć sekund za nim. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
+
+Najpewniej był to Czesław Lang, późniejszy wicemistrz olimpijski z Moskwy. Urodził się w Kołczygłowach i miał wtedy prawie 17 lat. [179](https://olimpijski.pl/olimpijczycy/czeslaw-lang/) Po latach wspominał, że już mniej więcej jako czternastolatek jeździł w klubie Baszta Bytów. [180](https://www.flashscore.pl/wiadomosci/czes-aw-lang-moje-wielkie-marzenie-sie-spe-ni-o/OjaCZiUP/) Gazeta podała jednak tylko pierwszą literę imienia.
+
+### Młodzież w „Polonezie”
+
+W lipcu 1971 roku w Koczale działał już nowy, duży lokal z hotelem. Pokazano go partyjnej delegacji z Połtawy na Ukrainie. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71056) Restauracja nazywała się „Polonez”. Dziennikarz napisał rok później, że wieś ma około 1200 mieszkańców i przypomina raczej miasteczko. Wyliczył klub, bibliotekę, straż, pocztę i sklepy. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815)
+
+W maju 1972 roku władze powiatu z Miastka zwołały w Koczale zebranie o kulturze. Wystąpiły zespoły z Załęża, [Bielska](https://adamzorib.github.io/bielsko/) i Koczały. [181](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W dyskusji mówiono, że kiedyś było lepiej. „Teraz młodzież nie zagląda do klubu, a siedzi w »Polonezie«”, zauważył jeden z uczestników. Kino było we wsi ostatni raz w listopadzie poprzedniego roku. Biblioteka miała stare książki i źle ogrzany lokal. Na kulturę w całej gromadzie było 50 tysięcy złotych i dziennikarz uznał, że to mało. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815)
+
+W styczniu 1973 roku miał powstać ośrodek kultury. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815) Najpewniej powstał trochę później, bo dwudziestopięciolecie obchodził w 2000 roku. [183](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858)
 
 ### Kukurydza zza oceanu
 
@@ -504,9 +518,19 @@ W 1986 roku przyjechała reporterka. O siedemnastej wieś była pusta i ciem
 
 W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”. Chciano też zlikwidować stację. Gmina interweniowała aż w ministerstwie i stację obroniła. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453) Nie na długo. Ostatni pociąg osobowy przejechał przez wieś w połowie 1991 roku, a rok później ostatni towarowy. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) Po torach został szlak. W 2007 roku wójt chciał zrobić na nim trasę rowerową. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
+### Sto dwadzieścia miejsc
+
+W 1988 roku w Koczale otwarto nowe przedszkole dla 120 dzieci. Były w nim sale zajęć, kuchnia i sala gimnastyczna, a na dworze urządzenia do zabaw. Gazeta partyjna zapewniała, że w gminie „rozwiązano problem opieki nad małymi dziećmi”. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863)
+
 ### Co zostało na Babylonie
 
 Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
+
+### Wszystko palcami
+
+W maju 2000 roku mieszkanka Koczały pokazała w domu kultury w Człuchowie ponad trzydzieści gobelinów. Część powstała pod wpływem Stanisława Wyspiańskiego, głównie dzieci i witraże. Były też pejzaże i twarze. Od 1990 roku jej prace oglądano między innymi w Krakowie, Słupsku i Bydgoszczy. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
+
+Jeden gobelin wymagał około miesiąca pracy. Wszystko robiła palcami, od założenia nici na krosno. Ze sprzedaży nie zwracały się nawet koszty. [186](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
 ### Dwa groby
 
@@ -650,13 +674,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1966** — Około osiemdziesięciu kobiet umie już szyć skórzane rękawiczki. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238)
 
+**XII 1966** — W fabryce w Miastku mówią, że praca w domu przy rękawiczkach się nie udała. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66384)
+
 **V 1970** — Gazeta o siedemnastym dyrektorze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
+
+**VII 1971** — Gazeta o wczasach bez ratownika. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71048)
+
+**23 IV 1972** — Wyścig kolarski z Miastka do Koczały i z powrotem. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685)
+
+**V 1972** — Zebranie o kulturze. [181](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804)
 
 **XI 1981** — Pogotowie strajkowe na fermie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
 
 **13 XI 1985** — Katastrofa MiG-23. [74](https://pl.wikipedia.org/wiki/Katastrofa_samolotu_MiG-23_w_Koczale)
 
 **4 XI 1986** — „Gmina na peryferiach”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3453)
+
+**1988** — Nowe przedszkole dla 120 dzieci. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863)
+
+**V 2000** — Gobeliny z Koczały na wystawie w Człuchowie. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
 
 **V 2004** — Nowe płyty na grobach dwóch księży. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
@@ -1347,6 +1383,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 174. [Dokumentations- und Informationszentrum (DIZ) Emslandlager, Bundeszentrale für politische Bildung](https://www.bpb.de/themen/holocaust/erinnerungsorte/503033/dokumentations-und-informationszentrum-diz-emslandlager/) · DE  
    Obozy nad Ems. Neusustrum było od 1934 do 1945 roku obozem karnym pod zarządem wymiaru sprawiedliwości — Sprawdzono ze źródłem · XII 2026
+
+175. [Głos Koszaliński, 14 XII 1966, nr 298 (4403)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66384) · PL  
+   S. 3: artykuł o pracy chałupniczej w województwie. Szczegółowo opisuje Polanów, Koczałę tylko wymienia. — Tekst rozpoznany maszynowo · XII 2026
+
+176. [Głos Koszaliński, 6 VII 1971, nr 187 (5943)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71048) · PL  
+   S. 5: sezonowe wczasy FWP w Koczale, list wczasowiczki o plaży. — Tekst rozpoznany maszynowo · XII 2026
+
+177. [Głos Koszaliński, 15 VII 1971, nr 196 (5952)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71056) · PL  
+   S. 1: trasa delegacji z Połtawy, w Koczale nowy lokal gastronomiczny z hotelem. — Tekst rozpoznany maszynowo · XII 2026
+
+178. [Głos Koszaliński, 24 IV 1972, nr 115 (6236)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71685) · PL  
+   S. 7: wyniki wyścigu kolarskiego, młodzicy na trasie Miastko–Koczała–Miastko. — Tekst rozpoznany maszynowo · XII 2026
+
+179. [Czesław Lang, biogram na stronie Polskiego Komitetu Olimpijskiego](https://olimpijski.pl/olimpijczycy/czeslaw-lang/) · PL  
+   Urodzony 17 V 1955 w Kołczygłowach, kolarz LZS Baszty Bytów i Legii Warszawa, wicemistrz olimpijski z Moskwy. Lata w Bytowie biogram podaje jako 1974–1976, sam Lang wspomina wcześniejsze starty. — Dostęp 26 XII 2026
+
+180. [„Czesław Lang: moje wielkie marzenie się spełniło”, rozmowa PAP, 3 V 2025](https://www.flashscore.pl/wiadomosci/czes-aw-lang-moje-wielkie-marzenie-sie-spe-ni-o/OjaCZiUP/) · PL  
+   Lang o wyścigu młodzików, w którym jechał w wieku około 14 lat jako zawodnik klubu Baszta Bytów. — Dostęp 26 XII 2026
+
+181. [Głos Koszaliński, 26 V 1972, nr 147 (6268)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) · PL  
+   S. 5: sejmik o kulturze w Koczale, odbył się „w środę”, i występy zespołów. — Tekst rozpoznany maszynowo · XII 2026
+
+182. [Głos Koszaliński, 5 VI 1972, nr 157 (6278)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71815) · PL  
+   S. 4: artykuł o kulturze w gromadzie Koczała po sejmiku, opis wsi, głosy z dyskusji, plan ośrodka kultury. — Tekst rozpoznany maszynowo · XII 2026
+
+183. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 V 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858) · PL  
+   S. 11: wystawa na 25-lecie Gminnego Ośrodka Kultury w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+184. [Głos Pomorza, 12 XII 1988, nr 288 (11325)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863) · PL  
+   S. 8: zdjęcia i podpis o nowym przedszkolu w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+185. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 V 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857) · PL  
+   S. 8: wystawa gobelinów mieszkanki Koczały w Miejskim Domu Kultury w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+186. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 IX 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929) · PL  
+   S. 5: rozmowa o pracy nad gobelinami i zarobku ze sprzedaży. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

@@ -314,6 +314,12 @@ W 1898 roku skreślono całą siódemkę elektorów z Koczały. Wieś miała 
 
 Naczelnik okręgu Trabandt namówił gospodarzy z okręgów Koczały i [Brzezia](https://adamzorib.github.io/brzezie/), żeby razem hodowali konie. Zgłosili dość klaczy i latem 1894 roku założyli związek. Minister pożyczył im bez odsetek 1820 marek na ogiera. Miał stać w miejscowości Hammer. To najpewniej Hamer, kilka kilometrów na południe od Koczały. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
 
+W Hamrze był też młyn wodny z tartakiem. W listopadzie 1905 roku sąd w [Białym Borze](https://adamzorib.github.io/bialy-bor/) wpisał do rejestru firmę jego właściciela, Paula Berndta. Zapisał, że Hammer leży koło Koczały. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMOCSOWHPJOAIFHEAZLTO5UEE2C7FWJS?issuepage=26) Firmę wykreślono w listopadzie 1932 roku. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BJE6L4CHKNWNR4VTPLD3GHIRVDRE36T?issuepage=11)
+
+![Młyn i tartak Paula Berndta](assets/u_hamer1905.webp)
+
+Sąd w Białym Borze wpisuje firmę z miejscowości Hammer koło Koczały, 13 listopada 1905 roku. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMOCSOWHPJOAIFHEAZLTO5UEE2C7FWJS?issuepage=26)
+
 W październiku 1910 roku gazeta napisała, że majątek Hammer w powiecie człuchowskim zmienił właściciela. Hotelarz Nitschke z Łeby sprzedał go panu Mecke, który był wtedy w Dreźnie, za 245 000 marek. Trzy lata wcześniej zapłacił 170 000. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_247_165384/page/n5) Sąsiednich wsi gazeta nie podała, ale to najpewniej ten sam Hamer. W 1914 roku majątek Hammer miał telefon przez centralę w Koczale. [141](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n110)
 
 ### Dary z daleka
@@ -330,7 +336,11 @@ Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3
 
 We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
 
-W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) Wcześniej, pod koniec 1906 roku, parafia dostała sto marek od Towarzystwa Gustawa Adolfa. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
+W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) 26 czerwca w Starogardzie Gdańskim był zjazd Towarzystwa Gustawa Adolfa z całej prowincji. O duży dar starały się dwie parafie. Schmökel opowiadał o biedzie w Koczale, a pastor Halpap o biedzie w Mikołajkach Pomorskich. Potem głosowano. Wygrała Koczała, 25 do 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1) [214](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_266_164221/page/n2) Zgłoszono dla niej 1367 marek, a dla przegranych 493. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n4) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) Wcześniej, pod koniec 1906 roku, parafia dostała sto marek od Towarzystwa Gustawa Adolfa. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
+
+![Dwa głosy różnicy](assets/u_glosowanie1902.webp)
+
+Wiadomość ze Starogardu Gdańskiego z 26 czerwca 1902 roku. Koczała, po niemiecku Flötenstein, dostała 25 głosów, a druga parafia 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1)
 
 ### Z tęsknoty
 
@@ -352,7 +362,13 @@ Wiadomość z 18 lipca 1901 roku. „Abbau Flötenstein” to wybudowania Kocz
 
 W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień przed urzędowym odbiorem, pociąg roboczy wjechał w Koczale przez źle ustawioną zwrotnicę na drugi pociąg. Nikomu nic się nie stało. Rozbiło się podobno sześć wagonów. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
-Cztery dni później, 1 listopada, stacja w Koczale miała zacząć obsługiwać także podróżnych. Do tej pory przyjmowała tylko całe wagony towaru. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+Cztery dni później, 1 listopada, stacja w Koczale zaczęła obsługiwać także podróżnych. [215](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Do tej pory przyjmowała tylko całe wagony towaru. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+
+### Odchodzi cały zarząd
+
+15 maja 1903 roku uchwalono statut koczalskiej kasy oszczędności i pożyczek. Za jej długi każdy członek odpowiadał całym majątkiem. Przewodniczył młynarz Paul Berndt z Hamru, a zastępował go Karl Kaun z młyna koło [Łękini](https://adamzorib.github.io/lekinia/). W zarządzie byli też nauczyciel Robert Schütt, gospodarz Martin Bork z Łękini i Rudolf Köppen, właściciel Ostrówka koło [Starzna](https://adamzorib.github.io/starzno/). [201](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24) Na początku 1909 roku Kaun odszedł i zastępcą został nauczyciel. [202](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPMM3SJDNLFUEIWFKXODQ7KY7AB62KWM?issuepage=29)
+
+W marcu 1911 roku gazeta podała, że odszedł cały zarząd. Powodu nie napisała. Do wyborów kasą kierowali nauczyciel Paul Spors, gospodarz Eduard Sawatzki i szewc Franz Wollschläger. [203](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZ2FZRWU2TVFRWZYWQ6OXCWHAWGAWOSA?issuepage=44) W kwietniu wszyscy trzej weszli do nowego zarządu, a z nimi leśniczy Emil Dams z Hamru i jeszcze jeden gospodarz. [204](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WR6LGZKIJMPM3NIT574MCVV432VUINMT?issuepage=29) Dwa lata później Sporsa zastąpił sołtys Albert Roggenbuck. [205](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKJBKLYLW7MCZW7RMTZWVZC23AFRIQUZ?issuepage=20) W listopadzie 1933 roku kasę połączono z drugą, która działała w Koczale. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ESFT6CUGQKZUEHOA7P2B55JA2IZVCV7W?issuepage=16)
 
 ### Pieczone ziemniaki
 
@@ -363,6 +379,18 @@ We wrześniu 1904 roku wielu ludzi było w polu, przy kopaniu ziemniaków. Dzi
 Po polsku: wielki ogień. Wiadomość o pożarze ośmiu zagród w Koczale. Gazeta z Berlina, 29 września 1904. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9)
 
 Ludzie byli ubezpieczeni na małe kwoty albo wcale. „Wiele rodzin stoi przed ruiną”, napisała berlińska gazeta. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9) Wiadomość ma datę 28 września. Dnia pożaru nie podano.
+
+### Tartak i młyn w Starej Brdzie
+
+W październiku 1905 roku sąd w [Człuchowie](https://adamzorib.github.io/czluchow/) wpisał do księgi firmę Friedricha Puttkammera ze Starej Brdy. Miał tartak i młyn do zboża. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A5HAJE3LN57I7FROOMIALROZ7KZSSHC6?issuepage=25) Kilka miesięcy później właścicielem był już Walter Puttkammer, a od 1916 roku Max Görlich. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V3BBREYVF6GCXUBY3AT2F6BWEG43YMKW?issuepage=31) [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IERR3X5SHTMM43M5DBEFPWBFYDNSOIAP?issuepage=16) Czy Puttkammerowie z tartaku byli rodziną właściciela, którego w 1890 roku napadł przodownik, nie wiemy.
+
+![Tartak i młyn w „Alt Braa”](assets/u_brdaryc1905.webp)
+
+„Alt Braa” to Stara Brda. Sąd wpisuje firmę Friedricha Puttkammera, 31 października 1905 roku. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A5HAJE3LN57I7FROOMIALROZ7KZSSHC6?issuepage=25)
+
+Potem w Starej Brdzie była też spółka „F. Puttkammer”. W październiku 1921 roku Max Görlich przestał nią kierować, a przyszedł Rudolf Harig z Oliwy. [197](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2CDBA6P5MTJ2XV2B2OSYOHGFTWTOJ65L?issuepage=33) 1 kwietnia 1927 roku sąd ogłosił upadłość spółki. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EXD674CLYYQ2KZOWU7OSMBPICVWMXI2P?issuepage=31) Tydzień później z księgi zniknęła stara firma „Friedrich Puttkammer”. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28)
+
+Po dwóch latach było do podziału 10 788 marek. Dług wynosił prawie 61 tysięcy. [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D3TGRY2AKEYQ2PECZQUXV6LWISRHUU2S?issuepage=24) Sprawę zamknięto w czerwcu 1929 roku. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OP66YUJZHCARXYYEJJDOUQYLH4HEGP6Y?issuepage=21) W kwietniu 1933 roku także spółka zniknęła z księgi. [200](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GL2HJYC7CRJUJKGUEFCF7ILSUAAAQL4E?issuepage=19)
 
 ### Szewc od odkażania
 
@@ -398,11 +426,11 @@ W marcu 1925 roku gospodarze założyli jeszcze jedną spółdzielnię, chłop
 
 ### Tartak i pięćdziesiąt milionów
 
-W 1910 roku właściciel tartaku Carl Kaun, cieśla Herbert Kaun oraz mistrz murarski i ciesielski Otto Bärwald prowadzili w Koczale wspólną firmę. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEYLJZ3ZCY57ZFRNJW4UAR4TUXBDLTKN?issuepage=29) W grudniu 1920 roku pani Bärwald szukała przez berlińską gazetę pracowitej i miłej dziewczyny do dzieci. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XBGRXPPBSWFGOKRJ7NO2FMGSDPUKE5D?issuepage=4)
+W 1910 roku właściciel tartaku Carl Kaun, cieśla Herbert Kaun oraz mistrz murarski i ciesielski Otto Bärwald prowadzili w Koczale wspólną firmę. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEYLJZ3ZCY57ZFRNJW4UAR4TUXBDLTKN?issuepage=29) Na początku marca 1915 roku sąd zapisał, że Kaun odszedł ze spółki. Imienia nie podał. [209](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LL6KKFXUEAVCSUO5S4B366TMY2TTWWY7?issuepage=19) Dwa lata później firma nazywała się już tylko „Otto Bärwald, Baugeschäft”, czyli przedsiębiorstwo budowlane. [210](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MH44GXOTM726FKBHKD7OJXU3GRNGITHC?issuepage=13) W grudniu 1920 roku pani Bärwald szukała przez berlińską gazetę pracowitej i miłej dziewczyny do dzieci. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XBGRXPPBSWFGOKRJ7NO2FMGSDPUKE5D?issuepage=4)
 
 W sierpniu 1923 roku, w czasie wielkiej inflacji, powstała pod Lipskiem spółka akcyjna Otto Bärwald. Miała budować domy, prowadzić tartak i handlować drewnem. Kapitał wynosił 50 milionów marek. Do zarządu wszedł fabrykant Otto Bärwald z Koczały. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CEWEI7ISXGPIP77UGTPDXKB7INTH74WR?issuepage=11) Wśród założycieli była Adele Bärwald z domu Kaun. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAUZM7H55PFQF4CFH73Q35CDWFSE4MST?issuepage=6)
 
-W grudniu 1933 roku zapisano w Koczale nową firmę Ottona Bärwalda: tartak parowy, fabrykę cegły wapienno-piaskowej i przedsiębiorstwo budowlane. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JL3FZZFBXSMFZSOWEA6PS2CWYZO3SNTM?issuepage=17)
+W grudniu 1933 roku zapisano w Koczale nową firmę Ottona Bärwalda: tartak parowy, fabrykę cegły wapienno-piaskowej i przedsiębiorstwo budowlane. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JL3FZZFBXSMFZSOWEA6PS2CWYZO3SNTM?issuepage=17) W lipcu 1934 roku wpisano nowego właściciela. Był nim Gerhard Otto Bärwald, uczeń szkoły budowlanej. [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ESFT6CUGQKZUEHOA7P2B55JA2IZVCV7W?issuepage=13) Czy był synem Ottona, nie wiemy.
 
 ### Łuska w miodzie
 
@@ -640,21 +668,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1901** — Piorun pali zagrodę. Sąsiad ratuje dwoje dzieci. [187](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
 
+**26 VI 1902** — Koczała wygrywa głosowanie o dar, 25 do 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1)
+
 **28 X 1902** — Zderzenie pociągów na stacji. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
-**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+**1 XI 1902** — Zaczyna się ruch pasażerów. [215](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 **27 XI 1902** — Poświęcenie nowego kościoła. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
+
+**15 V 1903** — Statut kasy oszczędności i pożyczek. [201](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24)
 
 **IX 1904** — Dzieci pieką ziemniaki w stodole. Pali się osiem zagród. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9)
 
 **IX 1905** — Gazeta pisze o nowym kole nauczycieli. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
+
+**31 X 1905** — Sąd wpisuje tartak i młyn w Starej Brdzie. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A5HAJE3LN57I7FROOMIALROZ7KZSSHC6?issuepage=25)
 
 **8 V 1906** — Zapowiedziana konsekracja kościoła i jubileusz księdza Gronaua. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1)
 
 **XI 1906** — Na polu Antona Schülkego odkryto grób z dwiema urnami. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1)
 
 **1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+**III 1911** — Gazeta: odszedł cały zarząd kasy. [203](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZ2FZRWU2TVFRWZYWQ6OXCWHAWGAWOSA?issuepage=44)
 
 **1914–1919** — Listy strat z wojny. Przy 67 nazwiskach słowo „nie żyje”. [127](https://doi.org/10.5281/zenodo.18330751)
 
@@ -667,6 +703,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1925** — Nauczyciel Spors opisuje miód z okolicy. [124](https://archive.org/details/mab-15/page/n73)
 
 **1 V 1927** — Cztery szkoły w jednej gminie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+**6 III 1929** — Dług spółki ze Starej Brdy: prawie 61 tysięcy marek. Do podziału: 10 788. [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D3TGRY2AKEYQ2PECZQUXV6LWISRHUU2S?issuepage=24)
 
 **VII 1930** — Skraj pasa granicznego biegnie wzdłuż wsi. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
@@ -1456,6 +1494,78 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 191. [Deutscher Reichsanzeiger, 28 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11) · DE  
    S. 11: zapowiedź scalania pól Koczały (Flötenstein). — Odczyt ze skanu · XII 2026
+
+192. [Deutscher Reichsanzeiger, 14 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A5HAJE3LN57I7FROOMIALROZ7KZSSHC6?issuepage=25) · DE  
+   S. 25: wpis tartaku i młyna Friedricha Puttkammera z 31 października. — Odczyt ze skanu · XII 2026
+
+193. [Deutscher Reichsanzeiger, 23 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V3BBREYVF6GCXUBY3AT2F6BWEG43YMKW?issuepage=31) · DE  
+   S. 31: właścicielem jest teraz Walter Puttkammer, wpis z 17 lutego. — Odczyt ze skanu · XII 2026
+
+194. [Deutscher Reichsanzeiger, 7 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IERR3X5SHTMM43M5DBEFPWBFYDNSOIAP?issuepage=16) · DE  
+   S. 16: właścicielem jest Max Görlich, wpis z 14 lipca. — Odczyt ze skanu · XII 2026
+
+195. [Deutscher Reichsanzeiger, 6 IV 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EXD674CLYYQ2KZOWU7OSMBPICVWMXI2P?issuepage=31) · DE  
+   S. 31: upadłość firmy z 1 kwietnia. — Odczyt ze skanu · XII 2026
+
+196. [Deutscher Reichsanzeiger, 6 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D3TGRY2AKEYQ2PECZQUXV6LWISRHUU2S?issuepage=24) · DE  
+   S. 24: ostatni podział pieniędzy, ile jest i ile wynosi dług. — Odczyt ze skanu · XII 2026
+
+197. [Deutscher Reichsanzeiger, 24 X 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2CDBA6P5MTJ2XV2B2OSYOHGFTWTOJ65L?issuepage=33) · DE  
+   S. 33: nowy kierownik spółki „F. Puttkammer”, wpis z 17 października. — Odczyt ze skanu · XII 2026
+
+198. [Deutscher Reichsanzeiger, 12 V 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28) · DE  
+   S. 28: firma „Friedrich Puttkammer” wykreślona 8 kwietnia. — Odczyt ze skanu · XII 2026
+
+199. [Deutscher Reichsanzeiger, 22 VI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OP66YUJZHCARXYYEJJDOUQYLH4HEGP6Y?issuepage=21) · DE  
+   S. 21: koniec upadłości spółki „F. Puttkammer” 14 czerwca. — Odczyt ze skanu · XII 2026
+
+200. [Deutscher Reichsanzeiger, 8 V 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GL2HJYC7CRJUJKGUEFCF7ILSUAAAQL4E?issuepage=19) · DE  
+   S. 19: spółka „F. Puttkammer” wygasła, wpis z 18 kwietnia. — Odczyt ze skanu · XII 2026
+
+201. [Deutscher Reichsanzeiger, 3 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24) · DE  
+   S. 24, rejestr spółdzielni sądu w Białym Borze, 25 V 1903: „Flötensteiner Spar- und Darlehnskassenverein”, statut z 15 V 1903. — Odczyt ze skanu · XII 2026
+
+202. [Deutscher Reichsanzeiger, 19 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPMM3SJDNLFUEIWFKXODQ7KY7AB62KWM?issuepage=29) · DE  
+   S. 29, sąd w Białym Borze, 6 II 1909: Karl Kaun odszedł z zarządu kasy, zastępcą przewodniczącego jest nauczyciel Schuett. — Odczyt ze skanu · XII 2026
+
+203. [Deutscher Reichsanzeiger, 21 III 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZ2FZRWU2TVFRWZYWQ6OXCWHAWGAWOSA?issuepage=44) · DE  
+   S. 44, sąd w Białym Borze: cały zarząd kasy odszedł. Do wyborów zastępują go trzej ludzie. — Odczyt ze skanu · XII 2026
+
+204. [Deutscher Reichsanzeiger, 29 IV 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WR6LGZKIJMPM3NIT574MCVV432VUINMT?issuepage=29) · DE  
+   S. 29, sąd w Białym Borze, 11 IV 1911: nowy zarząd kasy. — Odczyt ze skanu · XII 2026
+
+205. [Deutscher Reichsanzeiger, 12 VII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKJBKLYLW7MCZW7RMTZWVZC23AFRIQUZ?issuepage=20) · DE  
+   S. 20, sąd w Białym Borze, 28 VI 1913: nauczyciela Sporsa zastąpił w zarządzie sołtys Albert Roggenbuck. — Odczyt ze skanu · XII 2026
+
+206. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 VIII 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ESFT6CUGQKZUEHOA7P2B55JA2IZVCV7W?issuepage=16) · DE  
+   S. 16, sąd w Białym Borze, 25 VI 1934: dwie kasy z Koczały połączone uchwałą z 27 XI 1933. — Odczyt ze skanu · XII 2026
+
+207. [Deutscher Reichsanzeiger, 23 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMOCSOWHPJOAIFHEAZLTO5UEE2C7FWJS?issuepage=26) · DE  
+   S. 26, sąd w Białym Borze, 13 XI 1905: firma „Paul Berndt, Wasserschneide- und Mahlmühle” w Hammer koło Koczały. — Odczyt ze skanu · XII 2026
+
+208. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 XII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BJE6L4CHKNWNR4VTPLD3GHIRVDRE36T?issuepage=11) · DE  
+   S. 11, sąd w Białym Borze, 29 XI 1932: firma Paula Berndta z Hammer wykreślona. — Odczyt ze skanu · XII 2026
+
+209. [Deutscher Reichsanzeiger, 10 III 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LL6KKFXUEAVCSUO5S4B366TMY2TTWWY7?issuepage=19) · DE  
+   S. 19, sąd w Białym Borze, 2 III 1915: Kaun odszedł z firmy „Kaun & Bärwald”. — Odczyt ze skanu · XII 2026
+
+210. [Deutscher Reichsanzeiger, 25 X 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MH44GXOTM726FKBHKD7OJXU3GRNGITHC?issuepage=13) · DE  
+   S. 13, sąd w Białym Borze, 13 X 1917: firma „Kaun & Bärwald” nazywa się teraz „Otto Bärwald, Baugeschäft”. — Odczyt ze skanu · XII 2026
+
+211. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 VIII 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ESFT6CUGQKZUEHOA7P2B55JA2IZVCV7W?issuepage=13) · DE  
+   S. 13, sąd w Białym Borze, 28 VII 1934: właścicielem firmy Ottona Bärwalda jest Gerhard Otto Bärwald. — Odczyt ze skanu · XII 2026
+
+212. [„Die Presse”, Toruń, nr 150, 29 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1) · DE  
+   Wiadomość ze Starogardu z 26 czerwca: pastorzy Schmökel i Halpap mówią o biedzie, głosowanie 25 do 23 — Odczyt ze skanu · XII 2026
+
+213. [„Die Presse”, Toruń, nr 150, 29 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n4) · DE  
+   Koniec relacji ze Starogardu: 1367 marek dla zwycięskiej parafii, 493 dla drugiej, wieczorne przemówienia — Odczyt ze skanu · XII 2026
+
+214. [„Die Presse”, Toruń, nr 266, 12 XI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_266_164221/page/n2) · DE  
+   Relacja z Torunia: dar przypadł gminie Flötenstein — Odczyt ze skanu · XII 2026
+
+215. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

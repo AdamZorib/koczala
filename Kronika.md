@@ -338,6 +338,8 @@ W listopadzie napisał prośbę wierszem. Wydrukowała ją gazeta w Barmen, dz
 
 Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3 grudnia 1897. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3)
 
+W listopadzie 1899 roku spełniło się „gorące życzenie” tutejszych ewangelików. Władze uznały ich gminę za samodzielną parafię. Należały do niej Koczała, [Bielsko](https://adamzorib.github.io/bielsko/), Dźwierzno, [Łękinia](https://adamzorib.github.io/lekinia/) i Hammer. Pastor miał mieszkać w Koczale. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Dotąd siedziba parafii była w Dźwierznie. Do Koczały przeniesiono ją urzędowo 15 maja 1900 roku. [51](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=193) Własnego kościoła parafia jeszcze nie miała. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
 We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
 
 W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) 26 czerwca w Starogardzie Gdańskim był zjazd Towarzystwa Gustawa Adolfa z całej prowincji. O duży dar starały się dwie parafie. Schmökel opowiadał o biedzie w Koczale, a pastor Halpap o biedzie w Mikołajkach Pomorskich. Potem głosowano. Wygrała Koczała, 25 do 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1) [214](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_266_164221/page/n2) Zgłoszono dla niej 1367 marek, a dla przegranych 493. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n4) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) Wcześniej, pod koniec 1906 roku, parafia dostała sto marek od Towarzystwa Gustawa Adolfa. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
@@ -695,6 +697,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 XI 1898** — Skreślono siedmiu elektorów z Koczały. Komisja w Berlinie uznała potem, że niesłusznie. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
 
 **19 IX 1899** — Pastor Schmökel opowiada o Koczale. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+**XI 1899** — Ewangelicy z Koczały i okolicy dostają własną parafię. [227](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18)
+
+**15 V 1900** — Siedziba parafii ewangelickiej przechodzi z Dźwierzna do Koczały. [51](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=193)
 
 **IX 1900** — Salzburgerzy z Prus Wschodnich zebrali około 800 marek, najchętniej dla ewangelików z Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1)
 
@@ -1639,6 +1645,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 226. [„Die Presse”, Toruń, nr 121, V 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_121_169757/page/n6) · DE  
    Wiadomość z Koczały z 20 maja, za gazetą ze Złotowa: wichura zawaliła dach budowanego domu myśliwskiego. — Odczyt ze skanu · XII 2026
+
+227. [Der Reichsbote, 19 XI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) · DE  
+   S. 18, wiadomość z Koczały z 15 listopada: władze uznały samodzielną parafię ewangelicką. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

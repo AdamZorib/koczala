@@ -62,9 +62,9 @@ W 1696 roku Koczała na trzy lata zamieniła pracę dla zamku na pieniądze. G
 
 ### Święta Magdalena i Samson
 
-Rok wcześniej, w 1695 roku, postawiono nowy drewniany kościół świętej Marii Magdaleny. [41](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240) W 1716 roku szlachta z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/#kontrakt1716) zamówiła u cieśli kościół taki, „jaki widział i napatrzyć się mógł w Koczali”. Miał być tylko trochę wyższy i krótszy. [86](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Miał ołtarz z 1701 roku i ambonę, którą dźwiga drewniany Samson. [4](https://koczala.pl/zabytki/) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Kościół spłonął. Ołtarz i ambona są do dziś. [83](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) Dzisiejszy kościół nosi inne wezwanie, Narodzenia Najświętszej Maryi Panny. [4](https://koczala.pl/zabytki/)
+Rok wcześniej, w 1695 roku, postawiono nowy drewniany kościół świętej Marii Magdaleny. [41](https://www.digitale-sammlungen.de/de/view/bsb11523034?page=240) W 1716 roku szlachta z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/#kontrakt1716) zamówiła u cieśli kościół taki, „jaki widział i napatrzyć się mógł w Koczali”. Miał być tylko trochę wyższy i krótszy. [86](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Kościół w Koczale miał boczny ołtarz z 1701 roku i ambonę, którą dźwiga drewniany Samson. [4](https://koczala.pl/zabytki/) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Spłonął w 1891 roku. Ołtarz i ambona stoją w dzisiejszym kościele. Według miejscowego ośrodka kultury uratowali je wierni. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) [83](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg) Proboszcz pisał po pożarze tylko o szatach, kilku figurach z ołtarzy i chorągwiach, choć dodał „i tak dalej”. [56](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up) Dzisiejszy kościół nosi inne wezwanie, Narodzenia Najświętszej Maryi Panny. [4](https://koczala.pl/zabytki/)
 
-![Ambona uratowana z ognia](assets/ambona2026.webp)
+![Ambona starsza niż kościół](assets/ambona2026.webp)
 
 Dźwiga ją figura Samsona. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [83](https://commons.wikimedia.org/wiki/File:Nativity_of_the_Virgin_Mary_church_in_Koczala_(8).jpg)
 
@@ -140,7 +140,7 @@ Gazeta z Akwizgranu zapowiadała misję jezuitów w Koczale na 11–20 lipca 1
 
 W powiecie był głód. Po kilku słabych latach przyszły susza, grad, nocne przymrozki i szarańcza. Gazeta pisała o ludziach, którzy półnadzy żebrzą w sąsiednich powiatach. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) Lekarz powiatowy ogłosił sprawozdanie o nędzy w parafii Koczała i o chorobach, które z niej wynikły. Znamy tylko jego tytuł. [32](https://www.digitale-sammlungen.de/de/view/bsb11506443?page=750)
 
-Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa poradziła, żeby się tą prośbą nie zajmować. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W 1900 roku wieś i wybudowania miały razem już sześć posad nauczycieli. [129](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa poradziła, żeby się tą prośbą nie zajmować. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W styczniu 1878 roku gazety wydrukowały listę ludzi odznaczonych przez króla. Obok innych nauczycieli był na niej Freyer z Koczały, najpewniej właśnie Martin. Dostał Orła Orderu Domowego Hohenzollernów. [216](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO44H3ILZXMBPZ5PKNT7QYHLXXTJVY54?issuepage=2) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W 1900 roku wieś i wybudowania miały razem już sześć posad nauczycieli. [129](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Wóz pocztowy o dziewiątej
 
@@ -234,7 +234,7 @@ W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła 
 
 11 czerwca 1889 roku grad zniszczył pola Koczały i [Łękini](https://adamzorib.github.io/lekinia/). Dużej części żyta nie dało się nawet skosić. Reszta była tak zbita, że żniwa kosztowałyby więcej niż plon. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
 
-Miesiąc później komitet poprosił o pomoc w gazecie w Kolonii. Podpisali się proboszcz Gronau, naczelnik okręgu Trabandt z Hamru, przewodniczący gminy Schalapski i główny nauczyciel Schucht. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) Ile zebrano, nie wiemy. Szesnaście lat wcześniej grad zabrał zboże z części pól Koczały. Opisujemy to w [kronice Łękini](https://adamzorib.github.io/lekinia/#grad1873).
+Miesiąc później komitet poprosił o pomoc w gazecie w Kolonii. Podpisali się proboszcz Gronau, naczelnik okręgu Trabandt z Hamru, przewodniczący gminy Schalapski i główny nauczyciel Schucht. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) To najpewniej Robert Schütt, kierownik szkoły, tylko gazeta przekręciła nazwisko. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Ile zebrano, nie wiemy. Szesnaście lat wcześniej grad zabrał zboże z części pól Koczały. Opisujemy to w [kronice Łękini](https://adamzorib.github.io/lekinia/#grad1873).
 
 ### Trzy siostry
 
@@ -468,9 +468,17 @@ We wrześniu 1931 roku gazeta partii nazistowskiej ze Stuttgartu napisała o b
 
 W kwietniu 1932 roku, w czasie kampanii wyborczej, jechał z Berlina do Koczały Bruno Schönlank, najpewniej poeta o tym nazwisku. Miał tu agitować dla Reichsbanneru, organizacji, która broniła republiki. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Czy przemówił i kto go słuchał, nie wiemy.
 
+### Przejazd przez Koczałę
+
+W maju 1934 roku Ernst Röhm objeżdżał Pomorze. Był szefem sztabu SA, czyli bojówek partii nazistowskiej. Gazety pisały o girlandach i tłumach nawet w najmniejszych wsiach. Naziści już wtedy pilnowali, co wolno drukować, więc nie wiemy, ile w tym prawdy. Z Pomorza Röhm wyjechał przez Bytów, Koczałę i Piłę. [217](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SWNJ6LED4TEXYO6T6ENL4KVN6MHAD4OD?issuepage=1) Czy się tu zatrzymał, gazeta nie podała. Kilka tygodni później Hitler kazał go zabić. Zastrzelono go 1 lipca 1934 roku w więzieniu w Monachium. [218](https://de.wikipedia.org/wiki/Ernst_R%C3%B6hm)
+
 ### Woda, czyli „wautä”
 
 W 1935 roku Fritz Tita opisał niemiecką gwarę okolic Bobolic. Koczała leżała na jej skraju. Zamiast „a” mówiono tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. „Machen”, czyli robić, brzmiało „mauke”. [103](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34)
+
+### Zamiast Palermo
+
+Od maja 1936 roku kilkanaście niemieckich gazet drukowało ten sam felieton o kasie z biletami kolejowymi. Autor przypominał, że do podróży za granicę trzeba paszportu, wiz i zaświadczeń o pieniądzach. Radził więc zostać w kraju i jechać tam, gdzie nazwy też brzmią niezwykle. „Jedźmy do Koczały na Pomorzu albo do Schwammelwitz na Górnym Śląsku. Czy to nie dość romantyczne?” [219](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUUGAWC25K3PZGYBKT2KHIGP2R6EJ6JG?issuepage=7) Pisał oczywiście „Flötenstein”, czyli dosłownie „kamień fletu”. Prasą kierowali wtedy naziści. Felieton kończył się więc hasłem: „Niemcy, poznajcie ojczyznę!” [219](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUUGAWC25K3PZGYBKT2KHIGP2R6EJ6JG?issuepage=7)
 
 ### Wroni zakątek
 
@@ -634,6 +642,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1873** — Obietnice dla szkoły w zamian za głosy. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
 
+**I 1878** — Nauczyciel Freyer dostaje odznaczenie od króla. [216](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO44H3ILZXMBPZ5PKNT7QYHLXXTJVY54?issuepage=2)
+
 **3 XI 1880** — Skarga w sprawie cmentarza. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
 
 **6 I 1884** — Gazeta o lekcjach od szóstej rano. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
@@ -713,6 +723,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1931** — Pług odsłania grób z czterema urnami. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UFCRDGQGYBXK4PVZK4ATNTGN6MDIRGM?issuepage=4)
 
 **IX 1931** — Gazeta partii nazistowskiej pisze o bójce przy pomniku poległych. [166](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NP4JDPA2FZLUERTDWFSTXHAY44Y7XMAZ?issuepage=2)
+
+**V 1934** — Szef SA Ernst Röhm przejeżdża przez Koczałę. [217](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SWNJ6LED4TEXYO6T6ENL4KVN6MHAD4OD?issuepage=1)
+
+**V 1936** — Gazety żartem polecają podróż do Koczały. [219](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUUGAWC25K3PZGYBKT2KHIGP2R6EJ6JG?issuepage=7)
 
 **1939** — 1843 mieszkańców. [80](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -1566,6 +1580,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 215. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
    S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
+
+216. [Berliner Börsen-Zeitung, 22 I 1878](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO44H3ILZXMBPZ5PKNT7QYHLXXTJVY54?issuepage=2) · DE  
+   S. 2, lista odznaczonych: „Den Adler der Inhaber” Orderu Domowego Hohenzollernów dostał „Freyer, katholischer Schullehrer zu Flötenstein, Kreis Schlochau”. Imienia nie podano. — Odczyt ze skanu · XII 2026
+
+217. [Bünder Tageblatt, 28 V 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SWNJ6LED4TEXYO6T6ENL4KVN6MHAD4OD?issuepage=1) · DE  
+   S. 1: objazd Pomorza przez szefa sztabu SA. Wyjechał „über Bütow, Flötenstein und Schneidemühl”. Prasa pod kontrolą nazistów. — Odczyt ze skanu · XII 2026
+
+218. [Wikipedia, hasło „Ernst Röhm”](https://de.wikipedia.org/wiki/Ernst_R%C3%B6hm) · DE  
+   Szef sztabu SA, zastrzelony 1 VII 1934 w więzieniu Stadelheim w Monachium na rozkaz Hitlera. — Sprawdzono ze źródłem · XII 2026
+
+219. [Frankenberger Tageblatt, 29 V 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUUGAWC25K3PZGYBKT2KHIGP2R6EJ6JG?issuepage=7) · DE  
+   S. 7: felieton o kasie z biletami kolejowymi. Od maja do sierpnia 1936 roku znaleźliśmy go w kilkunastu gazetach. Prasa pod kontrolą nazistów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

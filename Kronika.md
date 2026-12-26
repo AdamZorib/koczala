@@ -126,7 +126,7 @@ Wiadomość o Koczale w gazecie z Frankfurtu. [30](https://www.digitale-samml
 
 W powiecie był głód. Po kilku słabych latach przyszły susza, grad, nocne przymrozki i szarańcza. Gazeta pisała o ludziach, którzy półnadzy żebrzą w sąsiednich powiatach. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) Lekarz powiatowy ogłosił sprawozdanie o nędzy w parafii Koczała i o chorobach, które z niej wynikły. Znamy tylko jego tytuł. [32](https://www.digitale-sammlungen.de/de/view/bsb11506443?page=750)
 
-Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa poradziła, żeby się tą prośbą nie zajmować. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=322) Mniej więcej w czasie głodu napisał do sejmu w Berlinie, razem z dwudziestoma sześcioma kolegami. Pierwsza posada nauczyciela w Koczale dawała 106 talarów i dwa grosze na rok. Prosił o tyle, żeby nauczyciel mógł „swoje brzemię nosić z godnością”. Komisja sejmowa poradziła, żeby się tą prośbą nie zajmować. [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202) W 1887 roku, mając 67 lat, wciąż stał przy tablicy. Kierownik szkoły, Robert Schütt, był od niego młodszy prawie o 39 lat. We dwóch uczyli 259 dzieci. Dalszych 147 chodziło do drugiej szkoły, na wybudowaniach, do Paula Neumanna i Martina Kampa. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) W 1900 roku wieś i wybudowania miały razem już sześć posad nauczycieli. [129](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Wóz pocztowy o dziewiątej
 
@@ -1065,6 +1065,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [„Die Presse”, Toruń, nr 140, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4) · DE  
    Wiadomość z Koczały z 15 czerwca: pożar — Odczyt ze skanu · XII 2026
+
+129. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 31: „Flötenstein mit Abbau”, oba wyznania („par.”), razem sześć posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

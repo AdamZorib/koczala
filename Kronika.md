@@ -230,9 +230,15 @@ Gazeta w Grudziądzu napisała o kosztownościach, wysokim ubezpieczeniu i wi
 
 List proboszcza do gazety w Grudziądzu. [56](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_121_245566/page/n4/mode/1up)
 
+W październiku 1894 roku gazeta podała, że biskup chełmiński zarządził składkę na nowy katolicki kościół w Koczale. Sam dał na początek 500 marek. Kanonik Wollschläger z Pelplina dał tysiąc. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5)
+
 Nowy, ceglany kościół poświęcono 27 listopada 1902 roku. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Ksiądz Gronau był wciąż proboszczem. [4](https://koczala.pl/zabytki/)
 
 Na 8 maja 1906 roku zapowiedziano dwie uroczystości naraz. Ksiądz Gronau miał obchodzić pięćdziesięciolecie kapłaństwa, a biskup Rosentreter miał konsekrować nowy kościół. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1) Od biskupa proboszcz dostał jeszcze tytuł radcy duchownego. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
+
+![„Der Bischof von Culm hat … eine Kollekte angeordnet”](assets/u_biskup1894.webp)
+
+Po polsku: biskup chełmiński zarządził składkę. Wiadomość z 12 października. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5)
 
 ![Wieża z 1902 roku](assets/wieza2026.webp)
 
@@ -251,6 +257,14 @@ Zimą wezwano pastora do umierającego. Mężczyzna miał osiemdziesiąt jeden l
 ![„Tylko raz zobaczyć kościół”](assets/konfirmantka1899.webp)
 
 Pastor Schmökel opowiada o ludziach z Koczały. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+### Dary z daleka
+
+Ewangelikom z Koczały pomagali ludzie z daleka. Latem 1896 roku w Świnoujściu był zjazd pomorskiego Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. Tamtejsze stowarzyszenie kobiet przekazało na nim krzyż dla Koczały. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_201_257764/page/n2) W grudniu gazeta podała, że inne ewangelickie towarzystwo przyznało na zebraniu w Gdańsku 50 marek na bibliotekę dla mieszkańców. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_293_257859/page/n1)
+
+We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
+
+W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 ### Szosa pod słowem
 
@@ -370,6 +384,18 @@ Następnego dnia w okolicach Koczały, Żelazkowa i Lipnicy trwała obława. S
 
 We wrześniu 1947 roku w Koczale mieszkało 108 rodzin polskich i 61 ukraińskich, przywiezionych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+### Kamienie na telewizor
+
+Ruda leży sześć kilometrów od Koczały. W grudniu 1966 roku opisał ją reporter. Było tam czternaście domów i ponad setka dzieci, a dojeżdżało się polną, rozmokłą drogą. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66398)
+
+Cztery lata wcześniej ojcowie z Rudy postanowili zarobić na telewizor. Zbierali kamienie z pól i uprawiali w lesie poletka dla zwierzyny. Uzbierali sześć tysięcy złotych. Drugie tyle dołożyła Gromadzka Rada z Koczały. Telewizor kosztował dwanaście tysięcy. W styczniu 1964 roku dzieci zagrały w świetlicy sztuczkę o zajączku, znalezioną w „Świerszczyku”. Potem na scenę weszli też dorośli. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66398)
+
+### Rękawiczki, wiersze i chór
+
+W lutym 1966 roku w Koczale trwał kurs dla chałupniczek, czyli kobiet, które miały zarabiać w domu. Zakłady garbarskie z Kępic chciały sprzedawać za granicę rękawiczki szyte ręcznie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66122) W czerwcu gazeta podała, że szycia rękawiczek nauczyło się około osiemdziesięciu kobiet. Ponad sto sześćdziesiąt skończyło kursy kroju, szycia i gotowania. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238)
+
+Wieś miała też zespół amatorski. Na początku 1965 roku przygotował wieczór polskiej poezji. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65965) W grudniu 1966 roku chór z Koczały śpiewał w Domu Kultury w Koszalinie. Wcześniej w Warszawie zajął jedno z pierwszych miejsc w eliminacjach Festiwalu Muzyki Polskiej. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392)
+
 ### Szesnastu dyrektorów
 
 Miejscowy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) przez lata tracił pieniądze. Zmieniło się szesnastu dyrektorów. Każdy miał plan. W 1967 roku przyszedł siedemnasty, Zdzisław Szkutnik. Zwołał zebranie i przedstawił swój. Wielu drzemało po kątach. Nic z tego nie wyjdzie, mówili ludzie. „Najlepiej, by naszą Koczałę zalesić”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
@@ -470,11 +496,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1891** — Piorun pali kościół. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
 
+**X 1894** — Gazeta: biskup zarządził składkę na nowy katolicki kościół. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5)
+
 **I 1898** — Ucieczka Anny Mix. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
 **3 XI 1898** — Skreślono siedmiu elektorów z Koczały. Komisja w Berlinie uznała potem, że niesłusznie. [116](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
 
 **19 IX 1899** — Pastor Schmökel opowiada o Koczale. [50](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=265)
+
+**IX 1900** — Salzburgerzy z Prus Wschodnich zebrali około 800 marek, najchętniej dla ewangelików z Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1)
 
 **28 X 1902** — Zderzenie pociągów na stacji. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
@@ -509,6 +539,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 V 1946** — Obława na partyzantów „Łupaszki”. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **14 IX 1947** — 108 rodzin polskich i 61 ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**VI 1966** — Około osiemdziesięciu kobiet umie już szyć skórzane rękawiczki. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238)
 
 **V 1970** — Gazeta o siedemnastym dyrektorze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
 
@@ -1068,6 +1100,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 31: „Flötenstein mit Abbau”, oba wyznania („par.”), razem sześć posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+130. [„Der Gesellige”, Grudziądz, nr 241, 14 X 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5) · DE  
+   Składka na nowy kościół katolicki w Koczale, wiadomość z 12 października — Odczyt ze skanu · XII 2026
+
+131. [„Der Gesellige”, Grudziądz, nr 201, 27 VIII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_201_257764/page/n2) · DE  
+   Zjazd pomorskiego Towarzystwa Gustawa Adolfa w Świnoujściu, wiadomość z 25 sierpnia — Odczyt ze skanu · XII 2026
+
+132. [„Der Gesellige”, Grudziądz, nr 293, 13 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_293_257859/page/n1) · DE  
+   Posiedzenie ewangelickiego towarzystwa pomocy dla Prus Zachodnich w Gdańsku: 50 marek na bibliotekę — Odczyt ze skanu · XII 2026
+
+133. [„Der Gesellige”, Grudziądz, nr 216, 15 IX 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) · DE  
+   Zjazd Towarzystwa Gustawa Adolfa w Królewcu: dar Salzburgerów z Prus Wschodnich — Odczyt ze skanu · XII 2026
+
+134. [„Thorner Zeitung”, Toruń, nr 24, 29 I 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) · DE  
+   Zapowiedź składki w Prusach Zachodnich na budowę ewangelickiego kościoła w Koczale — Odczyt ze skanu · XII 2026
+
+135. [„Głos Koszaliński”, nr 26 (3852), przełom stycznia i lutego 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65965) · PL  
+   „Poezja w Koczale”: nowy program zespołu amatorskiego — Tekst rozpoznany maszynowo · XII 2026
+
+136. [„Głos Koszaliński”, nr 32 (4169), 7 II 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66122) · PL  
+   Kursy dla chałupniczek Kępickich Zakładów Garbarskich — Tekst rozpoznany maszynowo · XII 2026
+
+137. [„Głos Koszaliński”, nr 137 (4274), 9 VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238) · PL  
+   O komitetach członkowskich w gminnych spółdzielniach, między innymi w Koczale — Tekst rozpoznany maszynowo · XII 2026
+
+138. [„Głos Koszaliński”, nr 301 (4406), 17–18 XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392) · PL  
+   Występ chóru z Koczały w Koszalinie — Tekst rozpoznany maszynowo · XII 2026
+
+139. [„Głos Koszaliński”, nr 307/308 (4412/4413), 24–26 XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66398) · PL  
+   Reportaż z Rudy koło Koczały: telewizor, świetlica i teatr — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

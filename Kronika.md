@@ -224,6 +224,10 @@ Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.
 
 W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Na wycieczkach pomagał mu Kamp, nauczyciel z wybudowań pod Koczalą. We wsi Schultz zapisał kocimiętkę, a na polach pięciornik norweski. [106](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [225](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Koczałę połączono z [Brzeziem](https://adamzorib.github.io/brzezie/) i [Pieniężnicą](https://adamzorib.github.io/pienieznica/). Przewodniczył Trabandt z Hamru. [225](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) To najpewniej ten sam naczelnik okręgu, który kilka miesięcy później prosił o pomoc po gradzie. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
+
 ### Zaraza raków
 
 W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. Wpuszczono tam wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
@@ -314,7 +318,7 @@ W 1898 roku skreślono całą siódemkę elektorów z Koczały. Wieś miała 
 
 Naczelnik okręgu Trabandt namówił gospodarzy z okręgów Koczały i [Brzezia](https://adamzorib.github.io/brzezie/), żeby razem hodowali konie. Zgłosili dość klaczy i latem 1894 roku założyli związek. Minister pożyczył im bez odsetek 1820 marek na ogiera. Miał stać w miejscowości Hammer. To najpewniej Hamer, kilka kilometrów na południe od Koczały. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
 
-W Hamrze był też młyn wodny z tartakiem. W listopadzie 1905 roku sąd w [Białym Borze](https://adamzorib.github.io/bialy-bor/) wpisał do rejestru firmę jego właściciela, Paula Berndta. Zapisał, że Hammer leży koło Koczały. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMOCSOWHPJOAIFHEAZLTO5UEE2C7FWJS?issuepage=26) Firmę wykreślono w listopadzie 1932 roku. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BJE6L4CHKNWNR4VTPLD3GHIRVDRE36T?issuepage=11)
+W Hamrze był też młyn wodny z tartakiem. W listopadzie 1905 roku sąd w [Białym Borze](https://adamzorib.github.io/bialy-bor/) wpisał do rejestru firmę jego właściciela, Paula Berndta. Zapisał, że Hammer leży koło Koczały. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FMOCSOWHPJOAIFHEAZLTO5UEE2C7FWJS?issuepage=26) Firmę wykreślono w listopadzie 1932 roku. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BJE6L4CHKNWNR4VTPLD3GHIRVDRE36T?issuepage=11) W 1942 roku młyn w Hamrze miał H. Jander. [223](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up)
 
 ![Młyn i tartak Paula Berndta](assets/u_hamer1905.webp)
 
@@ -416,6 +420,10 @@ W czerwcu 1915 roku w Koczale paliło się w kilku gospodarstwach. Franz Bor
 
 Wiadomość o pożarze. Flötenstein to Koczała, a „Schulgehöft” to zagroda przy szkole. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4)
 
+### Dach w lesie
+
+Wiosną 1916 roku miłośnik polowań z Gdańska budował dom myśliwski w lesie przy wybudowaniach Steinfort. Wybudowania to zagrody z dala od wsi. Chodzi najpewniej o Steinforth, dzisiejszy Trzyniec, około dziewięciu kilometrów na północny wschód od Koczały. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) Wichura rozluźniła belki i szkielet dachu się zawalił. Gazeta przypuszczała, że był źle złożony albo za słaby. Ciężko ranni zostali murarz A. Gräder z Koczały i kilku cieśli. [226](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_121_169757/page/n6) Tak napisała gazeta w maju. Kim był właściciel i czy dom dokończono, nie wiemy.
+
 ## 1918–1945 · Cztery szkoły i wrony
 
 ### Kara od lampy
@@ -513,6 +521,18 @@ W kwietniu 1946 roku strażacy pojechali do pierwszego pożaru. Mieli motopomp
 21 maja 1946 roku z [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946) w stronę Koczały jechali partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Po drodze spotkali milicjanta z Koczały. Odebrali mu broń i zabrali go ze sobą. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) Co się z nim potem stało, opracowanie nie mówi.
 
 Następnego dnia w okolicach Koczały, Żelazkowa i Lipnicy trwała obława. Szukali ich milicjanci i radzieccy żołnierze, także z Miastka. Koło Lipnicy znaleziono ślad, ale oddział odjechał już w stronę Bytowa. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+### Piekarz zapisany nazwą wsi
+
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [222](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Z Koczały są tam tartak, stolarnia, fabryka cegły z piasku i wapna, dachówczarnia, wiatrak, młyn elektryczny, dwie piekarnie i trzy stacje benzynowe. [220](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [221](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) [222](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
+
+Jedna piekarnia należała do Emila Sacka. Przy drugiej zapisano „Bernhard Flatenstein”, a przy młynie „Johann Wecker Flotenstein”. [221](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) Flötenstein to niemiecka nazwa Koczały. Urzędnik najpewniej wpisał ją przy ludziach. Młynarz nazywał się więc najpewniej Johann Wecker. Czy Bernhard to imię, czy nazwisko piekarza, nie wiemy.
+
+![Piekarz „Flatenstein”](assets/u_flatenstein1947.webp)
+
+Wiersze z wykazu z 15 marca 1947 roku. „Flatenstein” to najpewniej nie nazwisko, tylko Flötenstein, niemiecka nazwa Koczały. [221](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up)
+
+Przy wiatraku stoi „Majferd Ernst”. [221](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) W książce telefonicznej z 1942 roku Ernst Meiffert ma jednak młyn w [Debrznie](https://adamzorib.github.io/debrzno/#wlasciciele1947). [224](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) Może ktoś pomylił wiersze. Przy tartaku i przy fabryce cegły nie ma nazwisk. [220](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [221](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) W 1933 roku oba takie zakłady miała we wsi firma Ottona Bärwalda. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JL3FZZFBXSMFZSOWEA6PS2CWYZO3SNTM?issuepage=17) W książce z 1942 roku tartak przy dworcu ma nadal Otto Bärwald, choć w 1934 roku właścicielem firmy został Gerhard Otto Bärwald. [223](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) [211](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ESFT6CUGQKZUEHOA7P2B55JA2IZVCV7W?issuepage=13)
 
 ### Sąsiedzi
 
@@ -654,6 +674,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1885** — Listonosz ratuje cieślę na wieży. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
 
+**24 I 1889** — Rolnicy z Koczały, Brzezia i Pieniężnicy mają razem kupować nawozy. [225](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **1889** — Zaraza raków w jeziorze Lepzinsee. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
 **11 VI 1889** — Grad niszczy pola Koczały i Łękini. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
@@ -706,6 +728,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1915** — Płoną trzy domy i stodoła przy szkole. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4)
 
+**V 1916** — Wichura zawala dach budowanego domu myśliwskiego. Są ciężko ranni. [226](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_121_169757/page/n6)
+
 **9 XII 1922** — Spółdzielnia elektryczna wprowadza karę od lampy. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CHJKHBX6OEXEQ7UAIFEYUYGEB3Y5HEMT?issuepage=26)
 
 **10 VIII 1923** — Umowa spółki akcyjnej Otto Bärwald pod Lipskiem. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CEWEI7ISXGPIP77UGTPDXKB7INTH74WR?issuepage=11)
@@ -743,6 +767,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 IV 1946** — Pierwsza akcja straży. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81629)
 
 **22 V 1946** — Obława na partyzantów „Łupaszki”. [107](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+**I–III 1947** — Młyn, wiatrak, piekarnie i stacje benzynowe na wykazach przedsiębiorstw, które przejmuje państwo. [221](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) [222](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up)
 
 **14 IX 1947** — 108 rodzin polskich i 61 ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1592,6 +1618,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 219. [Frankenberger Tageblatt, 29 V 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUUGAWC25K3PZGYBKT2KHIGP2R6EJ6JG?issuepage=7) · DE  
    S. 7: felieton o kasie z biletami kolejowymi. Od maja do sierpnia 1936 roku znaleźliśmy go w kilkunastu gazetach. Prasa pod kontrolą nazistów. — Odczyt ze skanu · XII 2026
+
+220. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+   Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 9, nr 1098: tartak, Flotenstein, bez właściciela. — Odczyt ze skanu · XII 2026
+
+221. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 147, nr 3738 i 3739: piekarnie; s. 158, nr 4152 i 4169: wiatrak i młyn elektryczny; s. 123 i 124, nr 3017, 3023 i 3033: fabryka cegły, dachówczarnia i stolarnia. — Odczyt ze skanu · XII 2026
+
+222. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 185, nr 4805–4807: stacje benzynowe w Koczale. — Odczyt ze skanu · XII 2026
+
+223. [Reichs-Telefonbuch 1942, t. 3 (Drachhausen–Kaprun)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n381/mode/1up) · DE  
+   S. 366, centrala Flötenstein: Bärwald, tartak przy dworcu; Blank, wyroby z cementu; Jander, młyn Hammer. — Odczyt ze skanu · XII 2026
+
+224. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) · DE  
+   S. 1332, centrala Preuß. Friedland: „Meiffert, Ernst, Stadtmühle, Mühlenstr.” — Odczyt ze skanu · XII 2026
+
+225. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W dziewiątym Eickfier (Brzezie), Pieniężnica i Koczała. — Odczyt ze skanu · XII 2026
+
+226. [„Die Presse”, Toruń, nr 121, V 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_121_169757/page/n6) · DE  
+   Wiadomość z Koczały z 20 maja, za gazetą ze Złotowa: wichura zawaliła dach budowanego domu myśliwskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

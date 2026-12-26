@@ -296,6 +296,14 @@ Jesienią 1906 roku szewc August Volz z Koczały zdał w Gdańsku państwowy 
 
 W 1910 roku urzędnicy liczyli ludzi według wiary i języka. Potem porównano duże wsie w Prusach Zachodnich. W Koczale 81 na stu mieszkańców to byli katolicy mówiący po niemiecku. Wyżej na liście stoją tylko dwie wsie, a na pierwszym miejscu [Brzezie](https://adamzorib.github.io/brzezie/). [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 393 wpisy z miejscem Flötenstein w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Flothenstein. To 270 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 67 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [127](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Johann Robert Semrau, Johann Pillatzke, Otto Lietz, Albert Mausolf, Albert Robert Falkenhagen. Z 1915 roku: Albert Schmidt, Franz Zuter, Johann Schramm, Johann Timm, Jos. Roggenbuck, Franz Maliszewski, Eduard Michalke, Joseph von Bastian-Brzeszinski, Johann Roggenbuch, Mathias Wrobel, Paul Roggenbuck, Albert Klemp, Gerhard Kapplusch, Robert Pillatzke, Mart. Wollschläger, Josef Mausolf, Karl Heyer, Peter Mutz, Andreas Trojahn, Josef Hackert, Hermann Böhnke. Z 1916 roku: Johann Roggenbuck, Johann Klemp, Robert Heyer, Josef Roggenbuck, Robert Thiele, Paul Pillatzki, Johann Strey, Johann Rudnick, Albert Prill, Albert Spos, Johann Prill, Johannes Wittkamm, Johann Gruhnke, Johann Goldschmidt, Franz Blank, Albert Mutz, Reinhold Neubauer. Z 1917 roku: Paul Falkenhagen, Albert Hackert, Franz Michalke, Hermann Döring, Robert Michalke, Friedrich Lübeck, Otto Döring, Richard Schmidt, Johannes Löper, Franz Schnase, Johann Löper. Z 1918 roku: Lorenz Schramm, Robert Thiede, Johann Meyer, Max Heyer, Eduard Arndt, Max Panzlaff, Hermann Fimm, Franz Schulz, Otto Schulz, Leo von Lipinski, Johann Langkawel. Z 1919 roku: Robert Falkenhagen, Johannes Sonntag. Przy nazwiskach Otto Lietz, Johann Roggenbuck, Albert Mausolf, Josef Roggenbuck, Albert Prill, Otto Döring i Otto Schulz późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [127](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Otto Wollschläger z 65. rezerwowego pułku piechoty był we wrześniu 1914 roku na liście zaginionych. W kwietniu 1916 roku podano, że wrócił. W 1917 roku to nazwisko stoi na listach jeszcze trzy razy, zawsze jako ranny. Czy to wciąż ten sam człowiek, nie wiemy. [127](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Cztery szkoły i wrony
 
 ### Łuska w miodzie
@@ -471,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1906** — Na polu Antona Schülkego odkryto grób z dwiema urnami. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1)
 
 **1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+**1914–1919** — Listy strat z wojny. Przy 67 nazwiskach słowo „nie żyje”. [127](https://doi.org/10.5281/zenodo.18330751)
 
 **1925** — Nauczyciel Spors opisuje miód z okolicy. [124](https://archive.org/details/mab-15/page/n73)
 
@@ -765,7 +775,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Od 1 V 1862 codzienna kariolka pocztowa Baldenburg – Flötenstein zamiast posłańca pieszego. — Odczyt ze skanu · XII 2026
 
 35. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) · DE  
-   S. 130–131, nr 77 (obrazy n211–n212): 19 679 mórg, 359 budynków, 169 domów, 1531 mieszkańców, 299 ewangelików i 1227 katolików (dane z 1864 r.). — Odczyt ze skanu · XII 2026
+   S. 130–131, nr 77 (obrazy n211–n212): 19 679 mórg, 359 budynków, 169 domów, 1531 mieszkańców, 299 ewangelików i 1227 katolików (dane z 1864 r.). — Odczyt ze skanu · XII 2026
 
 36. [Die Gemeinden und Gutsbezirke des Preussischen Staates, t. 1, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 31 (obrazy 498–499): 188 domów i 1561 osób 1 XII 1871, wyznania, umiejętność czytania, przysiółki. — Odczyt ze skanu · XII 2026
@@ -1039,6 +1049,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [„Die Presse”, Toruń, nr 176, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_176_166661/page/n5) · DE  
    Opis wystawy pszczelarskiej. Wśród wystawców nauczyciel Krause z Koczały — Odczyt ze skanu · XII 2026
+
+127. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 393 wpisy z miejscem Flötenstein, Kreis Schlochau, 270 różnych nazwisk z imieniem, 67 ze słowem „tot”. Także z przekręconą nazwą, na przykład Flothenstein. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

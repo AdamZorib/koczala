@@ -164,6 +164,8 @@ O innych żydowskich mieszkańcach Koczały wiemy mało. O ludziach o nazwisk
 
 W 1871 roku mieszkało tu 1561 osób. W samej wsi 909, reszta w zagrodach rozrzuconych po polach: we Flemmingsort (Załęże), Grenzort (Działek), Pothaken (Potoki) i dalej. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [1](https://de.wikipedia.org/wiki/Kocza%C5%82a) Latem część ludzi szukała pracy poza domem, bo ziemia rodziła słabo. [38](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=89)
 
+Pod koniec 1897 roku urząd zapowiedział scalanie pól Koczały, czyli zamianę rozrzuconych kawałków na większe. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11) Jak to poszło, nie wiemy.
+
 ### Cena sześciu głosów
 
 Wieś zbudowała nową szkołę i co rok musiała znaleźć 150 talarów na trzeciego nauczyciela. Jesienią 1873 roku były wybory. Tak opisano je w skargach do sejmu. Zarządca dóbr państwowych z Białego Boru zapytał sołtysa, jak zagłosuje sześciu elektorów z Koczały. Na katolicką partię Centrum, usłyszał. Poradził więc, żeby wybrali landrata albo chociaż zostali w domu. Wtedy zadba o to, żeby nauczycielowi płaciło państwo. [37](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=98)
@@ -328,7 +330,7 @@ Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3
 
 We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
 
-W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) Wcześniej, pod koniec 1906 roku, parafia dostała sto marek od Towarzystwa Gustawa Adolfa. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
 
 ### Z tęsknoty
 
@@ -349,6 +351,8 @@ Wiadomość z 18 lipca 1901 roku. „Abbau Flötenstein” to wybudowania Kocz
 ### Sześć wagonów
 
 W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień przed urzędowym odbiorem, pociąg roboczy wjechał w Koczale przez źle ustawioną zwrotnicę na drugi pociąg. Nikomu nic się nie stało. Rozbiło się podobno sześć wagonów. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
+
+Cztery dni później, 1 listopada, stacja w Koczale miała zacząć obsługiwać także podróżnych. Do tej pory przyjmowała tylko całe wagony towaru. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
 
 ### Pieczone ziemniaki
 
@@ -419,6 +423,10 @@ W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dziec
 Pozycje od 103 do 106 w urzędowym spisie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
 Nauczyciele mieli w Koczale także własne koło. Założyli je w 1905 roku, najpóźniej we wrześniu. Przewodniczył mu miejscowy nauczyciel Thieme, a należało do niego jedenaście osób. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
+
+### Skrajem wsi
+
+Wzdłuż granicy z Polską ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała, gdzie się kończy. Linia szła zachodnim i południowym skrajem wsi i dworu, a potem szosą do [Bielska](https://adamzorib.github.io/bielsko/#granica1930). [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Koczała leżała więc w pasie, ale tuż za ostatnimi domami już się kończył.
 
 ### Licytacja psów
 
@@ -634,6 +642,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 X 1902** — Zderzenie pociągów na stacji. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357373/page/n1/mode/1up)
 
+**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+
 **27 XI 1902** — Poświęcenie nowego kościoła. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
 
 **IX 1904** — Dzieci pieką ziemniaki w stodole. Pali się osiem zagród. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9)
@@ -657,6 +667,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1925** — Nauczyciel Spors opisuje miód z okolicy. [124](https://archive.org/details/mab-15/page/n73)
 
 **1 V 1927** — Cztery szkoły w jednej gminie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+
+**VII 1930** — Skraj pasa granicznego biegnie wzdłuż wsi. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 **IV 1931** — Licytacja psów za zaległy podatek od psów. Nikt nie składa oferty. [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SX2TFJEAFSJKXPNSIBN73ESSV4FEVWCU?issuepage=11)
 
@@ -1432,6 +1444,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 187. [„Die Presse”, Toruń, nr 169, 21 VII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) · DE  
    Wiadomość z Człuchowa z 18 lipca: piorun na wybudowaniach Koczały — Odczyt ze skanu · XII 2026
+
+188. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+189. [„Thorner Zeitung”, nr 282, 2 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) · DE  
+   Towarzystwo Gustawa Adolfa rozdziela pieniądze. Barkenfelde 150 marek, Flötenstein 100. — Odczyt ze skanu · XII 2026
+
+190. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
+
+191. [Deutscher Reichsanzeiger, 28 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11) · DE  
+   S. 11: zapowiedź scalania pól Koczały (Flötenstein). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

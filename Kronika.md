@@ -540,6 +540,18 @@ Przy wiatraku stoi „Majferd Ernst”. [221](https://archive.org/details/jbc.bj
 
 We wrześniu 1947 roku w Koczale mieszkało 108 rodzin polskich i 61 ukraińskich, przywiezionych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+### Z budowy na pole
+
+W 1954 roku do Koczały przyjechało około pięćdziesięciu młodych robotników z Nowej Huty. Mieli zaorać ziemię, która leżała odłogiem, a wyprawę wymyślił Związek Młodzieży Polskiej. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818) Jeden z uczestników zaciągu wspominał, że zakładali gospodarstwo państwowe na 504 hektarach. W styczniu następnego roku popłynął tam prąd, a młodzi z fabryki Ursus przekazali dwa traktory. [229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3807)
+
+Wiosną 1983 roku komisja organizacji młodzieżowej szukała ludzi z tamtej grupy. Gazeta napisała, że część wróciła do Nowej Huty albo w rodzinne strony, a część, „i to dość znaczna”, została w okolicy na stałe. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818) Niecałe dwa tygodnie później ta sama gazeta przytoczyła słowa uczestnika: „Z pamiętnej grupy zostało nas tylko kilku”. [229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3807) Może gazeta przesadziła, a może wielu wyjechało później. Nie wiemy.
+
+### Zając i jaskółki
+
+W 1957 roku do leśniczówki w Starej Brdzie koło Koczały przyjechał pisarz Eugeniusz Paukszta z Poznania. Odwiedzał dawnego prezydenta Poznania, który tam wypoczywał. Spodobało mu się i do 1962 roku spędzał w Starej Brdzie po kilka miesięcy. Miał pokoik z jaskółczym gniazdem i hodował zająca. Kiedy zaczynał pisać wieczorem, kończył o piątej rano. Potem pił mnóstwo kawy, wsiadał do wartburga i jechał nad jezioro Zapadłe. W domu podejrzewano, że śpi w kajaku, kiedy czeka na rybę. [230](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
+
+Opowiedziała o tym w 2008 roku córka leśniczego. Syn pisarza dodał, że ojciec zderzył się kiedyś z krową i milicja kazała mu się tłumaczyć. „Napisał im takie opowiadanie, że ledwo co się połapali”, śmiał się syn. Najwięcej o tych stronach Paukszta napisał w „Wiatrołomach”, a miejscowi domyślali się, kogo opisał. [230](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) Według gazety wzorem dla głównego bohatera, leśniczego Kondrackiego, był gospodarz leśniczówki. 4 października 2008 roku odsłonięto na niej tablicę. [231](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
+
 ### Kamienie na telewizor
 
 Ruda leży sześć kilometrów od Koczały. W grudniu 1966 roku opisał ją reporter. Było tam czternaście domów i ponad setka dzieci, a dojeżdżało się polną, rozmokłą drogą. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66398)
@@ -559,6 +571,10 @@ Miejscowy [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) przez lata 
 Szkutnik oddał bydło, którego nie było czym karmić, i postawił na świnie. Mężczyźni, którzy od jesieni do wiosny chodzili z kąta w kąt, naprawiali teraz w warsztacie traktory dla całej okolicy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464) W roku gospodarczym 1969/70 gospodarstwo pierwszy raz miało zysk, prawie 700 tysięcy złotych. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70632)
 
 Nie wszystko szło gładko. W 1971 roku Szkutnik napisał do gazety, że projektant nowego magazynu zapomniał o instalacji elektrycznej do maszyn. W gotowym budynku trzeba było kuć ściany. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71371)
+
+### Kierownik z pędzlem
+
+W sierpniu 1969 roku reporter objeżdżał szkoły i pytał o remonty. W Koczale stary budynek wyglądał jak nowy, a kierownika, Alfonsa Zabłońskiego, zastał z pędzlem w ręku. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70001) Syn opowiadał potem, że ojciec w wakacje często sam malował szkołę albo piłował drewno na opał. W 2003 roku uczniowie bardzo często zgłaszali go na patrona gimnazjum i nim został. Zgodzili się nauczyciele i rada gminy. [233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74541) [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
 ### Najlepsza kwatera
 
@@ -596,6 +612,12 @@ W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”.
 
 W 1988 roku w Koczale otwarto nowe przedszkole dla 120 dzieci. Były w nim sale zajęć, kuchnia i sala gimnastyczna, a na dworze urządzenia do zabaw. Gazeta partyjna zapewniała, że w gminie „rozwiązano problem opieki nad małymi dziećmi”. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863)
 
+### Cztery dróżniczki
+
+Pod koniec lat osiemdziesiątych na stacji w Koczale pracowały cztery dróżniczki. Odprawiały pociągi, sprzedawały bilety i nasłuchiwały, czy jakiś wagon nie toczy się sam. Trzeba było wtedy biec i założyć płozę, która go zatrzymywała. Raz się nie udało, wspominały w 2000 roku, i wagon trzeba było podnosić. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59937)
+
+Pod koniec pociąg osobowy z Człuchowa jechał dwie i pół godziny. Jedna z dróżniczek przypuszczała, że zwalniano go celowo, żeby mieć powód do zniesienia pociągów osobowych. Towarowe jeździły szybciej. Żartowano, że można po drodze wysiąść, nazbierać grzybów i bez pośpiechu wsiąść z powrotem. Czasem dróżniczka zasnęła, a maszynista odjeżdżał bez odprawy. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59937)
+
 ### Co zostało na Babylonie
 
 Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
@@ -609,6 +631,16 @@ Jeden gobelin wymagał około miesiąca pracy. Wszystko robiła palcami, od zał
 ### Dwa groby
 
 W 2004 roku na grobach księży Gronaua i Sporsa położono pamiątkowe kamienne płyty. Pomysł wyszedł od doktora Joachima Sporsa spod Stuttgartu, a zajął się tym Jacek Bublewicz z Koczały. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+### Bonanza
+
+Załęże leży sześć kilometrów od Koczały. Na początku 2001 roku mieszkaniec mówił, że zimą droga jest twarda i można po niej jechać „jak po asfalcie”. W czasie roztopów ludzie „po kolana toną w błocie”. [236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67567)
+
+Dzieci jeździły do szkoły „bonanzą”, czyli przyczepą ciągniętą przez traktor. Jesienią 2005 roku dojeżdżało nią szesnaścioro uczniów, a także dorośli. PKS nie chciał ich wozić, mówił dyrektor szkoły, bo droga była w fatalnym stanie. Jego autobusy i tak codziennie jechały do Załęża, bo kierowcy zostawiali je na noc przed swoimi domami. Kierownik z PKS tłumaczył, że w Koczale złodzieje spuszczali z nich paliwo. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
+
+### Ryby gorzkowodne
+
+W 2006 roku świętowano sześćdziesiąte urodziny szkoły. Przyjechało około trzystu dawnych uczniów. Gazeta wydrukowała wtedy zdania, które nauczyciele wypisali z zeszytów i klasówek. „Ryby są słodkowodne i gorzkowodne”. „Kain zamordował Nobla”. „Prostokąt różni się od kwadratu tym, że raz jest szerszy, a raz wyższy”. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
 ### Duńczycy i prąd
 
@@ -778,9 +810,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 108 rodzin polskich i 61 ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**1954** — Młodzi robotnicy z Nowej Huty przyjeżdżają orać odłogi. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818)
+
+**1957** — Pisarz Eugeniusz Paukszta pierwszy raz w Starej Brdzie. [230](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
+
 **VI 1966** — Około osiemdziesięciu kobiet umie już szyć skórzane rękawiczki. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66238)
 
 **XII 1966** — W fabryce w Miastku mówią, że praca w domu przy rękawiczkach się nie udała. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66384)
+
+**22 VIII 1969** — Gazeta zastaje kierownika szkoły z pędzlem w ręku. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70001)
 
 **V 1970** — Gazeta o siedemnastym dyrektorze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70464)
 
@@ -801,6 +839,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2000** — Gobeliny z Koczały na wystawie w Człuchowie. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
 
 **V 2004** — Nowe płyty na grobach dwóch księży. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+**21 X 2005** — Gazeta: dzieci z Załęża jeżdżą do szkoły przyczepą za traktorem. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
+
+**19 V 2006** — Gazeta o zjeździe na sześćdziesiąte urodziny szkoły. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
 **IV 2009** — Biogazownia i żart wójta. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
 
@@ -1648,6 +1690,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 227. [Der Reichsbote, 19 XI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) · DE  
    S. 18, wiadomość z Koczały z 15 listopada: władze uznały samodzielną parafię ewangelicką. — Odczyt ze skanu · XII 2026
+
+228. [Głos Pomorza, 8 IV 1983, nr 82 (9593)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818) · PL  
+   S. 9: „Kto uczestniczył w pionierskim zaciągu »Koczała I«?”, prośba komisji historycznej organizacji młodzieżowej o zgłoszenia uczestników z 1954 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+229. [Głos Pomorza, 21 IV 1983, nr 93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3807) · PL  
+   S. 6: wspomnienie dawnego działacza młodzieżowego, który w 1954 roku przyjechał zakładać gospodarstwo państwowe w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+230. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) · PL  
+   S. 6: reportaż Mateusza Węsierskiego o pobytach pisarza Eugeniusza Paukszty w leśniczówce w Starej Brdzie, wspomnienia córki leśniczego i syna pisarza. — Tekst rozpoznany maszynowo · XII 2026
+
+231. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
+   S. 7: Beata Gliwka o sympozjum w Koczale i tablicy na dawnej leśniczówce w Starej Brdzie. — Tekst rozpoznany maszynowo · XII 2026
+
+232. [Głos Koszaliński, 22 VIII 1969, nr 220 (5263)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70001) · PL  
+   S. 3: „Szlakiem remontowych opóźnień”, objazd szkół przed początkiem roku. — Tekst rozpoznany maszynowo · XII 2026
+
+233. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74541) · PL  
+   S. 6: Alfons Zabłoński patronem gimnazjum w Koczale, wspomnienie jego syna. — Tekst rozpoznany maszynowo · XII 2026
+
+234. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 V 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583) · PL  
+   S. 9: „Sześćdziesiąt lat minęło”, zjazd absolwentów szkoły w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+235. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 XI 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59937) · PL  
+   S. 2: „Zapomniana linia”, wspomnienia dawnych dróżniczek ze stacji w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+236. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67567) · PL  
+   S. 5: reportaż z Załęża, wsi w gminie Koczała. — Tekst rozpoznany maszynowo · XII 2026
+
+237. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
+   S. 4: „Kierowcy mają pod górkę”, dowożenie dzieci z Załęża do szkoły w Koczale. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

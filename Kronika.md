@@ -290,6 +290,8 @@ W 1898 roku skreślono całą siódemkę elektorów z Koczały. Wieś miała 
 
 Naczelnik okręgu Trabandt namówił gospodarzy z okręgów Koczały i [Brzezia](https://adamzorib.github.io/brzezie/), żeby razem hodowali konie. Zgłosili dość klaczy i latem 1894 roku założyli związek. Minister pożyczył im bez odsetek 1820 marek na ogiera. Miał stać w miejscowości Hammer. To najpewniej Hamer, kilka kilometrów na południe od Koczały. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_204_247456/page/n2)
 
+W październiku 1910 roku gazeta napisała, że majątek Hammer w powiecie człuchowskim zmienił właściciela. Hotelarz Nitschke z Łeby sprzedał go panu Mecke, który był wtedy w Dreźnie, za 245 000 marek. Trzy lata wcześniej zapłacił 170 000. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_247_165384/page/n5) Sąsiednich wsi gazeta nie podała, ale to najpewniej ten sam Hamer. W 1914 roku majątek Hammer miał telefon przez centralę w Koczale. [141](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n110)
+
 ### Z tęsknoty
 
 W sierpniu 1897 roku z aresztu w Białym Borze uciekł wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Uciekł z tęsknoty za rodzicami, którzy mieszkali w Koczale. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
@@ -1130,6 +1132,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 139. [„Głos Koszaliński”, nr 307/308 (4412/4413), 24–26 XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66398) · PL  
    Reportaż z Rudy koło Koczały: telewizor, świetlica i teatr — Tekst rozpoznany maszynowo · XII 2026
+
+140. [„Die Presse”, Toruń, nr 247, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_247_165384/page/n5) · DE  
+   Wiadomość z Człuchowa z 17 października: sprzedaż majątku Hammer — Odczyt ze skanu · XII 2026
+
+141. [Spis abonentów telefonicznych okręgów Bydgoszcz, Gdańsk, Gąbin, Królewiec i Koszalin, październik 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n110) · DE  
+   Centrala Flötenstein: Berndt, młyn Hammer, 1, i zarząd majątku Hammer, 3 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

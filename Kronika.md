@@ -304,6 +304,14 @@ Na listach z 1914 roku: Johann Robert Semrau, Johann Pillatzke, Otto Lietz, Al
 
 Otto Wollschläger z 65. rezerwowego pułku piechoty był we wrześniu 1914 roku na liście zaginionych. W kwietniu 1916 roku podano, że wrócił. W 1917 roku to nazwisko stoi na listach jeszcze trzy razy, zawsze jako ranny. Czy to wciąż ten sam człowiek, nie wiemy. [127](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Pożar w czerwcu
+
+W czerwcu 1915 roku w Koczale paliło się w kilku gospodarstwach. Franz Bork stracił dom i niedawno urządzoną wozownię. Przy szkole spłonęły stodoła i budynek dla zwierząt. Wdowie Annie Lietz spaliły się dom i budynki dla zwierząt, a gospodarzowi Mausolfowi wszystkie zabudowania razem z domem. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4) Od czego się zaczęło, gazeta nie napisała.
+
+![„Flötenstein, Kreis Schlochau”](assets/u_pozar1915.webp)
+
+Wiadomość o pożarze. Flötenstein to Koczała, a „Schulgehöft” to zagroda przy szkole. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4)
+
 ## 1918–1945 · Cztery szkoły i wrony
 
 ### Łuska w miodzie
@@ -481,6 +489,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 **1914–1919** — Listy strat z wojny. Przy 67 nazwiskach słowo „nie żyje”. [127](https://doi.org/10.5281/zenodo.18330751)
+
+**VI 1915** — Płoną trzy domy i stodoła przy szkole. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4)
 
 **1925** — Nauczyciel Spors opisuje miód z okolicy. [124](https://archive.org/details/mab-15/page/n73)
 
@@ -1052,6 +1062,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 393 wpisy z miejscem Flötenstein, Kreis Schlochau, 270 różnych nazwisk z imieniem, 67 ze słowem „tot”. Także z przekręconą nazwą, na przykład Flothenstein. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+128. [„Die Presse”, Toruń, nr 140, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4) · DE  
+   Wiadomość z Koczały z 15 czerwca: pożar — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

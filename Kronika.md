@@ -178,6 +178,12 @@ W 1878 roku zamknięto przepełniony cmentarz. Gmina założyła nowy. Urząd 
 
 Sejm w Berlinie o cmentarzu w Koczale. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
 
+### Kto pilnuje szkoły
+
+W 1881 roku katolickie szkoły w Koczale i [Łękini](https://adamzorib.github.io/lekinia/) dostały nowego opiekuna z urzędu. Dotychczasowy inspektor, Hartmann z Koczały, sam poprosił o zwolnienie. Zastąpił go Treichel, inspektor z Człuchowa. [101](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=863) Treichel był protestantem. Berliński dziennik katolików „Germania” zapytał: „Czy naprawdę nie znalazł się żaden katolicki inspektor?” [102](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9)
+
+Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze Starzna. W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
+
 ### Lekcja o szóstej
 
 W szkole na wybudowaniach większość dzieci była katolicka, a nauczyciel ewangelicki. [43](https://www.digitale-sammlungen.de/de/view/bsb11458168?page=394) Urząd ogłosił w gazecie, że katolickie dzieci przychodzą na ewangelicką religię same, bez wzywania. W styczniu 1884 roku berlińska gazeta wydrukowała odpowiedź z Koczały. Według niej nauczyciel kazał dzieciom przychodzić codziennie punkt szósta rano. W jedne dni była historia biblijna, w inne luterański katechizm. Kto nie chciał go mówić, dostawał lanie albo zostawał po lekcjach. [42](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=43)
@@ -190,6 +196,16 @@ Skarga na szkołę na wybudowaniach w berlińskiej gazecie. [42](https://www.di
 
 Stary nauczyciel Prill poskarżył się w gazecie, że ma tylko 300 marek emerytury na rok. Urząd odpisał mu w tej samej gazecie. Ma majątek, a każdej z trzech córek dał 4500 marek posagu. Niech córki pomogą. Prill tłumaczył, że to nieprawda. Urzędu nie przekonał. Napisał więc do ministra i dołączył numer gazety. Minister dołożył mu 200 marek. [44](https://www.digitale-sammlungen.de/de/view/bsb11463859?page=337)
 
+### Czterej na liście skazanych
+
+18 maja 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy z okolicy. Czterej byli z Koczały: syn gospodarza Peter Paul Lietz, krawiec Franz August Lietz, gospodarz Joseph Roggenbuck i robotnik Mathias Fritz. Każdy miał zapłacić 50 marek albo iść na dziesięć dni do aresztu. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
+
+Najpewniej wyjechali z kraju bez pozwolenia. Rezerwistów za to karano. [110](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) Dokąd pojechali i czy wrócili, nie wiemy. Na tej samej liście są sąsiedzi ze [Starzna](https://adamzorib.github.io/starzno/#bezpozwolenia1885) i [Brzezia](https://adamzorib.github.io/brzezie/#wollschlager).
+
+### Szosa pod słowem
+
+Wieś prosiła o szosę do Przechlewa i Miastka. Landrat dał słowo i podał rękę: będzie. W czerwcu 1885 roku ktoś z Koczały napisał do gdańskiej gazety, że wielkiej nadziei już nie ma. Powiat nie ma pieniędzy. Prędzej powstanie inna droga, potrzebna lasom państwowym do wywozu drewna. „Nasza okolica jest biedna, leży na uboczu”. [45](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr144_121129)
+
 ### Człowiek na linie
 
 W lipcu 1885 roku cieśla N. wszedł na dach wieży kościoła. Chciał załatać dziury i nikomu o tym nie powiedział. Stał na samym brzegu i poprawiał linę na ramieniu. Lina popuściła o kilka stóp. Stracił równowagę i zsunął się z dachu. Sięgnął ręką do góry, a wtedy pętla zsunęła mu się z ramienia na szyję. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
@@ -201,22 +217,6 @@ Ksiądz Gronau dał mu ostatnie namaszczenie. Ludzie próbowali go ocucić. Po j
 ![Człowiek między niebem a ziemią](assets/wieza1885.webp)
 
 Relacja z Koczały w gdańskiej gazecie. [46](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr158_121234/page/n2/mode/1up)
-
-### Kto pilnuje szkoły
-
-W 1881 roku katolickie szkoły w Koczale i [Łękini](https://adamzorib.github.io/lekinia/) dostały nowego opiekuna z urzędu. Dotychczasowy inspektor, Hartmann z Koczały, sam poprosił o zwolnienie. Zastąpił go Treichel, inspektor z Człuchowa. [101](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=863) Treichel był protestantem. Berliński dziennik katolików „Germania” zapytał: „Czy naprawdę nie znalazł się żaden katolicki inspektor?” [102](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9)
-
-Na początku stycznia 1896 roku gazeta podała, że w Koczale powstało stowarzyszenie katolickich nauczycieli. Prowadził je Lougear ze Starzna. W zarządzie byli też Wienke z Łękini i Schütt z Koczały. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
-
-### Czterej na liście skazanych
-
-18 maja 1885 roku sąd w Białym Borze skazał trzynastu dawnych żołnierzy z okolicy. Czterej byli z Koczały: syn gospodarza Peter Paul Lietz, krawiec Franz August Lietz, gospodarz Joseph Roggenbuck i robotnik Mathias Fritz. Każdy miał zapłacić 50 marek albo iść na dziesięć dni do aresztu. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=817)
-
-Najpewniej wyjechali z kraju bez pozwolenia. Rezerwistów za to karano. [110](https://www.digitale-sammlungen.de/de/view/bsb11439276?page=188) Dokąd pojechali i czy wrócili, nie wiemy. Na tej samej liście są sąsiedzi ze [Starzna](https://adamzorib.github.io/starzno/#bezpozwolenia1885) i [Brzezia](https://adamzorib.github.io/brzezie/#wollschlager).
-
-### Szosa pod słowem
-
-Wieś prosiła o szosę do Przechlewa i Miastka. Landrat dał słowo i podał rękę: będzie. W czerwcu 1885 roku ktoś z Koczały napisał do gdańskiej gazety, że wielkiej nadziei już nie ma. Powiat nie ma pieniędzy. Prędzej powstanie inna droga, potrzebna lasom państwowym do wywozu drewna. „Nasza okolica jest biedna, leży na uboczu”. [45](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr144_121129)
 
 ### Kocimiętka
 

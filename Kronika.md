@@ -306,6 +306,8 @@ Do początku XX wieku, pisał, prawie wszyscy trzymali pszczoły w koszach. W 
 
 Letni miód z tych stron był brunatnoczerwony, bo pszczoły latały na grykę i seradelę, roślinę na paszę. Kiedy pszczelarze chcieli go sprzedawać dalej, ludzie pytali: „Czy to marmolada?”. Pani z Gdańska nazwała go „miodem smołowym” i „trzmielim łajnem”. Wytwórnia pierników z Torunia też go nie chciała. Brała tylko miód z koszy, w których pszczoły uduszono dymem. Aż do pierwszej wojny urzędy w Gdańsku i Bydgoszczy co roku sprawdzały, czy to na pewno czysty miód. [124](https://archive.org/details/mab-15/page/n73)
 
+Pszczoły z Koczały pokazywano już wcześniej. W lipcu 1912 roku nauczyciel Krause przywiózł je na wystawę pszczelarską w Grudziądzu. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_176_166661/page/n5)
+
 ### Cztery szkoły
 
 W 1927 roku gmina miała cztery szkoły. W katolickiej we wsi było 151 dzieci, w ewangelickiej 33. Dwie następne stały na wybudowaniach. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
@@ -1034,6 +1036,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Spors z Koczały — Odczyt ze skanu · XII 2026
+
+126. [„Die Presse”, Toruń, nr 176, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_176_166661/page/n5) · DE  
+   Opis wystawy pszczelarskiej. Wśród wystawców nauczyciel Krause z Koczały — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

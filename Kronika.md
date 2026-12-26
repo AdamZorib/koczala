@@ -10,6 +10,8 @@ Koczała to duża wieś na północy powiatu człuchowskiego, wśród lasów i 
 
 Ludzie byli w tych stronach najpewniej dużo wcześniej, niż powstała wieś. Jesienią 1906 roku przy orce na polu Antona Schülkego w Koczale odkryto grób skrzynkowy, czyli zbudowany z kamieni jak skrzynia. Były w nim dwie urny z kośćmi i popiołem. Większa miała kamienną pokrywę i była tylko trochę uszkodzona. Mniejsza rozpadła się przy wyjmowaniu. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1) Ile lat miał grób i gdzie trafiły urny, gazeta nie napisała.
 
+Dwadzieścia pięć lat później, w lipcu 1931 roku, gazeta napisała o drugim takim grobie. Odsłonił go pług na polu gospodarza Streya. Stały w nim cztery urny, wszystkie w dość dobrym stanie. Według gazety grób powstał 500–800 lat przed naszą erą. Urny miały trafić do muzeum powiatowego w [Człuchowie](https://adamzorib.github.io/czluchow/). [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UFCRDGQGYBXK4PVZK4ATNTGN6MDIRGM?issuepage=4)
+
 ### Dzień świętego Andrzeja
 
 30 listopada 1356 roku Alexander Stange oddał wieś sołtysowi. Sołtys nazywał się Hermann. Miał osadzić ludzi na sześćdziesięciu [łanach](https://adamzorib.github.io/czarne/slownik.html#lan). Przez dziewięć lat nic nie płacili. Potem z każdego łanu co rok czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury na Trzech Króli i jeden dzień pracy. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -70,7 +72,7 @@ Dźwiga ją figura Samsona. Fot. Tournasol7, CC BY-SA 4.0, Wikimedia Commons. [8
 
 ### 52 domy
 
-W 1789 roku Koczała miała 52 domy. [21](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) Co trzy tygodnie proboszcz jechał do [Białego Boru](https://adamzorib.github.io/bialy-bor/), gdzie katolików była garstka. [22](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=87)
+W 1789 roku Koczała miała 52 domy. [21](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) Co trzy tygodnie proboszcz jechał do Białego Boru, gdzie katolików była garstka. [22](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=87)
 
 ![Jedna ulica i jezioro](assets/mapa17961802.webp)
 
@@ -102,6 +104,16 @@ W grudniu 1828 roku dwaj podróżni pożyczyli od gospodarza Lorenza Roggenbuc
 
 Ostrzeżenie przed dwoma podróżnymi w dzienniku urzędowym. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
 
+### Godzina w marcu
+
+15 marca 1832 roku, o trzeciej po południu, w Koczale wybuchł pożar. W godzinę spłonęło siedem domów, cztery stodoły i cztery obory. Ludzie uratowali życie i to, co mieli na sobie. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPXO75NFZAMUTURRVMHVOZKJI7SPAA3?issuepage=12)
+
+![„Bitte an Menschenfreunde”](assets/u_pozar1832.webp)
+
+Po polsku: prośba do przyjaciół ludzi. Proboszcz Hoppe i urzędnik Grundies proszą o pomoc dla pogorzelców z Koczały. Gazeta z Berlina, 16 lipca 1832. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPXO75NFZAMUTURRVMHVOZKJI7SPAA3?issuepage=12)
+
+W maju proboszcz Hoppe i urzędnik Grundies napisali prośbę o pomoc. Wydrukowała ją w lipcu gazeta w Berlinie. Wskazali werset z Ewangelii Mateusza, ten o kubku zimnej wody. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPXO75NFZAMUTURRVMHVOZKJI7SPAA3?issuepage=12) Do połowy września przyszło dwanaście wpłat, razem 11 talarów i 10 groszy. Gazeta wysłała je do urzędu w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVERWCGQ6CRUNC7WF6KVJT6PUO4WL5DU?issuepage=7)
+
 ### „Galilejscy rybacy”
 
 W 1817 roku urząd w Kwidzynie miał za złe księdzu Berentowi z Koczały, że parom mieszanym, katolikom z ewangelikami, dawał ślub drugi raz, po katolicku. Ksiądz napisał do Berlina. Ministerstwo go obroniło: tak robią nawet pary z panujących rodów. [24](https://www.digitale-sammlungen.de/de/view/bsb12028666?page=222)
@@ -121,6 +133,8 @@ Właściciel dóbr von Arnim poszedł w imieniu ewangelików do sądu w Biały
 ![„Wszyscy tu czekają w napięciu”](assets/pogrzeb1859.webp)
 
 Wiadomość o Koczale w gazecie z Frankfurtu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
+
+Gazeta z Akwizgranu zapowiadała misję jezuitów w Koczale na 11–20 lipca 1858 roku. To dni kazań i nabożeństw. Kazania miały być po niemiecku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HS433ESPOZAZEXBZZUCJLBNV2UOMHCQG?issuepage=2) Najpewniej o tę misję chodziło pół roku później, przy sporze o pogrzeb.
 
 ### Zima 1860
 
@@ -142,7 +156,7 @@ Rabin z Koczały, fotografia drukowana w 1904 roku. [100](https://commons.wik
 
 Był rabinem w Brodnicy, od 1878 roku w Gdańsku, a potem w Hanowerze. Opiekował się tam gminami żydowskimi w okręgach Hanoweru i Lüneburga. [96](https://jewishencyclopedia.com/articles/6883-gronemann-selig) [97](https://de.wikipedia.org/wiki/Selig_Gronemann) Z napisów na starych nagrobkach odtworzył dzieje żydowskich rodzin Hanoweru. Umarł 6 marca 1918 roku. Jego syn Sammy, urodzony w Brodnicy, został adwokatem i pisarzem. [97](https://de.wikipedia.org/wiki/Selig_Gronemann) [98](https://de.wikipedia.org/wiki/Sammy_Gronemann)
 
-O innych żydowskich mieszkańcach Koczały nie wiemy prawie nic.
+O innych żydowskich mieszkańcach Koczały wiemy mało. O ludziach o nazwisku Kroner piszemy niżej.
 
 ## 1871–1918 · Człowiek na wieży
 
@@ -210,6 +224,22 @@ W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały,
 
 W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła w 1885 roku i wolno, ale bez przerwy szła w górę rzeki. Gdzie się pojawiła, ginęły wszystkie duże raki. Zostawały tylko najmłodsze. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
+### Grad w czerwcu
+
+11 czerwca 1889 roku grad zniszczył pola Koczały i [Łękini](https://adamzorib.github.io/lekinia/). Dużej części żyta nie dało się nawet skosić. Reszta była tak zbita, że żniwa kosztowałyby więcej niż plon. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
+
+Miesiąc później komitet poprosił o pomoc w gazecie w Kolonii. Podpisali się proboszcz Gronau, naczelnik okręgu Trabandt z Hamru, przewodniczący gminy Schalapski i główny nauczyciel Schucht. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) Ile zebrano, nie wiemy. Szesnaście lat wcześniej grad zabrał zboże z części pól Koczały. Opisujemy to w [kronice Łękini](https://adamzorib.github.io/lekinia/#grad1873).
+
+### Trzy siostry
+
+Przed Bożym Narodzeniem 1887 roku w berlińskiej gazecie ukazała się prośba o mały dar dla trzech niewidomych sióstr z Koczały. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PCKZ3X74ADNDPTHWW66QXWSNNZC5YU5G?issuepage=4) Rok później wydrukowała ją gazeta w Kolonii. Podpisał się R. Schalapski, przewodniczący gminy. Siostry były ubogimi katoliczkami i nie miały żadnej rodziny. Miały 68, 66 i 64 lata. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/566HTJAUNC2G2BW6EWKLTRM5PUHVNUAU?issuepage=8)
+
+Podobne ogłoszenie znaleźliśmy jeszcze w grudniu 1893 roku. Podpisał je naczelnik okręgu F. Trabandt. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSFF6G7Q244LFZ3GHTOXV2WMFR3G7ZBH?issuepage=4) Jak siostry miały na imię i ile pieniędzy dostały, gazety nie napisały.
+
+![„Für drei blinde Schwestern”](assets/u_siostry1893.webp)
+
+Po polsku: dla trzech niewidomych sióstr. Prośba o dar na Boże Narodzenie. Gazeta z Berlina, 23 grudnia 1893. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSFF6G7Q244LFZ3GHTOXV2WMFR3G7ZBH?issuepage=4)
+
 ### Kosa i osełka
 
 Jesienią 1890 roku do dworu w Starej Brdzie, niedaleko Koczały, przyszedł mocno pijany przodownik Trabandt, a z nim inni robotnicy z kosami. Właściciel, pan von Puttkammer, spokojnie kazał mu odłożyć kosę i odejść. Trabandt rzucił się na niego. Puttkammer potknął się o kamień, obaj upadli i kosa wypadła przodownikowi z ręki. Ktoś szybko ją zabrał. Wtedy Trabandt wyjął z kieszeni kamień do ostrzenia i bił nim dalej. Puttkammer wyszedł z tego z lekkimi ranami. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
@@ -262,6 +292,14 @@ Pastor Schmökel opowiada o ludziach z Koczały. [50](https://www.digitale-sam
 
 Ewangelikom z Koczały pomagali ludzie z daleka. Latem 1896 roku w Świnoujściu był zjazd pomorskiego Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. Tamtejsze stowarzyszenie kobiet przekazało na nim krzyż dla Koczały. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_201_257764/page/n2) W grudniu gazeta podała, że inne ewangelickie towarzystwo przyznało na zebraniu w Gdańsku 50 marek na bibliotekę dla mieszkańców. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_293_257859/page/n1)
 
+Pastor Schmökel prosił też sam. W czerwcu 1897 roku pojechał na zjazd towarzystwa do Großenhain w Saksonii. Opowiedział tam, że mieszka z żoną w „dwóch nędznych izbach” na strychu starej szkoły. Dostał dla Koczały 300 marek, a słuchacze dołożyli 270. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGS5BITH2ZYUNTUPSIK5RE74KAJ4CKQZ?issuepage=4)
+
+W listopadzie napisał prośbę wierszem. Wydrukowała ją gazeta w Barmen, dziś części Wuppertalu. „Zima wkracza do Flötenstein, a z nią wchodzą bieda i nędza”. Dalej jest starzec, który trzęsie się w sieni. Nie może wejść na nabożeństwo, bo w ciasnej izbie nie zmieści się już prawie nawet igła. Na końcu pastor prosi o kościół i plebanię. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3) Miesiąc później podziękował za 20 marek na budowę kościoła. Przysłał je z Barmen ktoś podpisany A. S. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F4KADFSI3TQLU2MD5H5CPB6CBW5AMU6G?issuepage=4)
+
+![„Der Winter zieht ein”](assets/u_wiersz1897.webp)
+
+Po polsku: zima wkracza. Prośba pastora Schmökla wierszem. Gazeta z Barmen, 3 grudnia 1897. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3)
+
 We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
 
 W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) Kościół stanął siedem lat później. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
@@ -304,6 +342,16 @@ W 1902 roku kończono budowę kolei z Człuchowa. 28 października, dzień pr
 
 Zimą 1898 roku służąca z Koczały, Anna Mix, uciekła ze służby i opowiadała, że porwali ją Cyganie. O mało nie doszło do nieszczęścia. Opisujemy to w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#anna). [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
+### Pieczone ziemniaki
+
+We wrześniu 1904 roku wielu ludzi było w polu, przy kopaniu ziemniaków. Dzieci chciały sobie upiec ziemniaki. Rozpaliły ogień w stodole, na klepisku, czyli na ubitej ziemi, gdzie młócono zboże. Spłonęło osiem zagród, razem piętnaście budynków. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9) [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RWN4ZFDEQKU4256ZOCEFONMG5IXNZS22?issuepage=3)
+
+![„Ein großes Feuer”](assets/u_pozar1904.webp)
+
+Po polsku: wielki ogień. Wiadomość o pożarze ośmiu zagród w Koczale. Gazeta z Berlina, 29 września 1904. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9)
+
+Ludzie byli ubezpieczeni na małe kwoty albo wcale. „Wiele rodzin stoi przed ruiną”, napisała berlińska gazeta. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9) Wiadomość ma datę 28 września. Dnia pożaru nie podano.
+
 ### Szewc od odkażania
 
 Jesienią 1906 roku szewc August Volz z Koczały zdał w Gdańsku państwowy egzamin na dezynfektora. Taki człowiek odkażał mieszkania po chorobach zakaźnych. Zdało dziesięć osób, wśród nich grabarz, nocny stróż, właściciel gospody i rybak. [118](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
@@ -330,6 +378,20 @@ Wiadomość o pożarze. Flötenstein to Koczała, a „Schulgehöft” to zagr
 
 ## 1918–1945 · Cztery szkoły i wrony
 
+### Kara od lampy
+
+W 1922 roku Koczała miała już spółdzielnię elektryczną. W grudniu do jej statutu wpisano nowy punkt. Kto chciał rozbudować u siebie instalację, musiał najpierw powiedzieć o tym zarządowi. Inaczej płacił 50 marek kary od każdej lampy. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CHJKHBX6OEXEQ7UAIFEYUYGEB3Y5HEMT?issuepage=26)
+
+W marcu 1925 roku gospodarze założyli jeszcze jedną spółdzielnię, chłopską kuźnię. W zarządzie byli między innymi Albert Roggenbuck i Hermann Neubauer. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHCIGV6WU7L26B7YGMRBTUVKNDP223MH?issuepage=33)
+
+### Tartak i pięćdziesiąt milionów
+
+W 1910 roku właściciel tartaku Carl Kaun, cieśla Herbert Kaun oraz mistrz murarski i ciesielski Otto Bärwald prowadzili w Koczale wspólną firmę. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEYLJZ3ZCY57ZFRNJW4UAR4TUXBDLTKN?issuepage=29) W grudniu 1920 roku pani Bärwald szukała przez berlińską gazetę pracowitej i miłej dziewczyny do dzieci. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XBGRXPPBSWFGOKRJ7NO2FMGSDPUKE5D?issuepage=4)
+
+W sierpniu 1923 roku, w czasie wielkiej inflacji, powstała pod Lipskiem spółka akcyjna Otto Bärwald. Miała budować domy, prowadzić tartak i handlować drewnem. Kapitał wynosił 50 milionów marek. Do zarządu wszedł fabrykant Otto Bärwald z Koczały. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CEWEI7ISXGPIP77UGTPDXKB7INTH74WR?issuepage=11) Wśród założycieli była Adele Bärwald z domu Kaun. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAUZM7H55PFQF4CFH73Q35CDWFSE4MST?issuepage=6)
+
+W grudniu 1933 roku zapisano w Koczale nową firmę Ottona Bärwalda: tartak parowy, fabrykę cegły wapienno-piaskowej i przedsiębiorstwo budowlane. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JL3FZZFBXSMFZSOWEA6PS2CWYZO3SNTM?issuepage=17)
+
 ### Łuska w miodzie
 
 W 1925 roku nauczyciel Spors z Koczały opisał w gazecie dla pszczelarzy miód ze swoich stron. [124](https://archive.org/details/mab-15/page/n73) Prowadził też tutejsze koło pszczelarzy. [125](https://archive.org/details/mab-15/page/n72)
@@ -350,6 +412,18 @@ Pozycje od 103 do 106 w urzędowym spisie. [63](https://archive.org/details/dli
 
 Nauczyciele mieli w Koczale także własne koło. Założyli je w 1905 roku, najpóźniej we wrześniu. Przewodniczył mu miejscowy nauczyciel Thieme, a należało do niego jedenaście osób. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
 
+### Licytacja psów
+
+Na początku lat trzydziestych był kryzys. W maju 1930 roku sąd w Białym Borze ogłosił upadłość kupca z Koczały. We wrześniu umorzył sprawę szewca, bo jego majątek nie starczał nawet na koszty. W marcu 1931 roku drugi kupiec próbował ułożyć się z wierzycielami, żeby uniknąć upadłości. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AFAVXAURS3IZY7EVYYEMEZSTFIELHPX?issuepage=27) [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SXMRJBWPW5I4YE7FJQ7ZSJMNRT2AMSK6?issuepage=12) [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KP33SESY6IOKDAOKTETGYB5IJRLR3AIJ?issuepage=19)
+
+W kwietniu 1931 roku urząd zapowiedział licytację psów. Należały do pięciu gospodarzy, którzy zalegali z podatkiem od psów. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FYODXD7MMYMVN4ULW42BZGIV5SHFRXSB?issuepage=7) Urzędnik nie miał szczęścia. Nikt nie złożył ani jednej oferty. [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SX2TFJEAFSJKXPNSIBN73ESSV4FEVWCU?issuepage=11) Co stało się z psami, gazeta nie napisała.
+
+### Bójka przy pomniku
+
+We wrześniu 1931 roku gazeta partii nazistowskiej ze Stuttgartu napisała o bójce w Koczale. Według niej po pochodzie nazistów doszło przy pomniku poległych do starcia z komunistami. Trzech nazistów miało być ciężko rannych, a policja miała użyć pałek. Gazeta winiła komunistów. [166](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NP4JDPA2FZLUERTDWFSTXHAY44Y7XMAZ?issuepage=2) To relacja jednej strony. Innej nie znaleźliśmy.
+
+W kwietniu 1932 roku, w czasie kampanii wyborczej, jechał z Berlina do Koczały Bruno Schönlank, najpewniej poeta o tym nazwisku. Miał tu agitować dla Reichsbanneru, organizacji, która broniła republiki. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) Czy przemówił i kto go słuchał, nie wiemy.
+
 ### Woda, czyli „wautä”
 
 W 1935 roku Fritz Tita opisał niemiecką gwarę okolic Bobolic. Koczała leżała na jej skraju. Zamiast „a” mówiono tu „au”. Ojciec, po niemiecku „Vater”, to był „faudä”. Woda, „Wasser”, to „wautä”. „Machen”, czyli robić, brzmiało „mauke”. [103](https://archive.org/details/pbc.gda.pl.Nr_003-004_105262/page/n34)
@@ -361,6 +435,12 @@ Wieś przezywano Krähenwinkel, wroni zakątek. Podobno od wron, które gnieźdz
 ### Największa w powiecie
 
 W 1939 roku Koczała miała 1843 mieszkańców i 202 gospodarstwa. Pod względem ziemi była największą wsią powiatu. [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Przy stacji pracował tartak. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Nazwisko Kroner
+
+W starych gazetach kilka razy wraca w Koczale nazwisko Kroner. W 1884 roku David Kroner, sprzedawca w sklepie, szukał posady przez gazetę w Królewcu. Napisał, że jest wyznania mojżeszowego, czyli Żydem. [169](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GDJTUABBJPJOONXFPB2KTYCQA4NLDCUO?issuepage=11) W 1892 roku Doris Kroner miała wyjść za kupca Arona Rosenberga z [Domisławia](https://adamzorib.github.io/domislaw/). [170](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IUFAVSNZDDGU7TN22K6YOOISKGIQY3SX?issuepage=19) W 1910 roku Alex Kroner sprzedawał grykę. [171](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5CYXAL6WAGKBFF3VRMLZBOQL5X4I5EGM?issuepage=14)
+
+Leo Kroner urodził się w Koczale 12 maja 1907 roku. Mieszkał potem w Dreźnie z żoną Mirą i małą córką Pauli, urodzoną w 1940 roku. W sierpniu 1945 roku szukał ich Herbert Kroner z Rio de Janeiro. Dał ogłoszenie do nowojorskiego tygodnika „Aufbau”, w którym niemieccy Żydzi szukali zaginionych bliskich. [172](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XCQKMOQTDJO7WPO4BU2H5BSMJEGEDRPZ?issuepage=20) Leo już wtedy nie żył. Według bazy drezdeńskich Żydów zmarł 11 marca 1942 roku w Neusustrum. [173](https://www.stsg.de/cms/dresdner-juden?suchwort=Kroner) Był tam, przy granicy z Holandią, obóz karny. Więźniowie pracowali ponad siły na torfowiskach i wielu z nich zmarło. [174](https://www.bpb.de/themen/holocaust/erinnerungsorte/503033/dokumentations-und-informationszentrum-diz-emslandlager/) Baza podaje rok urodzenia Leona 1908, a córkę nazywa Tanją. Zgadzają się jednak dzień jego urodzin, Koczała, Drezno i data urodzenia córki, więc to ta sama rodzina. Przy żonie i córce daty śmierci nie ma. Nie wiemy, co się z nimi stało. Nie wiemy też, czy wszyscy ci ludzie o nazwisku Kroner byli krewnymi.
 
 ### Czego nie wiemy
 
@@ -472,7 +552,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XII 1828** — Lorenz Roggenbuck pożycza 60 talarów pod fałszywe złoto. [26](https://www.digitale-sammlungen.de/de/view/bsb10694661?page=35)
 
+**15 III 1832** — W godzinę pali się siedem domów, cztery stodoły i cztery obory. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPXO75NFZAMUTURRVMHVOZKJI7SPAA3?issuepage=12)
+
 **1846** — Pismo drukuje kawałek kazania księdza Hoppego. [29](https://www.digitale-sammlungen.de/de/view/bsb11041515?page=91)
+
+**VII 1858** — Gazeta zapowiada misję jezuitów po niemiecku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HS433ESPOZAZEXBZZUCJLBNV2UOMHCQG?issuepage=2)
 
 **31 I 1859** — Proboszcz odmawia pogrzebu na wspólnym cmentarzu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
 
@@ -494,11 +578,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1889** — Zaraza raków w jeziorze Lepzinsee. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
+**11 VI 1889** — Grad niszczy pola Koczały i Łękini. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
+
 **jesień 1890** — Pijany przodownik rzuca się z kosą na właściciela Starej Brdy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
 
 **V 1891** — Piorun pali kościół. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
 
+**XII 1893** — Ostatnia znaleziona prośba o dar dla trzech niewidomych sióstr. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSFF6G7Q244LFZ3GHTOXV2WMFR3G7ZBH?issuepage=4)
+
 **X 1894** — Gazeta: biskup zarządził składkę na nowy katolicki kościół. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_241_247780/page/n5)
+
+**26 XI 1897** — Pastor Schmökel prosi o pomoc wierszem. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3)
 
 **I 1898** — Ucieczka Anny Mix. [59](https://archive.org/details/dlibra.bibliotekaelblaska.pl.043czb.3912677)
 
@@ -512,6 +602,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 XI 1902** — Poświęcenie nowego kościoła. [1](https://de.wikipedia.org/wiki/Kocza%C5%82a)
 
+**IX 1904** — Dzieci pieką ziemniaki w stodole. Pali się osiem zagród. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9)
+
 **IX 1905** — Gazeta pisze o nowym kole nauczycieli. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549640/page/n1)
 
 **8 V 1906** — Zapowiedziana konsekracja kościoła i jubileusz księdza Gronaua. [114](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592156/page/n1)
@@ -524,15 +616,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1915** — Płoną trzy domy i stodoła przy szkole. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_140_169022/page/n4)
 
+**9 XII 1922** — Spółdzielnia elektryczna wprowadza karę od lampy. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CHJKHBX6OEXEQ7UAIFEYUYGEB3Y5HEMT?issuepage=26)
+
+**10 VIII 1923** — Umowa spółki akcyjnej Otto Bärwald pod Lipskiem. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CEWEI7ISXGPIP77UGTPDXKB7INTH74WR?issuepage=11)
+
 **1925** — Nauczyciel Spors opisuje miód z okolicy. [124](https://archive.org/details/mab-15/page/n73)
 
 **1 V 1927** — Cztery szkoły w jednej gminie. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
+**IV 1931** — Licytacja psów za zaległy podatek od psów. Nikt nie składa oferty. [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SX2TFJEAFSJKXPNSIBN73ESSV4FEVWCU?issuepage=11)
+
+**VII 1931** — Pług odsłania grób z czterema urnami. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UFCRDGQGYBXK4PVZK4ATNTGN6MDIRGM?issuepage=4)
+
+**IX 1931** — Gazeta partii nazistowskiej pisze o bójce przy pomniku poległych. [166](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NP4JDPA2FZLUERTDWFSTXHAY44Y7XMAZ?issuepage=2)
+
 **1939** — 1843 mieszkańców. [80](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+**11 III 1942** — Leo Kroner, urodzony w Koczale, umiera w obozie karnym Neusustrum. [173](https://www.stsg.de/cms/dresdner-juden?suchwort=Kroner)
 
 **IX 1944** — 36 francuskich jeńców w okręgu Koczała. [84](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 **III 1945** — Wieś zajmuje 19. armia. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**VIII 1945** — Herbert Kroner z Rio de Janeiro szuka Leona Kronera, urodzonego w Koczale. [172](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XCQKMOQTDJO7WPO4BU2H5BSMJEGEDRPZ?issuepage=20)
 
 **19 II 1946** — Otwarcie polskiej szkoły. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
 
@@ -611,6 +717,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Otto Gronau** — proboszcz, 1830–1911, zbudował dzisiejszy kościół
 
 **Hermann Schmökel** — pastor, mieszkał na poddaszu szkoły
+
+**Otto Bärwald** — mistrz murarski i ciesielski, w 1933 roku właściciel tartaku
+
+**Leo Kroner** — urodzony w Koczale, zmarł w 1942 roku w obozie karnym Neusustrum
 
 **Anna Mix** — służąca, uciekła w 1898 roku
 
@@ -1138,6 +1248,105 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Spis abonentów telefonicznych okręgów Bydgoszcz, Gdańsk, Gąbin, Królewiec i Koszalin, październik 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n110) · DE  
    Centrala Flötenstein: Berndt, młyn Hammer, 1, i zarząd majątku Hammer, 3 — Odczyt ze skanu · XII 2026
+
+142. [„Berlinische Nachrichten von Staats- und gelehrten Sachen”, 16 VII 1832](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPXO75NFZAMUTURRVMHVOZKJI7SPAA3?issuepage=12) · DE  
+   S. 12. „Bitte an Menschenfreunde”: prośba proboszcza Hoppego i urzędnika domeny Grundiesa z 22 maja 1832 o pomoc dla pogorzelców z Koczały — Odczyt ze skanu · XII 2026
+
+143. [„Berlinische Nachrichten von Staats- und gelehrten Sachen”, 15 IX 1832](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVERWCGQ6CRUNC7WF6KVJT6PUO4WL5DU?issuepage=7) · DE  
+   S. 7. Dwanaście wpłat dla pogorzelców z Koczały, 11 talarów i 10 groszy, wysłane do urzędu w Białym Borze — Odczyt ze skanu · XII 2026
+
+144. [„Echo der Gegenwart”, 7 VII 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HS433ESPOZAZEXBZZUCJLBNV2UOMHCQG?issuepage=2) · DE  
+   S. 2. Gazeta z Akwizgranu zapowiada misję jezuitów w Koczale od 11 do 20 lipca, z kazaniami po niemiecku — Tekst rozpoznany maszynowo · XII 2026
+
+145. [„Berliner Tageblatt”, 15 XII 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PCKZ3X74ADNDPTHWW66QXWSNNZC5YU5G?issuepage=4) · DE  
+   S. 4. Ogłoszenie z prośbą o dar dla trzech niewidomych sióstr z Koczały — Odczyt ze skanu · XII 2026
+
+146. [„Kölnische Zeitung”, 21 XII 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/566HTJAUNC2G2BW6EWKLTRM5PUHVNUAU?issuepage=8) · DE  
+   S. 8. Ogłoszenie R. Schalapskiego: trzy niewidome siostry w wieku 68, 66 i 64 lat — Odczyt ze skanu · XII 2026
+
+147. [„Berliner Tageblatt”, 23 XII 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSFF6G7Q244LFZ3GHTOXV2WMFR3G7ZBH?issuepage=4) · DE  
+   S. 4. Ogłoszenie naczelnika okręgu F. Trabandta z 1 grudnia 1893 w sprawie trzech niewidomych sióstr — Odczyt ze skanu · XII 2026
+
+148. [„Kölnische Zeitung”, 25 VII 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) · DE  
+   S. 8. Prośba komitetu z 12 lipca 1889 o pomoc po gradzie w Koczale i Łękini — Odczyt ze skanu · XII 2026
+
+149. [„Bautzener Nachrichten”, 3 VII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGS5BITH2ZYUNTUPSIK5RE74KAJ4CKQZ?issuepage=4) · DE  
+   S. 4. Zjazd Towarzystwa Gustawa Adolfa w Großenhain. Pastor Schmökel o swoim mieszkaniu, dar 300 i 270 marek — Odczyt ze skanu · XII 2026
+
+150. [„Westdeutsche Zeitung”, 3 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BV3L63VKOE3PORFLQYJ6ZWNOWOMLUQR4?issuepage=3) · DE  
+   S. 3. Prośba pastora Schmökla wierszem, z datą 26 listopada 1897, gazeta z Barmen — Odczyt ze skanu · XII 2026
+
+151. [„Westdeutsche Zeitung”, 3 I 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F4KADFSI3TQLU2MD5H5CPB6CBW5AMU6G?issuepage=4) · DE  
+   S. 4. Pokwitowanie z 29 grudnia 1897: 20 marek od A. S. z Barmen na budowę kościoła w Koczale — Odczyt ze skanu · XII 2026
+
+152. [„Deutsche Tageszeitung”, 29 IX 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZC3KQOG2EXGCQXBEYTY57ZXS2QAVL6F?issuepage=9) · DE  
+   S. 9. Wiadomość z 28 września: dzieci piekły ziemniaki w stodole, spłonęło 8 zagród — Odczyt ze skanu · XII 2026
+
+153. [„Bergedorfer Zeitung”, 30 IX 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RWN4ZFDEQKU4256ZOCEFONMG5IXNZS22?issuepage=3) · DE  
+   S. 3. Druga wiadomość o tym samym pożarze — Tekst rozpoznany maszynowo · XII 2026
+
+154. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 20 XII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CHJKHBX6OEXEQ7UAIFEYUYGEB3Y5HEMT?issuepage=26) · DE  
+   S. 26. Rejestr w Białym Borze, wpis z 9 grudnia 1922: nowy punkt statutu spółdzielni elektrycznej w Koczale — Odczyt ze skanu · XII 2026
+
+155. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 15 VI 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHCIGV6WU7L26B7YGMRBTUVKNDP223MH?issuepage=33) · DE  
+   S. 33. Rejestr w Białym Borze: „Bäuerliche Schmiedegenossenschaft Flötenstein”, statut z 22 marca 1925 — Odczyt ze skanu · XII 2026
+
+156. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 4 V 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEYLJZ3ZCY57ZFRNJW4UAR4TUXBDLTKN?issuepage=29) · DE  
+   S. 29. Spółka Carla Kauna, Herberta Kauna i Ottona Bärwalda w Koczale od 1 stycznia 1910 — Odczyt ze skanu · XII 2026
+
+157. [„Berliner Abendpost”, 3 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XBGRXPPBSWFGOKRJ7NO2FMGSDPUKE5D?issuepage=4) · DE  
+   S. 4. Pani Bärwald z Koczały szuka dziewczyny do dzieci i pomocy w domu — Odczyt ze skanu · XII 2026
+
+158. [„Leipziger Tageblatt”, 29 VIII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CEWEI7ISXGPIP77UGTPDXKB7INTH74WR?issuepage=11) · DE  
+   S. 11. Rejestr w Lipsku: Otto Bärwald Aktiengesellschaft w Engelsdorfie, umowa z 10 sierpnia 1923, zarząd: Otto Bärwald z Koczały — Odczyt ze skanu · XII 2026
+
+159. [„Sächsische Staatszeitung”, 31 VIII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAUZM7H55PFQF4CFH73Q35CDWFSE4MST?issuepage=6) · DE  
+   S. 6. Założyciele tej samej spółki, wśród nich Adele Bärwald z domu Kaun — Odczyt ze skanu · XII 2026
+
+160. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 28 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JL3FZZFBXSMFZSOWEA6PS2CWYZO3SNTM?issuepage=17) · DE  
+   S. 17. Rejestr w Białym Borze, wpis z 9 grudnia 1933: tartak parowy, fabryka cegły i firma budowlana Ottona Bärwalda — Odczyt ze skanu · XII 2026
+
+161. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 17 V 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AFAVXAURS3IZY7EVYYEMEZSTFIELHPX?issuepage=27) · DE  
+   S. 27. Upadłość kupca z Koczały, maj 1930. Nazwiska nie podajemy — Tekst rozpoznany maszynowo · XII 2026
+
+162. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 16 IX 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SXMRJBWPW5I4YE7FJQ7ZSJMNRT2AMSK6?issuepage=12) · DE  
+   S. 12. Upadłość szewca z Koczały umorzona z braku majątku na koszty, wrzesień 1930. Nazwiska nie podajemy — Tekst rozpoznany maszynowo · XII 2026
+
+163. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 16 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KP33SESY6IOKDAOKTETGYB5IJRLR3AIJ?issuepage=19) · DE  
+   S. 19. Układ z wierzycielami, który miał uchronić drugiego kupca z Koczały przed upadłością, marzec 1931. Nazwiska nie podajemy — Odczyt ze skanu · XII 2026
+
+164. [„Sächsische Dorfzeitung und Elbgaupresse”, 16 IV 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FYODXD7MMYMVN4ULW42BZGIV5SHFRXSB?issuepage=7) · DE  
+   S. 7. Zapowiedź licytacji psów pięciu gospodarzy z Koczały, którzy zalegali z podatkiem od psów — Odczyt ze skanu · XII 2026
+
+165. [„Wurzener Tageblatt”, 25 IV 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SX2TFJEAFSJKXPNSIBN73ESSV4FEVWCU?issuepage=11) · DE  
+   S. 11. Licytacja psów w Koczale: nie złożono ani jednej oferty — Odczyt ze skanu · XII 2026
+
+166. [„NS-Kurier”, 25 IX 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NP4JDPA2FZLUERTDWFSTXHAY44Y7XMAZ?issuepage=2) · DE  
+   S. 2. Gazeta partii nazistowskiej o bójce przy pomniku poległych w Koczale. Relacja jednej strony — Odczyt ze skanu · XII 2026
+
+167. [„Vorwärts”, 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
+   S. 5. Gazeta socjaldemokratów. Bruno Schönlank jedzie 4 kwietnia agitować do Koczały — Odczyt ze skanu · XII 2026
+
+168. [„Bürener Zeitung”, 31 VII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UFCRDGQGYBXK4PVZK4ATNTGN6MDIRGM?issuepage=4) · DE  
+   S. 4. Wiadomość z Człuchowa z 30 lipca: grób skrzynkowy z czterema urnami na polu Streya w Koczale — Odczyt ze skanu · XII 2026
+
+169. [„Königsberger Hartungsche Zeitung”, 28 VI 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GDJTUABBJPJOONXFPB2KTYCQA4NLDCUO?issuepage=11) · DE  
+   S. 11. Subiekt David Kroner z Koczały szuka posady — Odczyt ze skanu · XII 2026
+
+170. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 15 VI 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IUFAVSNZDDGU7TN22K6YOOISKGIQY3SX?issuepage=19) · DE  
+   S. 19. Rejestr w Białym Borze: umowa majątkowa Arona Rosenberga z Domisławia i Doris Kroner z Koczały z 7 czerwca 1892 — Odczyt ze skanu · XII 2026
+
+171. [„Deutsche Tageszeitung”, 7 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5CYXAL6WAGKBFF3VRMLZBOQL5X4I5EGM?issuepage=14) · DE  
+   S. 14. Alex Kroner z Koczały sprzedaje seradelę i grykę — Odczyt ze skanu · XII 2026
+
+172. [„Aufbau”, 10 VIII 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XCQKMOQTDJO7WPO4BU2H5BSMJEGEDRPZ?issuepage=20) · DE  
+   S. 20. Nowy Jork. Na wydrukowanej stronie numer 27. Lista poszukiwanych: Leo Kroner, urodzony 12 maja 1907 w „Flötenstein, Westpr.”, żona Mira i córka Pauli — Odczyt ze skanu · XII 2026
+
+173. [Baza „Dresdner Juden”, Stiftung Sächsische Gedenkstätten](https://www.stsg.de/cms/dresdner-juden?suchwort=Kroner) · DE  
+   Leo Louis Kroner, urodzony 12 maja 1908 w Koczale, zmarł 11 marca 1942 w „Neu Sustrum”. Myra, urodzona w Łodzi, i Tanja, urodzona 27 czerwca 1940 w Dreźnie, bez daty śmierci — Sprawdzono ze źródłem · XII 2026
+
+174. [Dokumentations- und Informationszentrum (DIZ) Emslandlager, Bundeszentrale für politische Bildung](https://www.bpb.de/themen/holocaust/erinnerungsorte/503033/dokumentations-und-informationszentrum-diz-emslandlager/) · DE  
+   Obozy nad Ems. Neusustrum było od 1934 do 1945 roku obozem karnym pod zarządem wymiaru sprawiedliwości — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

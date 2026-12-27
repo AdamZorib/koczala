@@ -240,6 +240,10 @@ W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła 
 
 Miesiąc później komitet poprosił o pomoc w gazecie w Kolonii. Podpisali się proboszcz Gronau, naczelnik okręgu Trabandt z Hamru, przewodniczący gminy Schalapski i główny nauczyciel Schucht. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) To najpewniej Robert Schütt, kierownik szkoły, tylko gazeta przekręciła nazwisko. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Ile zebrano, nie wiemy. Szesnaście lat wcześniej grad zabrał zboże z części pól Koczały. Opisujemy to w [kronice Łękini](https://adamzorib.github.io/lekinia/#grad1873).
 
+### Akuszerka bez świadectwa
+
+Akuszerka z Koczały nazywała się Ungethüm. 16 lipca 1889 roku wydział obwodowy w Kwidzynie orzekł, że odbiera jej świadectwo egzaminu. [241](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_221_154500/page/n2) Najpewniej nie mogła już odbierać porodów. Czym zawiniła i kto ją zastąpił, gazeta nie napisała.
+
 ### Trzy siostry
 
 Przed Bożym Narodzeniem 1887 roku w berlińskiej gazecie ukazała się prośba o mały dar dla trzech niewidomych sióstr z Koczały. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PCKZ3X74ADNDPTHWW66QXWSNNZC5YU5G?issuepage=4) Rok później wydrukowała ją gazeta w Kolonii. Podpisał się R. Schalapski, przewodniczący gminy. Siostry były ubogimi katoliczkami i nie miały żadnej rodziny. Miały 68, 66 i 64 lata. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/566HTJAUNC2G2BW6EWKLTRM5PUHVNUAU?issuepage=8)
@@ -725,6 +729,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1889** — Zaraza raków w jeziorze Lepzinsee. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
 **11 VI 1889** — Grad niszczy pola Koczały i Łękini. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
+
+**16 VII 1889** — Urząd odbiera świadectwo akuszerce. [241](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_221_154500/page/n2)
 
 **jesień 1890** — Pijany przodownik rzuca się z kosą na właściciela Starej Brdy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
 
@@ -1743,6 +1749,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 240. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Flötenstein, 1769 mieszkańców, 213 wyjeżdżających, 12 procent. — Odczyt ze skanu · XII 2026
+
+241. [„Thorner Presse”, Toruń, nr 221, wrzesień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_221_154500/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 18 września: „Entziehung des Prüfungszeugnisses”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

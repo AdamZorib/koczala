@@ -374,6 +374,14 @@ Poświęcił go w sierpniu 1909 roku generalny superintendent Döblin, czyli z
 
 Wiadomość ze Starogardu Gdańskiego z 26 czerwca 1902 roku. Koczała, po niemiecku Flötenstein, dostała 25 głosów, a druga parafia 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1)
 
+### Pochód do nowego kościoła
+
+Poświęcenie nowego kościoła ewangelickiego opisała gazeta z Chojnic. Cała wieś była we flagach. Przed dworcem stała brama na powitanie gości. Przyjechali Döblin, urzędnicy i wielu pastorów z okolicy. Był też pastor Schmökel, ten sam, który przez lata prosił o ten kościół. [248](https://pbc.gda.pl/dlibra/publication/edition/41938)
+
+Najpierw w dawnej sali modlitwy było pożegnanie z udziałem Schmökla. Gazeta nazwała je „wzruszającym”. Potem pochód ruszył do nowego kościoła i śpiewał „Dziękujmy wszyscy Bogu”. Klucz przekazał Seehausen z Człuchowa, urzędnik, który nadzorował budowy w powiecie. Drzwi otworzył pastor Mayer. Do środka wszedł ogromny tłum. Nad głównym wejściem złotymi literami napisano „Warownym grodem jest nasz Bóg”. To początek pieśni Lutra. Zebrani ją zaśpiewali. Na koniec część gości zjadła wspólny obiad. [248](https://pbc.gda.pl/dlibra/publication/edition/41938)
+
+Kiedy to było? Najpewniej w niedzielę 15 sierpnia. Relację z uroczystości napisano w poniedziałek 16 sierpnia i jest w niej mowa o niedzieli. [248](https://pbc.gda.pl/dlibra/publication/edition/41938) Ta sama gazeta pisała jednak już 8 sierpnia o poświęceniu w czwartek. [249](https://pbc.gda.pl/dlibra/publication/edition/41927) Może chodziło o 5 sierpnia, a może o dzień, który dopiero planowano. Tego nie wiemy.
+
 ### Z tęsknoty
 
 W sierpniu 1897 roku z aresztu w Białym Borze uciekł wieczorem chłopak, mniej więcej siedemnastoletni. Szukano go na próżno. Rano sam stał na podwórzu więzienia. Uciekł z tęsknoty za rodzicami, którzy mieszkali w Koczale. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72238026)
@@ -802,7 +810,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1906** — Na polu Antona Schülkego odkryto grób z dwiema urnami. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1)
 
-**VIII 1909** — Poświęcenie kościoła ewangelickiego na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+**VIII 1909** — Poświęcenie kościoła ewangelickiego na Babylonie, najpewniej 15 sierpnia. [248](https://pbc.gda.pl/dlibra/publication/edition/41938) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 **III 1911** — Gazeta: odszedł cały zarząd kasy. [203](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZ2FZRWU2TVFRWZYWQ6OXCWHAWGAWOSA?issuepage=44)
 
@@ -1798,6 +1806,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 247. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 14591](https://www.deutsche-digitale-bibliothek.de/item/XXOZEB4ZWH3SPL4WBY4WRAWXV34A5QAQ) · DE  
    Dokument wielkiego mistrza, 4 VIII 1456, o pokryciu szkód rycerza Dionysiusa von der Oeste i Conrada Glasenappa. Zastaw Białego Boru, „Flötenstein” i „Weissenfeld”. — Opis w katalogu archiwum · XII 2026
+
+248. [„Konitzer Tageblatt”, Chojnice, nr 193, 19 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41938) · DE  
+   S. 2, wiadomość z Człuchowa z 16 sierpnia: „Die feierliche Einweihung der neuerbauten Evangelischen Kirche zu Flötenstein am Sonntag nahm einen glanzvollen Verlauf”. — Odczyt ze skanu · XII 2026
+
+249. [„Konitzer Tageblatt”, Chojnice, nr 184, 8 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41927) · DE  
+   S. 2: odznaczenia dla Thiemego i Büssowa z okazji poświęcenia kościoła „am Donnerstag”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

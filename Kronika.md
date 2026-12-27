@@ -236,7 +236,7 @@ W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła 
 
 ### Grad w czerwcu
 
-11 czerwca 1889 roku grad zniszczył pola Koczały i [Łękini](https://adamzorib.github.io/lekinia/). Dużej części żyta nie dało się nawet skosić. Reszta była tak zbita, że żniwa kosztowałyby więcej niż plon. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
+11 czerwca 1889 roku grad zniszczył pola Koczały i [Łękini](https://adamzorib.github.io/lekinia/). Dużej części żyta nie dało się nawet skosić. Reszta była tak zbita, że żniwa kosztowałyby więcej niż plon. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) Tego samego dnia burza połamała drzewa owocowe [w Kołdowie](https://adamzorib.github.io/koldowo/#szkolka1887).
 
 Miesiąc później komitet poprosił o pomoc w gazecie w Kolonii. Podpisali się proboszcz Gronau, naczelnik okręgu Trabandt z Hamru, przewodniczący gminy Schalapski i główny nauczyciel Schucht. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) To najpewniej Robert Schütt, kierownik szkoły, tylko gazeta przekręciła nazwisko. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Ile zebrano, nie wiemy. Szesnaście lat wcześniej grad zabrał zboże z części pól Koczały. Opisujemy to w [kronice Łękini](https://adamzorib.github.io/lekinia/#grad1873).
 
@@ -254,7 +254,7 @@ Po polsku: dla trzech niewidomych sióstr. Prośba o dar na Boże Narodzenie. G
 
 W sierpniu 1889 roku na jednym jarmarku w Koczale kupiono pięćset sztuk młodego bydła. Szło nad Odrę, a potem do Berlina, już jako „dobry towar”. [54](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77386868)
 
-W 1894 roku pewien robotnik sprzedał krowę w Czarnem i dostał złote monety. Kiedy je przeliczył, zobaczył, że trzy z nich to żetony do gry. Pojechał na jarmark do Koczały, odszukał handlarza i zapytał go przy żandarmie. To był tylko żart, odpowiedział handlarz, i oddał prawdziwe pieniądze. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818)
+W 1894 roku pewien robotnik sprzedał krowę w Czarnem i dostał złote monety. Kiedy je przeliczył, zobaczył, że trzy z nich to żetony do gry. Pojechał na jarmark do Koczały, odszukał handlarza i zapytał go przy żandarmie. To był tylko żart, odpowiedział handlarz, i oddał prawdziwe pieniądze. [60](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253818) Tak napisała gazeta z Torunia. Gazeta antysemicka dodała, że handlarz był Żydem. To była nieprawda. Sam handlarz zaprzeczył, że zapłacił żetonami. Opowiada o tym [kronika Szczytna](https://adamzorib.github.io/szczytno/#zetony), bo stamtąd był robotnik.
 
 Latem 1895 roku w powiecie wybierano najlepsze małe gospodarstwa. Do końca zostało ich czternaście, a dwa były w Koczale, Sprafkego i Schülkego. Nagród nie dostali. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 

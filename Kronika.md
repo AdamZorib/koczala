@@ -14,7 +14,9 @@ Dwadzieścia pięć lat później, w lipcu 1931 roku, gazeta napisała o drug
 
 ### Dzień świętego Andrzeja
 
-30 listopada 1356 roku Alexander Stange oddał wieś sołtysowi. Sołtys nazywał się Hermann. Miał osadzić ludzi na sześćdziesięciu [łanach](https://adamzorib.github.io/czarne/slownik.html#lan). Przez dziewięć lat nic nie płacili. Potem z każdego łanu co rok czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury na Trzech Króli i jeden dzień pracy. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+30 listopada 1356 roku Alexander Stange oddał wieś sołtysowi. Sołtys nazywał się Hermann. Miał osadzić ludzi na sześćdziesięciu [łanach](https://adamzorib.github.io/czarne/slownik.html#lan). Przez dziewięć lat nic nie płacili. Potem mieli oddawać co rok, najpewniej z każdego łanu, czternaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury na Trzech Króli i jeden dzień pracy. Dwa skojce z łanu należały się też arcybiskupowi w Gnieźnie. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-59)
 
 Stange nie był pewien, czy powstanie tu młyn. Kazał więc zapisać: gdyby Bóg mi pomógł i stanął tu młyn, sołtys będzie mełł za darmo. Kościołowi dał cztery łany, żeby nie zapomnieć o duszach wiernych. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -24,13 +26,19 @@ Dokument wsi, fragmenty dwóch stron. Druk z 1921 roku. [10](https://polona.pl
 
 ### Młyn stoi
 
-25 stycznia 1378 roku młyn już stał. Tego dnia Petzche Stange z matką i braćmi wystawił na niego dokument młynarzowi imieniem Geroslaw, który już tu mełł. Młynarz płacił dziesięć marek rocznie, a do tego oddawał piętnaście kur. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+25 stycznia 1378 roku młyn już stał. Tego dnia Petzche Stange z matką i braćmi wystawił na niego dokument młynarzowi imieniem Geroslaw, który już tu mełł. Młynarz płacił za młyn dziesięć marek rocznie w pomorskiej monecie, a za łan ziemi oddawał piętnaście kur. Młodym panom mełł za darmo. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-119)
 
 ### Czterdzieści osiem pustych łanów
 
 W 1433 roku przeszli tędy husyci. Cztery lata później z sześćdziesięciu łanów czterdzieści osiem leżało odłogiem. Tak podaje opracowanie, które nie wskazuje dokumentu. [6](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
 ## 1454–1772 · Drzewa bez pszczół
+
+### Wieś za dług
+
+W 1455 roku trwała wojna trzynastoletnia, a Krzyżakom brakowało pieniędzy dla tych, którzy im służyli. Antoni von der Osten i Kord Glasenapp już w lutym dostali w zastaw [Biały Bór](https://adamzorib.github.io/bialy-bor/#zastaw1455). 14 października wielki mistrz wystawił im nowy dokument. Obok miasta i zamku jest w nim także Koczała. Zakon mógł te dobra wykupić. [246](https://www.deutsche-digitale-bibliothek.de/item/HOLYBEAXHA2INSG5JHXDYT7MTENU3W6A) W sierpniu 1456 roku powstało jeszcze jedno pismo, o pokryciu szkód. Dostali je Glasenapp i Dionizy von der Osten. Czy to ten sam rycerz co Antoni, nie wiemy. Koczała znów jest w nim zastawem. [247](https://www.deutsche-digitale-bibliothek.de/item/XXOZEB4ZWH3SPL4WBY4WRAWXV34A5QAQ) Tak streszcza oba pisma [katalog archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-13965).
 
 ### Podatek z 32 łanów
 
@@ -144,6 +152,16 @@ Martin Freyer uczył w Koczale od 1840 roku. [27](https://www.digitale-sammlun
 
 Od 1 maja 1862 roku codziennie o dziewiątej wyjeżdżał z Białego Boru lekki wóz z pocztą. O jedenastej piętnaście był w Koczale, o czwartej ruszał z powrotem. [34](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=176) W 1879 roku wieś dostała telegraf, od razu z telefonem. [39](https://www.digitale-sammlungen.de/de/view/bsb11383425?page=480) Służył najpewniej do przekazywania telegramów. W 1898 roku każdy mógł już przyjść na pocztę i zadzwonić, na przykład do Przechlewa albo Człuchowa. Trzy minuty kosztowały 25 fenigów. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Cegła z piasku
+
+Cegła z gliny była w tej okolicy droga i nietrwała. Towarzystwo rolnicze z Koczały sprowadziło więc aż z prowincji Saksonia prostą prasę do innej cegły. Stało się to kilka lat przed 1862 rokiem. Mieszano sześć albo siedem miar piasku i jedną miarę wapna. Cegły robiono od razu na budowie, więc mniej płacono za przewóz. Prasę poruszali robotnicy. Po trzech dniach cegła była tak sucha, że dźwięczała. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0)
+
+![Cegła, która dźwięczy](assets/u_cegla1862.webp)
+
+Początek wiadomości z 22 sierpnia 1862 roku. Koczała nazywa się tu Flötenstein. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0)
+
+Tysiąc takich cegieł kosztował od trzech do pięciu talarów, jeśli ktoś dał własnych robotników. Za tysiąc glinianych płacono od ośmiu do dziesięciu, a przewóz często kosztował jeszcze ponad dwa. W jednym majątku w okolicy postawiono już z nowej cegły budynki gospodarskie i dobrze się trzymały. Ludzie jednak woleli po staremu, nawet murarze. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0) [Rzeczenica](https://adamzorib.github.io/rzeczenica/#szkola1862) mimo to postanowiła zbudować z niej szkołę. Fabrykę takiej cegły Koczała miała siedemdziesiąt lat później.
+
 ### Rabin z Koczały
 
 Selig Gronemann, syn kupca Samuela, urodził się w Koczale 7 grudnia 1843 roku, w żydowskiej rodzinie. [97](https://de.wikipedia.org/wiki/Selig_Gronemann) [96](https://jewishencyclopedia.com/articles/6883-gronemann-selig) W lipcu 1863 roku zdał maturę w Chojnicach. Zwolniono go z egzaminu ustnego. Zapisał, że będzie studiował we Wrocławiu teologię i filozofię. [95](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) Sześć lat później był doktorem. W drukowanym wykazie prac przy jego nazwisku stoi: „z Flötenstein, powiat Schlochau”. [99](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10118_300.400221642/page/n189)
@@ -230,7 +248,7 @@ W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciel
 
 ### Zaraza raków
 
-W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. To drugie to najpewniej dzisiejsze Dymno. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) Wpuszczono tam wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
+W 1889 roku towarzystwo rybackie napisało o dwóch jeziorach koło Koczały, Lepzinsee i Dümensee. To drugie to najpewniej dzisiejsze Dymno. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) Do obu wpuszczono wcześniej sieje z jeziora Miedwie. Ryby dobrze urosły, a niektóre złowiono już z ikrą albo mleczem. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n117)
 
 W tym samym jeziorze Lepzinsee trwała zaraza raków. Do dorzecza Brdy doszła w 1885 roku i wolno, ale bez przerwy szła w górę rzeki. Gdzie się pojawiła, ginęły wszystkie duże raki. Zostawały tylko najmłodsze. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120)
 
@@ -349,6 +367,8 @@ W listopadzie 1899 roku spełniło się „gorące życzenie” tutejszych ewa
 We wrześniu 1900 roku pisano o darze z Prus Wschodnich. Około 800 marek zebrali tamtejsi [Salzburgerzy](https://adamzorib.github.io/czarne/slownik.html#salzburgerzy). Prosili, żeby pieniądze poszły, jeśli to możliwe, do Koczały. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_216_260893/page/n1) Dlaczego właśnie tam, gazeta nie napisała.
 
 W styczniu 1902 roku gazeta zapowiedziała składkę na ewangelicki kościół w Koczale. Miała być jedna, w całych Prusach Zachodnich. Budowa miała kosztować 35 tysięcy marek, a pewne było dopiero 15 500. Reszty parafia sama zebrać nie mogła. [134](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528729/page/n2) 26 czerwca w Starogardzie Gdańskim był zjazd Towarzystwa Gustawa Adolfa z całej prowincji. O duży dar starały się dwie parafie. Schmökel opowiadał o biedzie w Koczale, a pastor Halpap o biedzie w Mikołajkach Pomorskich. Potem głosowano. Wygrała Koczała, 25 do 23. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n1) [214](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_266_164221/page/n2) Zgłoszono dla niej 1367 marek, a dla przegranych 493. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_150_164005/page/n4) Pod koniec 1906 roku parafia dostała od Towarzystwa Gustawa Adolfa jeszcze sto marek. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) Kościół stanął w 1909 roku. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
+Poświęcił go w sierpniu 1909 roku generalny superintendent Döblin, czyli zwierzchnik pastorów w całej prowincji. Tak podaje Atlas dziedzictwa Poewangelicku. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) W tym samym miesiącu dwaj mieszkańcy dostali odznaczenia: nauczyciel i organista Karl Thieme oraz Johann Büssow. Büssow oddał już gospodarstwo następcy i był starszym parafii, czyli zasiadał w jej radzie. [244](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F7N4UQQQGUGH4S3HA6VRNOILLYOOK6BQ?issuepage=1) Latem 1910 roku gazeta z Berlina streściła sprawozdanie Döblina. Wymieniła pięć nowych kościołów, do których dołożyło się Towarzystwo Gustawa Adolfa. Koczała jest na liście pierwsza. [245](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DMXYITGD4ADQEAM77ZDSACQZXIQ6AIN?issuepage=6)
 
 ![Dwa głosy różnicy](assets/u_glosowanie1902.webp)
 
@@ -602,6 +622,8 @@ W styczniu 1973 roku miał powstać ośrodek kultury. [182](https://biblioteka
 
 ### Co zostało na Babylonie
 
+Jesienią 1945 roku kościołem ewangelickim opiekował się jeszcze niemiecki pastor, a plebania była spalona. Tak zapisano w spisie, który starosta z Człuchowa wysłał 31 października do Bydgoszczy. Znamy go tylko z Atlasu dziedzictwa Poewangelicku. [243](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+
 Dawny kościół ewangelicki częściowo rozebrano. Była w nim sala gimnastyczna, a od 1977 roku jest dom kultury. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/)
 
 ### Kukurydza zza oceanu
@@ -676,6 +698,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 I 1378** — Młynarz Geroslaw dostaje dokument na młyn. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**14 X 1455** — Wielki mistrz oddaje Koczałę w zastaw razem z Białym Borem. [246](https://www.deutsche-digitale-bibliothek.de/item/HOLYBEAXHA2INSG5JHXDYT7MTENU3W6A)
+
 **1460** — Pierwszy zapis polskiej nazwy: Coczala. [12](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
 **1570** — Z 60 łanów 24 są puste. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n240/mode/1up)
@@ -707,6 +731,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 I 1859** — Proboszcz odmawia pogrzebu na wspólnym cmentarzu. [30](https://www.digitale-sammlungen.de/de/view/bsb10485642?page=655)
 
 **1860** — Głód w powiecie. Nauczyciel Freyer pisze do sejmu. [33](https://www.digitale-sammlungen.de/de/view/bsb10229326?page=214) [31](https://www.digitale-sammlungen.de/de/view/bsb10517772?page=202)
+
+**VIII 1862** — Gazeta opisuje prasę do cegły z piasku i wapna. [242](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0)
 
 **1 XII 1871** — Spis: 1561 osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
@@ -776,7 +802,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1906** — Na polu Antona Schülkego odkryto grób z dwiema urnami. [117](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592475/page/n1)
 
-**1909** — Kościół ewangelicki na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
+**VIII 1909** — Poświęcenie kościoła ewangelickiego na Babylonie. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 **III 1911** — Gazeta: odszedł cały zarząd kasy. [203](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EZ2FZRWU2TVFRWZYWQ6OXCWHAWGAWOSA?issuepage=44)
 
@@ -815,6 +841,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1945** — Wieś zajmuje 19. armia. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **VIII 1945** — Herbert Kroner z Rio de Janeiro szuka Leona Kronera, urodzonego w Koczale. [172](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XCQKMOQTDJO7WPO4BU2H5BSMJEGEDRPZ?issuepage=20)
+
+**31 X 1945** — Spis: kościołem ewangelickim opiekuje się jeszcze niemiecki pastor. [243](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html)
 
 **19 II 1946** — Otwarcie polskiej szkoły. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
 
@@ -1753,6 +1781,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 241. [„Thorner Presse”, Toruń, nr 221, wrzesień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_221_154500/page/n2) · DE  
    Wiadomość z powiatu człuchowskiego z 18 września: „Entziehung des Prüfungszeugnisses”. — Odczyt ze skanu · XII 2026
 
+242. [„Danziger Zeitung”, nr 1456, 22 VIII 1862, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0) · DE  
+   Wiadomość „znad granicy Prus Zachodnich i Pomorza”: prasa do cegły z piasku i wapna, którą sprowadziło towarzystwo rolnicze z Flötenstein, i szkoła w Stegers. — Odczyt ze skanu · XII 2026
+
+243. [Spis kościołów poewangelickich w powiecie człuchowskim, 31 X 1945, za Atlasem dziedzictwa Poewangelicku](https://poewangelicku.pl/przewodnik/dziedzictwo/koczala.html) · PL  
+   Załącznik do pisma starosty z Człuchowa. Archiwum Państwowe w Szczecinie, 65/317/0/5/1288, skany 33–34. Samego spisu nie widzieliśmy. — Odczyt strony · XII 2026
+
+244. [„Deutscher Reichsanzeiger”, 25 VIII 1909, s. 1](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F7N4UQQQGUGH4S3HA6VRNOILLYOOK6BQ?issuepage=1) · DE  
+   Odznaczenia: nauczyciel i organista Karl Thieme oraz starszy parafii Johann Büssow, obaj z Flötenstein. — Odczyt ze skanu · XII 2026
+
+245. [„Der Reichsbote”, Berlin, 23 VII 1910, s. 6](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DMXYITGD4ADQEAM77ZDSACQZXIQ6AIN?issuepage=6) · DE  
+   Roczne sprawozdanie Döblina na zjeździe Towarzystwa Gustawa Adolfa: pięć poświęconych kościołów, Flötenstein na pierwszym miejscu. — Odczyt ze skanu · XII 2026
+
+246. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 13965](https://www.deutsche-digitale-bibliothek.de/item/HOLYBEAXHA2INSG5JHXDYT7MTENU3W6A) · DE  
+   Dokument wielkiego mistrza, 14 X 1455. Rycerz Anthonius von der Oeste i Cordt Glasenapp dostają miasto i zamek Biały Bór z „Fließenstein” i „Weißenfelde”, z prawem wykupu. — Opis w katalogu archiwum · XII 2026
+
+247. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 14591](https://www.deutsche-digitale-bibliothek.de/item/XXOZEB4ZWH3SPL4WBY4WRAWXV34A5QAQ) · DE  
+   Dokument wielkiego mistrza, 4 VIII 1456, o pokryciu szkód rycerza Dionysiusa von der Oeste i Conrada Glasenappa. Zastaw Białego Boru, „Flötenstein” i „Weissenfeld”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i francuskie omówiono po polsku. Dokumenty z lat 1356 i 1378 oraz spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Lokalne opracowania podają też daty wcześniejsze niż 1356 rok, ale nie znaleźliśmy dla nich dokumentów. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i francuskie omówiono po polsku. Dokumenty z lat 1356 i 1378 oraz spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Lokalne opracowania podają też daty wcześniejsze niż 1356 rok, ale nie znaleźliśmy dla nich dokumentów. [3](https://kultura.koczala.pl/gok/strefa-wiedzy-o-regionie/) Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Koczały, w: Ziemia Czarne, https://adamzorib.github.io/koczala/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.

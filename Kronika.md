@@ -172,7 +172,7 @@ Młynarzowi spod Łękini obiecał dwieście talarów za szkody po gradzie. Mły
 
 ### „Epidemia zdrowia”
 
-W 1878 roku zamknięto przepełniony cmentarz. Gmina założyła nowy. Urząd nie pozwolił jednak chować na nim zmarłych z innych wsi parafii. Bał się tyfusu. Koczała poskarżyła się sejmowi w Berlinie. W komisji przypomniano opinię lekarza powiatowego: we wsi nie było dotąd żadnej epidemii, raczej „epidemia zdrowia”. Komisja poparła wieś, dwunastoma głosami przeciw sześciu. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
+W grudniu 1878 roku zamknięto przepełniony cmentarz. Gmina założyła nowy. Urząd nie pozwolił jednak chować na nim zmarłych z innych wsi parafii. Uważał, że mają już własne cmentarze. Bał się też tyfusu. Minister dwa razy odmówił zmiany. 3 listopada 1880 roku Koczała poskarżyła się sejmowi w Berlinie. Zimą w komisji przypomniano opinię lekarza powiatowego: we wsi nie było dotąd żadnej epidemii, raczej „epidemia zdrowia”. Komisja poparła wieś, dwunastoma głosami przeciw sześciu. [40](https://www.digitale-sammlungen.de/de/view/bsb11502346?page=963)
 
 ![„Epidemia zdrowia”](assets/cmentarz1880.webp)
 

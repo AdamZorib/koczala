@@ -510,7 +510,7 @@ Na początku marca 1945 roku Koczałę zajęła radziecka 19. armia. [85](https
 
 ### Trzydzieści taboretów
 
-Alfons Zabłoński zaczął zbierać meble, zanim dostał pozwolenie na szkołę. Miał trzydzieści taboretów, czterdzieści krzeseł i trzydzieści stołów. Świecił lampą karbidową. 19 lutego 1946 roku przyszło dwadzieścia sześć dzieci w wieku od siedmiu do czternastu lat. Podręczników było kilka, jeszcze przedwojennych. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570)
+Alfons Zabłoński zaczął zbierać meble, zanim dostał pozwolenie na szkołę. Miał trzydzieści taboretów, czterdzieści krzeseł i trzydzieści stołów. Świecił lampą karbidową. 19 lutego 1946 roku przyszło dwadzieścia sześć dzieci w wieku od siedmiu do czternastu lat. Podręczników było kilka, jeszcze przedwojennych. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81570) Boisko było „zryte przez czołgi”, wspominał po sześćdziesięciu latach jeden z pierwszych uczniów. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
 ### Trzy wiadra
 
@@ -614,6 +614,10 @@ W wolne dni, mówiono we wsi, można stąd wyjechać „tylko... pogotowiem”.
 
 W 1988 roku w Koczale otwarto nowe przedszkole dla 120 dzieci. Były w nim sale zajęć, kuchnia i sala gimnastyczna, a na dworze urządzenia do zabaw. Gazeta partyjna zapewniała, że w gminie „rozwiązano problem opieki nad małymi dziećmi”. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863)
 
+### Telefony na korbkę
+
+Na początku stycznia 1989 roku gazeta partyjna wyliczyła kłopoty gminy. Poczta miała tylko dwieście numerów telefonicznych, „na korbkę”. W wielu wsiach był jeden telefon albo żadnego. Często wyłączano prąd. Stawały wtedy piekarnia i masarnia, a na osiedlu brakowało wody i ciepła. Droga od strony Bytowa była tak zła, że dwa pojazdy nie mogły się na niej minąć. Dentystę udało się zatrudnić dopiero w październiku, a lekarz ogólny wciąż dojeżdżał z Miastka. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3879)
+
 ### Cztery dróżniczki
 
 Pod koniec lat osiemdziesiątych na stacji w Koczale pracowały cztery dróżniczki. Odprawiały pociągi, sprzedawały bilety i nasłuchiwały, czy jakiś wagon nie toczy się sam. Trzeba było wtedy biec i założyć płozę, która go zatrzymywała. Raz się nie udało, wspominały w 2000 roku, i wagon trzeba było podnosić. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59937)
@@ -627,6 +631,10 @@ Ostatni pociąg osobowy przejechał przez wieś w połowie 1991 roku, a rok p
 W maju 2000 roku mieszkanka Koczały pokazała w domu kultury w Człuchowie ponad trzydzieści gobelinów. Część powstała pod wpływem Stanisława Wyspiańskiego, głównie dzieci i witraże. Były też pejzaże i twarze. Od 1990 roku jej prace oglądano między innymi w Krakowie, Słupsku i Bydgoszczy. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
 
 Jeden gobelin wymagał około miesiąca pracy. Wszystko robiła palcami, od założenia nici na krosno. Ze sprzedaży nie zwracały się nawet koszty. [186](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
+
+### Obrady na rowerach
+
+5 września 2003 roku rada gminy wyruszyła na sesję rowerami, „Szafirowym szlakiem”. Na postoju radni głosowali nad zmianami w budżecie gminy. Przewodniczący rady Tadeusz Lisowski już wcześniej urządzał nietypowe sesje. Radni obradowali na kajakach, a przy drodze do Załęża sadzili drzewa. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) Całą wyprawę opisuje [kronika Starzna](https://adamzorib.github.io/starzno/#sesja2003).
 
 ### Dwa groby
 
@@ -832,9 +840,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1988** — Nowe przedszkole dla 120 dzieci. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3863)
 
+**2 I 1989** — Gazeta: poczta ma dwieście numerów na korbkę. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3879)
+
 **połowa 1991** — Ostatni pociąg osobowy. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 **V 2000** — Gobeliny z Koczały na wystawie w Człuchowie. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
+
+**5 IX 2003** — Rada gminy jedzie na sesję rowerami. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 **V 2004** — Nowe płyty na grobach dwóch księży. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
@@ -1718,6 +1730,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 237. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
    S. 4: „Kierowcy mają pod górkę”, dowożenie dzieci z Załęża do szkoły w Koczale. — Tekst rozpoznany maszynowo · XII 2026
+
+238. [„Głos Pomorza”, nr 1 (11341), 2 I 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3879) · PL  
+   S. 8: kłopoty gminy Koczała, telefony, prąd, drogi i lekarze. — Tekst rozpoznany maszynowo · XII 2026
+
+239. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+   S. 7: „Rowerami na obrady”, sesja rady gminy Koczała na „Szafirowym szlaku”. Dzień 5 września podała zapowiedź z 29 VIII 2003, s. 5. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

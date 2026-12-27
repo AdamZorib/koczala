@@ -264,6 +264,10 @@ Jesienią 1890 roku do dworu w Starej Brdzie, niedaleko Koczały, przyszedł m
 
 W marcu 1891 roku Trabandt stanął przed sądem w [Człuchowie](https://adamzorib.github.io/czluchow/). Mówił, że był pijany i nie wiedział, co robi. Oskarżyciel chciał dla niego sześciu miesięcy więzienia. Sąd dał dziewięć, bo przodownik ma dawać innym dobry przykład. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_058_245472/page/n4)
 
+### Dwustu trzynastu na saksy
+
+Wiosną część ludzi wyjeżdżała z Koczały na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Książka z 1890 roku podaje, ile osób jeździło z poszczególnych wsi powiatu. Z Koczały 213, czyli co ósmy mieszkaniec. Większej liczby nie miała żadna wieś na tej liście. [240](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Dwadzieścia marek w fenigach
 
 W maju 1891 roku w wieżę, na której sześć lat wcześniej zawisł cieśla, uderzył piorun. Dopiero po kwadransie pokazał się ogień. Kościół był w większości z drewna i spłonął cały. Proboszcza i kościelnego nie było akurat na miejscu. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223763/page/n1/mode/1up)
@@ -1736,6 +1740,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 239. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    S. 7: „Rowerami na obrady”, sesja rady gminy Koczała na „Szafirowym szlaku”. Dzień 5 września podała zapowiedź z 29 VIII 2003, s. 5. — Tekst rozpoznany maszynowo · XII 2026
+
+240. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Flötenstein, 1769 mieszkańców, 213 wyjeżdżających, 12 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
